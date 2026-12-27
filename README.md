@@ -71,6 +71,8 @@ The script downloads WordNet into the virtual environment if needed and checks t
 
 Specify a checkpoint name to load a model in evaluation mode. The first run for each model downloads its tokenizer and weights.
 
+Before downloading [Gemma 3 270M](https://huggingface.co/google/gemma-3-270m), sign in to Hugging Face and accept the terms on the model page. Once you have access, run `python -m uv run --locked hf auth login` with the same account. You can check the active account with `python -m uv run --locked hf auth whoami`.
+
 ```sh
 python -m uv run --locked scripts/load_model.py modernbert-base
 python -m uv run --locked scripts/load_model.py gemma-3-270m
