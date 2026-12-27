@@ -56,7 +56,7 @@ This exploratory study examines pretrained models through forward passes without
 
 ## Reproducing the environment
 
-From the repository root, use uv with Python 3.12 to install the locked dependencies and prepare WordNet.
+The project pins Python 3.12.10 in `.python-version`. From the repository root, use uv to install the locked dependencies and prepare WordNet.
 
 ```sh
 uv sync --locked
