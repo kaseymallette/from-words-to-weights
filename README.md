@@ -1,6 +1,6 @@
 # From Words to Weights
 
-A computational linguistics study of lexical meaning across BERT, GPT, and BART architectures, examining how embeddings, activations, and attention relate words to their WordNet definitions.
+A computational linguistics study of lexical meaning across encoder, decoder, and encoder-decoder architectures, examining how embeddings, activations, and attention relate words to their WordNet definitions.
 
 ## Research Question
 
