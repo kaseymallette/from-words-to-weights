@@ -1,0 +1,10 @@
+[project]
+name = "from-words-to-weights"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "nltk>=3.10.4",
+    "safetensors>=0.8.0",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]

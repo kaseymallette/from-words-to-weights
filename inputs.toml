@@ -1,0 +1,15 @@
+[aliases]
+modernbert-base = "answerdotai/ModernBERT-base"
+gemma-3-270m = "google/gemma-3-270m"
+bart-base = "facebook/bart-base"
+t5-base = "google-t5/t5-base"
+
+[models]
+"answerdotai/ModernBERT-base" = "8949b909ec900327062f0ebf497f51aef5e6f0c8"
+"google/gemma-3-270m" = "9b0cfec892e2bc2afd938c98eabe4e4a7b1e0ca1"
+"facebook/bart-base" = "aadd2ab0ae0c8268c7c9693540e9904811f36177"
+"google-t5/t5-base" = "a9723ea7f1b39c1eae772870f3b547bf6ef7e6c1"
+
+[wordnet]
+version = "3.0"
+sha256 = "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
