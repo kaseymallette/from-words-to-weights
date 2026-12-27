@@ -53,3 +53,25 @@ Investigate both representational relationships and sequential computation, exam
 ## Scope
 
 This exploratory study examines pretrained models through forward passes without free-form generation or parameter updates. Original weights remain unchanged throughout the investigation.
+
+## Reproducing the environment
+
+From the repository root, use uv with Python 3.12 to install the locked dependencies and prepare WordNet.
+
+```sh
+uv sync --locked
+uv run --locked scripts/prepare_wordnet.py
+```
+
+The script downloads WordNet into the virtual environment if needed and checks the archive and corpus version against [inputs.toml](inputs.toml). The same file pins the Hugging Face revisions for each model and its tokenizer.
+
+### Loading a model
+
+Specify a checkpoint name to load a model in evaluation mode. The first run for each model downloads its tokenizer and weights.
+
+```sh
+uv run --locked scripts/load_model.py modernbert-base
+uv run --locked scripts/load_model.py gemma-3-270m
+uv run --locked scripts/load_model.py bart-base
+uv run --locked scripts/load_model.py t5-base
+```
