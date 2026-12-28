@@ -74,24 +74,27 @@ The table shows one model from each architecture that tokenized `ze` separately 
 
 Within each model, all three words shared the same `ze` token ID. All 768 values in its raw input embedding matched exactly across the three words.
 
-### Cross-Model Comparison — GPT-2 and Pythia
+These three words were the **only words GPT-2 and Pythia tokenized differently**. Both models are decoders. GPT-2 split off the initial `z`, while Pythia kept `ze` together.
 
-*Decoder vs. Decoder*
+| Word | GPT-2 | Pythia |
+|---|---|---|
+| zeal | **`z`** `eal` | **`ze`** `al` |
+| zealous | **`z`** `ealous` | **`ze`** `alous` |
+| zephyr | **`z`** `eph` `yr` | **`ze`** `ph` `yr` |
 
-The three words above were the only ones GPT-2 and Pythia tokenized differently. GPT-2 split off the initial `z`, while Pythia kept `ze` together. The two decoders produced identical token sequences for [the other seven words](comparisons/gpt2-pythia.json).
+The two decoders produced identical token sequences for the other seven words.
 
-| Architecture | Model | zeal | zealous | zephyr |
-|---|---|---|---|---|
-| Decoder | GPT-2 | **`z`** `eal` | **`z`** `ealous` | **`z`** `eph` `yr` |
-| Decoder | Pythia | **`ze`** `al` | **`ze`** `alous` | **`ze`** `ph` `yr` |
+### Cross-Model Comparisons
 
-Run this command from the repository root to list the differences and reproduce the comparison.
+| Comparison | Tokenization | Token IDs | Embeddings |
+|---|---|---|---|
+| ModernBERT vs. Pythia | 10/10 | 15/15 | 0/15 |
+| GPT-2 vs. BART | 10/10 | 0/14 | 0/14 |
+| GPT-2 vs. Pythia | 7/10 | 0/11 | 0/11 |
 
-```sh
-python -m uv run --locked scripts/compare_models.py experiments/ze/results gpt2 pythia
-```
+*Each fraction shows exact matches out of the total compared. Tokenization counts words. Token IDs and embeddings count distinct tokens shared by each model pair.*
 
-### Cross-Model Comparison — ModernBERT and Pythia
+#### ModernBERT vs. Pythia
 
 ModernBERT and Pythia split all ten words into the same token sequences. Both assigned `ze` the ID `2721`. Within each model, *zeal*, *zealous*, and *zephyr* shared one embedding for `ze`. Across the two models, all 768 values for that token differed.
 
@@ -116,7 +119,7 @@ To reproduce the [saved comparison](comparisons/modernbert-pythia.json), run thi
 python -m uv run --locked scripts/compare_models.py experiments/ze/results modernbert pythia
 ```
 
-### Cross-Model Comparison — GPT-2 and BART
+#### GPT-2 vs. BART
 
 GPT-2 and BART split all ten words into the same token sequences. In both models, *zeal*, *zealous*, and *zephyr* began with `z`. GPT-2 assigned it the ID `89` and BART assigned it `329`. Across the two models, all 768 values for that token differed.
 
@@ -139,6 +142,31 @@ To reproduce the [saved comparison](comparisons/bart-gpt2.json), run this comman
 
 ```sh
 python -m uv run --locked scripts/compare_models.py experiments/ze/results gpt2 bart
+```
+
+#### GPT-2 vs. Pythia
+
+The full table shows token sequences and IDs for all ten words. Bold marks the three words whose token sequences differed.
+
+| Word | GPT-2 | Pythia | GPT-2 token IDs | Pythia token IDs |
+|---|---|---|---|---|
+| **zeal** | `z` `eal` | `ze` `al` | 89, 2287 | 2721, 267 |
+| **zealous** | `z` `ealous` | `ze` `alous` | 89, 15746 | 2721, 19357 |
+| zebra | `z` `ebra` | `z` `ebra` | 89, 37052 | 91, 25656 |
+| zenith | `zen` `ith` | `zen` `ith` | 4801, 342 | 5282, 334 |
+| **zephyr** | `z` `eph` `yr` | `ze` `ph` `yr` | 89, 27446, 2417 | 2721, 545, 6147 |
+| zero | `zero` | `zero` | 22570 | 10528 |
+| zeroed | `zero` `ed` | `zero` `ed` | 22570, 276 | 10528, 264 |
+| zeros | `zer` `os` | `zer` `os` | 9107, 418 | 8260, 375 |
+| zest | `z` `est` | `z` `est` | 89, 395 | 91, 383 |
+| zesty | `z` `esty` | `z` `esty` | 89, 9673 | 91, 14197 |
+
+The models shared 11 distinct tokens. Each had a different ID in the two models. None of the 11 embedding vectors matched exactly, and none of the 8,448 corresponding coordinates were equal.
+
+To reproduce the [saved comparison](comparisons/gpt2-pythia.json), run this command from the repository root.
+
+```sh
+python -m uv run --locked scripts/compare_models.py experiments/ze/results gpt2 pythia
 ```
 
 ## Raw Experimental Data
