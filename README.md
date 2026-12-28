@@ -34,7 +34,35 @@ For each of the six models, the analysis covers four steps.
 
 Each input is a single lowercase word with no leading space or added special tokens. This phase uses no prompts or text generation.
 
+## Phase 2 — Lexical Reference
+
+[Princeton WordNet 3.0](https://wordnet.princeton.edu/), accessed through [NLTK](https://www.nltk.org/howto/wordnet.html), provides a shared vocabulary of definitions, word senses, and semantic relationships.
+
+- 155,287 unique lexical strings
+- 117,659 synsets
+- 206,941 word-sense pairs
+
+### Experimental Design
+
+Each architecture offers a different perspective on lexical meaning.
+
+#### Encoder — A and A′
+
+Examine a word and its corresponding definition independently, comparing their internal representations across layers.
+
+#### Decoder — A → B
+
+Trace the computational progression from a word to its supplied definition through teacher forcing, examining successive token predictions.
+
+#### Encoder-Decoder — A and A′, A → B
+
+Investigate both representational relationships and sequential computation, examining how cross-attention connects the encoder and decoder.
+
+## Experiments
+
 ### Experiment 1 — Ze
+
+**Phase:** 1 — Lexical Mapping
 
 **Selection criteria:** 10 words, 4–7 letters, beginning with `ze`.
 
@@ -97,30 +125,6 @@ The table shows one model from each architecture that tokenized `ze` separately 
 Within each of these models, both words shared the same `ze` token ID. All 768 values in its raw input embedding matched exactly between the two words.
 
 [View the raw experimental data](experiments/ze/results/) (`experiments/ze/results/`)
-
-## Phase 2 — Lexical Reference
-
-[Princeton WordNet 3.0](https://wordnet.princeton.edu/), accessed through [NLTK](https://www.nltk.org/howto/wordnet.html), provides a shared vocabulary of definitions, word senses, and semantic relationships.
-
-- 155,287 unique lexical strings
-- 117,659 synsets
-- 206,941 word-sense pairs
-
-### Experimental Design
-
-Each architecture offers a different perspective on lexical meaning.
-
-#### Encoder — A and A′
-
-Examine a word and its corresponding definition independently, comparing their internal representations across layers.
-
-#### Decoder — A → B
-
-Trace the computational progression from a word to its supplied definition through teacher forcing, examining successive token predictions.
-
-#### Encoder-Decoder — A and A′, A → B
-
-Investigate both representational relationships and sequential computation, examining how cross-attention connects the encoder and decoder.
 
 ## Reproducing the Environment
 
