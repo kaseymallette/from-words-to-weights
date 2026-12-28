@@ -109,6 +109,8 @@ Within each model, do words from different morphological families share the same
 
 **Selection criteria:** Ten word families whose base words begin with `a` and can function as verbs.
 
+**Base words:** `absorb, accept, act, adopt, align, answer, appear, appoint, arm, ask`
+
 **Research question**
 
 How often does each tokenizer preserve a base word’s token sequence in its inflected forms and derived words?
