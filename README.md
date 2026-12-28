@@ -60,7 +60,7 @@ Investigate both representational relationships and sequential computation, exam
 
 ## Experiments
 
-### Experiment 1 — Ze
+### [Experiment 1 — Ze](experiments/ze/README.md)
 
 **Phase:** 1 — Lexical Mapping
 
@@ -72,32 +72,13 @@ Investigate both representational relationships and sequential computation, exam
 
 Within each model, do words from different morphological families share the same token `ze`?
 
-The ten words form six groups for this analysis. Each group counts once if at least one member contains the exact token `ze`. For example, *zeal* and *zealous* count as two words but one family.
+#### Scripts Used
 
-| Family | Words in the experiment |
+| Script | Purpose |
 |---|---|
-| zeal | zeal, zealous |
-| zest | zest, zesty |
-| zero | zero, zeros, zeroed |
-| zebra | zebra |
-| zenith | zenith |
-| zephyr | zephyr |
-
-#### Running Experiment 1
-
-From the repository root, run the following command with the locked environment. WordNet is unnecessary for this phase.
-
-```sh
-python -m uv run --locked scripts/lexical_mapping.py experiments/ze/ze.txt --output-root experiments/ze/results
-```
-
-The script requires a [word list](experiments/ze/ze.txt) with one lowercase word per line and an output directory. It loads one pinned model at a time and writes a JSON file for each word and model. Rerunning the command replaces matching files in [experiments/ze/results/](experiments/ze/results/).
-
-Run [check_ze.py](scripts/check_ze.py) to count matching words and families in the saved results. The script checks that the token ID matches across words within each model. It does not reload the models.
-
-```sh
-python -m uv run --locked scripts/check_ze.py
-```
+| [lexical_mapping.py](scripts/lexical_mapping.py) | Extract tokens, token IDs, and raw input embeddings. |
+| [check_ze.py](scripts/check_ze.py) | Identify shared `ze` tokens across words and morphological families. |
+| [compare_models.py](scripts/compare_models.py) | Compare tokenization, vocabulary indexing, and embeddings across models. |
 
 #### Results
 
@@ -112,19 +93,7 @@ python -m uv run --locked scripts/check_ze.py
 | Encoder-decoder | BART | 0/6 | 0/10 | — | None |
 | Encoder-decoder | T5 | 3/6 | 4/10 | 776 | zeal, zealous, zebra, zephyr |
 
-##### Zeal and Zephyr
-
-The table shows one model from each architecture that tokenized `ze` separately in both [*zeal*](experiments/ze/results/zeal/) and [*zephyr*](experiments/ze/results/zephyr/).
-
-| Architecture | Model | zeal | zephyr |
-|---|---|---|---|
-| Encoder | ModernBERT | **`ze`** `al` | **`ze`** `ph` `yr` |
-| Decoder | Pythia | **`ze`** `al` | **`ze`** `ph` `yr` |
-| Encoder-decoder | T5 | `▁` **`ze`** `al` | `▁` **`ze`** `phy` `r` |
-
-Within each of these models, both words shared the same `ze` token ID. All 768 values in its raw input embedding matched exactly between the two words.
-
-[View the raw experimental data](experiments/ze/results/) (`experiments/ze/results/`)
+[View the full experiment, reproduction commands, and results](experiments/ze/README.md).
 
 ## Reproducing the Environment
 
