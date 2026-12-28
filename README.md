@@ -36,7 +36,7 @@ Each input is a single lowercase word with no leading space or added special tok
 
 ### Morphological Reference
 
-The [British and American Word Families Project (BAWF)](https://cgg-projects.github.io/BAWF_V1/) provides the word forms, family groupings, and morphological annotations used in [Experiment 2](experiments/a/README.md). Its frequency data helped identify candidate word families.
+The [British and American Word Families Project (BAWF)](https://cgg-projects.github.io/BAWF_V1/) provides the word forms, family groupings, and morphological annotations used in [Experiment 2](experiments/a-word-families/README.md). Its frequency data helped identify candidate word families.
 
 Clarence Green, Elfrieda H. Hiebert, and Averil Coxhead describe the database in their [2026 study in *Frontiers in Psychology*](https://doi.org/10.3389/fpsyg.2026.1985734). The dataset revision and checksum are recorded in [inputs.toml](inputs.toml).
 
@@ -103,7 +103,7 @@ Within each model, do words from different morphological families share the same
 
 [View the full experiment, reproduction commands, and results](experiments/ze/README.md).
 
-### [Experiment 2 — A: Word Families](experiments/a/README.md)
+### [Experiment 2 — A Word Families](experiments/a-word-families/README.md)
 
 **Phase:** 1 — Lexical Mapping
 
@@ -113,7 +113,7 @@ Within each model, do words from different morphological families share the same
 
 How often does each tokenizer preserve a base word’s token sequence in its inflected forms and derived words?
 
-The [BAWF search script](scripts/search_bawf.py) retrieved [499 records](experiments/a/families.json) for the [ten selected bases](experiments/a/bases.txt). Model extraction has not started.
+The [BAWF search script](scripts/search_bawf.py) retrieved [499 records](experiments/a-word-families/families.json) for the [ten selected bases](experiments/a-word-families/bases.txt). Model extraction has not started.
 
 ## Reproducing the Environment
 

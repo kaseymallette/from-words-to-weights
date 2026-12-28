@@ -1,4 +1,4 @@
-# Experiment 2 — A: Word Families
+# Experiment 2 — A Word Families
 
 **Phase:** 1 — Lexical Mapping · **Status:** Ten bases selected, family records under review
 
@@ -48,8 +48,8 @@ From the repository root, prepare the pinned WordNet archive and reproduce the c
 
 ```sh
 python -m uv run --locked scripts/prepare_wordnet.py
-python -m uv run --locked scripts/search_bawf.py --prefix a --limit 46 --output experiments/a/candidates.json
-python -m uv run --locked scripts/search_bawf.py --bases experiments/a/bases.txt --output experiments/a/families.json
+python -m uv run --locked scripts/search_bawf.py --prefix a --limit 46 --output experiments/a-word-families/candidates.json
+python -m uv run --locked scripts/search_bawf.py --bases experiments/a-word-families/bases.txt --output experiments/a-word-families/families.json
 ```
 
 To inspect an entire BAWF family without the ranking filters, search by exact baseword. The columns show the word, lemma, and word Zipf frequency.
