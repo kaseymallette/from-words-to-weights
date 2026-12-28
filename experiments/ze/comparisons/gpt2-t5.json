@@ -1,0 +1,148 @@
+{
+  "left": {
+    "name": "gpt2",
+    "model": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "right": {
+    "name": "t5",
+    "model": "google-t5/t5-base",
+    "revision": "a9723ea7f1b39c1eae772870f3b547bf6ef7e6c1"
+  },
+  "summary": {
+    "words": 10,
+    "identical_sequences": 0,
+    "shared_tokens": 1,
+    "matching_ids": 0,
+    "identical_vectors": 0,
+    "equal_coordinates": 0,
+    "total_coordinates": 768
+  },
+  "words": {
+    "zeal": {
+      "left": [
+        "z",
+        "eal"
+      ],
+      "right": [
+        "▁",
+        "ze",
+        "al"
+      ],
+      "identical": false
+    },
+    "zealous": {
+      "left": [
+        "z",
+        "ealous"
+      ],
+      "right": [
+        "▁",
+        "ze",
+        "al",
+        "ous"
+      ],
+      "identical": false
+    },
+    "zebra": {
+      "left": [
+        "z",
+        "ebra"
+      ],
+      "right": [
+        "▁",
+        "ze",
+        "bra"
+      ],
+      "identical": false
+    },
+    "zenith": {
+      "left": [
+        "zen",
+        "ith"
+      ],
+      "right": [
+        "▁",
+        "zen",
+        "i",
+        "th"
+      ],
+      "identical": false
+    },
+    "zephyr": {
+      "left": [
+        "z",
+        "eph",
+        "yr"
+      ],
+      "right": [
+        "▁",
+        "ze",
+        "phy",
+        "r"
+      ],
+      "identical": false
+    },
+    "zero": {
+      "left": [
+        "zero"
+      ],
+      "right": [
+        "▁zero"
+      ],
+      "identical": false
+    },
+    "zeroed": {
+      "left": [
+        "zero",
+        "ed"
+      ],
+      "right": [
+        "▁zero",
+        "e",
+        "d"
+      ],
+      "identical": false
+    },
+    "zeros": {
+      "left": [
+        "zer",
+        "os"
+      ],
+      "right": [
+        "▁zero",
+        "s"
+      ],
+      "identical": false
+    },
+    "zest": {
+      "left": [
+        "z",
+        "est"
+      ],
+      "right": [
+        "▁zest"
+      ],
+      "identical": false
+    },
+    "zesty": {
+      "left": [
+        "z",
+        "esty"
+      ],
+      "right": [
+        "▁zest",
+        "y"
+      ],
+      "identical": false
+    }
+  },
+  "shared_tokens": {
+    "zen": {
+      "left_id": 4801,
+      "right_id": 1847,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    }
+  }
+}

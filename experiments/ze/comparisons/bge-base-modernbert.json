@@ -1,0 +1,146 @@
+{
+  "left": {
+    "name": "bge-base",
+    "model": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+  },
+  "right": {
+    "name": "modernbert",
+    "model": "answerdotai/ModernBERT-base",
+    "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8"
+  },
+  "summary": {
+    "words": 10,
+    "identical_sequences": 1,
+    "shared_tokens": 2,
+    "matching_ids": 0,
+    "identical_vectors": 0,
+    "equal_coordinates": 0,
+    "total_coordinates": 1536
+  },
+  "words": {
+    "zeal": {
+      "left": [
+        "ze",
+        "##al"
+      ],
+      "right": [
+        "ze",
+        "al"
+      ],
+      "identical": false
+    },
+    "zealous": {
+      "left": [
+        "ze",
+        "##alo",
+        "##us"
+      ],
+      "right": [
+        "ze",
+        "alous"
+      ],
+      "identical": false
+    },
+    "zebra": {
+      "left": [
+        "zebra"
+      ],
+      "right": [
+        "z",
+        "ebra"
+      ],
+      "identical": false
+    },
+    "zenith": {
+      "left": [
+        "zenith"
+      ],
+      "right": [
+        "zen",
+        "ith"
+      ],
+      "identical": false
+    },
+    "zephyr": {
+      "left": [
+        "ze",
+        "##phy",
+        "##r"
+      ],
+      "right": [
+        "ze",
+        "ph",
+        "yr"
+      ],
+      "identical": false
+    },
+    "zero": {
+      "left": [
+        "zero"
+      ],
+      "right": [
+        "zero"
+      ],
+      "identical": true
+    },
+    "zeroed": {
+      "left": [
+        "zero",
+        "##ed"
+      ],
+      "right": [
+        "zero",
+        "ed"
+      ],
+      "identical": false
+    },
+    "zeros": {
+      "left": [
+        "zero",
+        "##s"
+      ],
+      "right": [
+        "zer",
+        "os"
+      ],
+      "identical": false
+    },
+    "zest": {
+      "left": [
+        "ze",
+        "##st"
+      ],
+      "right": [
+        "z",
+        "est"
+      ],
+      "identical": false
+    },
+    "zesty": {
+      "left": [
+        "ze",
+        "##sty"
+      ],
+      "right": [
+        "z",
+        "esty"
+      ],
+      "identical": false
+    }
+  },
+  "shared_tokens": {
+    "ze": {
+      "left_id": 27838,
+      "right_id": 2721,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "zero": {
+      "left_id": 5717,
+      "right_id": 10528,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    }
+  }
+}

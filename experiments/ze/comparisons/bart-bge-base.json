@@ -1,0 +1,140 @@
+{
+  "left": {
+    "name": "bart",
+    "model": "facebook/bart-base",
+    "revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177"
+  },
+  "right": {
+    "name": "bge-base",
+    "model": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+  },
+  "summary": {
+    "words": 10,
+    "identical_sequences": 1,
+    "shared_tokens": 1,
+    "matching_ids": 0,
+    "identical_vectors": 0,
+    "equal_coordinates": 0,
+    "total_coordinates": 768
+  },
+  "words": {
+    "zeal": {
+      "left": [
+        "z",
+        "eal"
+      ],
+      "right": [
+        "ze",
+        "##al"
+      ],
+      "identical": false
+    },
+    "zealous": {
+      "left": [
+        "z",
+        "ealous"
+      ],
+      "right": [
+        "ze",
+        "##alo",
+        "##us"
+      ],
+      "identical": false
+    },
+    "zebra": {
+      "left": [
+        "z",
+        "ebra"
+      ],
+      "right": [
+        "zebra"
+      ],
+      "identical": false
+    },
+    "zenith": {
+      "left": [
+        "zen",
+        "ith"
+      ],
+      "right": [
+        "zenith"
+      ],
+      "identical": false
+    },
+    "zephyr": {
+      "left": [
+        "z",
+        "eph",
+        "yr"
+      ],
+      "right": [
+        "ze",
+        "##phy",
+        "##r"
+      ],
+      "identical": false
+    },
+    "zero": {
+      "left": [
+        "zero"
+      ],
+      "right": [
+        "zero"
+      ],
+      "identical": true
+    },
+    "zeroed": {
+      "left": [
+        "zero",
+        "ed"
+      ],
+      "right": [
+        "zero",
+        "##ed"
+      ],
+      "identical": false
+    },
+    "zeros": {
+      "left": [
+        "zer",
+        "os"
+      ],
+      "right": [
+        "zero",
+        "##s"
+      ],
+      "identical": false
+    },
+    "zest": {
+      "left": [
+        "z",
+        "est"
+      ],
+      "right": [
+        "ze",
+        "##st"
+      ],
+      "identical": false
+    },
+    "zesty": {
+      "left": [
+        "z",
+        "esty"
+      ],
+      "right": [
+        "ze",
+        "##sty"
+      ],
+      "identical": false
+    }
+  },
+  "shared_tokens": {
+    "zero": {
+      "left_id": 18556,
+      "right_id": 5717,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    }
+  }
+}

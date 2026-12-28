@@ -1,0 +1,219 @@
+{
+  "left": {
+    "name": "bart",
+    "model": "facebook/bart-base",
+    "revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177"
+  },
+  "right": {
+    "name": "gpt2",
+    "model": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "summary": {
+    "words": 10,
+    "identical_sequences": 10,
+    "shared_tokens": 14,
+    "matching_ids": 0,
+    "identical_vectors": 0,
+    "equal_coordinates": 0,
+    "total_coordinates": 10752
+  },
+  "words": {
+    "zeal": {
+      "left": [
+        "z",
+        "eal"
+      ],
+      "right": [
+        "z",
+        "eal"
+      ],
+      "identical": true
+    },
+    "zealous": {
+      "left": [
+        "z",
+        "ealous"
+      ],
+      "right": [
+        "z",
+        "ealous"
+      ],
+      "identical": true
+    },
+    "zebra": {
+      "left": [
+        "z",
+        "ebra"
+      ],
+      "right": [
+        "z",
+        "ebra"
+      ],
+      "identical": true
+    },
+    "zenith": {
+      "left": [
+        "zen",
+        "ith"
+      ],
+      "right": [
+        "zen",
+        "ith"
+      ],
+      "identical": true
+    },
+    "zephyr": {
+      "left": [
+        "z",
+        "eph",
+        "yr"
+      ],
+      "right": [
+        "z",
+        "eph",
+        "yr"
+      ],
+      "identical": true
+    },
+    "zero": {
+      "left": [
+        "zero"
+      ],
+      "right": [
+        "zero"
+      ],
+      "identical": true
+    },
+    "zeroed": {
+      "left": [
+        "zero",
+        "ed"
+      ],
+      "right": [
+        "zero",
+        "ed"
+      ],
+      "identical": true
+    },
+    "zeros": {
+      "left": [
+        "zer",
+        "os"
+      ],
+      "right": [
+        "zer",
+        "os"
+      ],
+      "identical": true
+    },
+    "zest": {
+      "left": [
+        "z",
+        "est"
+      ],
+      "right": [
+        "z",
+        "est"
+      ],
+      "identical": true
+    },
+    "zesty": {
+      "left": [
+        "z",
+        "esty"
+      ],
+      "right": [
+        "z",
+        "esty"
+      ],
+      "identical": true
+    }
+  },
+  "shared_tokens": {
+    "eal": {
+      "left_id": 18696,
+      "right_id": 2287,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "ealous": {
+      "left_id": 30783,
+      "right_id": 15746,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "ebra": {
+      "left_id": 31898,
+      "right_id": 37052,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "ed": {
+      "left_id": 196,
+      "right_id": 276,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "eph": {
+      "left_id": 35699,
+      "right_id": 27446,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "est": {
+      "left_id": 990,
+      "right_id": 395,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "esty": {
+      "left_id": 27668,
+      "right_id": 9673,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "ith": {
+      "left_id": 3432,
+      "right_id": 342,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "os": {
+      "left_id": 366,
+      "right_id": 418,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "yr": {
+      "left_id": 4503,
+      "right_id": 2417,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "z": {
+      "left_id": 329,
+      "right_id": 89,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "zen": {
+      "left_id": 7889,
+      "right_id": 4801,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "zer": {
+      "left_id": 6403,
+      "right_id": 9107,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    },
+    "zero": {
+      "left_id": 18556,
+      "right_id": 22570,
+      "equal_coordinates": 0,
+      "dimensions": 768
+    }
+  }
+}
