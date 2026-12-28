@@ -56,7 +56,13 @@ Clarence Green, Elfrieda H. Hiebert, and Averil Coxhead describe the database in
 
 ## Experiments
 
-### [Experiment 1 — Ze](experiments/ze/README.md)
+| Experiment | Linguistic focus | Selection criteria | Distinct vocabulary | Reference |
+|---|---|---|---:|---|
+| [1 — Ze](experiments/ze/README.md) | Orthography | Words beginning with `ze`, 4–7 letters long | 10 words | [Selected words](experiments/ze/ze.txt) |
+| [2 — A Word Families](experiments/a-word-families/README.md) | Morphology | 10 word families whose base verbs begin with `a` | 499 words | [BAWF](https://cgg-projects.github.io/BAWF_V1/) |
+| [3 — Emotions](experiments/emotions/README.md) | Lexical semantics | 46 direct synonyms of *emotion* and their synonyms, limited to *strongest* and *strong* at both steps | 1,282 words | [Thesaurus.com](https://www.thesaurus.com/browse/emotion) |
+
+### Experiment 1 — Ze
 
 **Phase:** 1 — Lexical Mapping
 
@@ -103,7 +109,7 @@ Within each model, do words from different morphological families share the same
 
 [View the full experiment, reproduction commands, and results](experiments/ze/README.md).
 
-### [Experiment 2 — A Word Families](experiments/a-word-families/README.md)
+### Experiment 2 — A Word Families
 
 **Phase:** 1 — Lexical Mapping
 
@@ -116,6 +122,23 @@ Within each model, do words from different morphological families share the same
 How often does each tokenizer preserve a base word’s token sequence in its inflected forms and derived words?
 
 The [BAWF search script](scripts/search_bawf.py) retrieved [499 records](experiments/a-word-families/families.json) for the [ten selected bases](experiments/a-word-families/bases.txt). Model extraction has not started.
+
+### Experiment 3 — Emotions
+
+**Phase:** 1 — Lexical Mapping · **Status:** Synonym links under review
+
+**Research question**
+
+Within each model, how does embedding similarity to *emotion* change from direct synonyms to synonyms of those synonyms?
+
+The [full vocabulary](experiments/emotions/synonyms.json) contains **1,282 distinct words**, including *emotion* and all 46 direct synonyms. Both steps retain only *strongest* and *strong* synonyms. The path *emotion → zeal → zest* connects two words from Experiment 1.
+
+| Selection | Count |
+|---|---:|
+| Reference word (*emotion*) | 1 |
+| Direct synonyms (23 strongest, 23 strong) | 46 |
+| Additional distinct words | 1,235 |
+| **Total distinct words** | **1,282** |
 
 ## Reproducing the Environment
 

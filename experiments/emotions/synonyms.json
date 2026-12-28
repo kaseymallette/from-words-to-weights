@@ -1,0 +1,7587 @@
+{
+  "reference": "emotion",
+  "by_word": {
+    "emotion": {
+      "distinct_count": 46,
+      "strongest": [
+        "affection",
+        "anger",
+        "concern",
+        "desire",
+        "despair",
+        "empathy",
+        "excitement",
+        "feeling",
+        "fervor",
+        "grief",
+        "happiness",
+        "joy",
+        "love",
+        "passion",
+        "pride",
+        "rage",
+        "remorse",
+        "sadness",
+        "sentiment",
+        "shame",
+        "sorrow",
+        "sympathy",
+        "warmth"
+      ],
+      "strong": [
+        "affect",
+        "agitation",
+        "ardor",
+        "commotion",
+        "despondency",
+        "disturbance",
+        "drive",
+        "ecstasy",
+        "elation",
+        "excitability",
+        "inspiration",
+        "melancholy",
+        "perturbation",
+        "responsiveness",
+        "satisfaction",
+        "sensation",
+        "sensibility",
+        "sensitiveness",
+        "thrill",
+        "tremor",
+        "vehemence",
+        "vibes",
+        "zeal"
+      ],
+      "both": []
+    },
+    "affection": {
+      "distinct_count": 32,
+      "strongest": [
+        "care",
+        "closeness",
+        "desire",
+        "devotion",
+        "emotion",
+        "feeling",
+        "friendship",
+        "kindness",
+        "love",
+        "passion",
+        "sentiment",
+        "tenderness",
+        "warmth"
+      ],
+      "strong": [
+        "ardor",
+        "attachment",
+        "case",
+        "concern",
+        "crush",
+        "endearment",
+        "friendliness",
+        "hankering",
+        "heart",
+        "inclination",
+        "itch",
+        "liking",
+        "predilection",
+        "propensity",
+        "regard",
+        "shine",
+        "solicitude",
+        "weakness",
+        "yen"
+      ],
+      "both": []
+    },
+    "anger": {
+      "distinct_count": 56,
+      "strongest": [
+        "aggravate",
+        "annoy",
+        "annoyance",
+        "antagonize",
+        "enrage",
+        "exasperation",
+        "fury",
+        "impatience",
+        "incense",
+        "indignation",
+        "inflame",
+        "infuriate",
+        "ire",
+        "irritation",
+        "outrage",
+        "provoke",
+        "rage",
+        "rankle",
+        "resentment",
+        "rile",
+        "wrath"
+      ],
+      "strong": [
+        "acerbate",
+        "acrimony",
+        "affront",
+        "agitate",
+        "animosity",
+        "antagonism",
+        "bait",
+        "boil",
+        "bristle",
+        "disapprobation",
+        "displease",
+        "displeasure",
+        "embitter",
+        "enmity",
+        "exasperate",
+        "hatred",
+        "infuriation",
+        "irascibility",
+        "irritability",
+        "irritate",
+        "madden",
+        "miff",
+        "offend",
+        "peevishness",
+        "petulance",
+        "pique",
+        "rankling",
+        "rant",
+        "rave",
+        "seethe",
+        "stew",
+        "temper",
+        "umbrage",
+        "vex",
+        "vexation"
+      ],
+      "both": []
+    },
+    "concern": {
+      "distinct_count": 37,
+      "strongest": [
+        "bother",
+        "burden",
+        "business",
+        "care",
+        "consideration",
+        "disturb",
+        "heed",
+        "interest",
+        "involve",
+        "perturb",
+        "regard",
+        "responsibility",
+        "solicitude",
+        "trouble",
+        "worry"
+      ],
+      "strong": [
+        "affair",
+        "affect",
+        "anxiety",
+        "anxiousness",
+        "apprehension",
+        "apprehensiveness",
+        "charge",
+        "disquiet",
+        "distress",
+        "influence",
+        "involvement",
+        "job",
+        "matter",
+        "mission",
+        "occupation",
+        "solicitousness",
+        "task",
+        "thoughtfulness",
+        "touch",
+        "unease",
+        "uneasiness",
+        "upset",
+        "worry"
+      ],
+      "both": [
+        "worry"
+      ]
+    },
+    "desire": {
+      "distinct_count": 70,
+      "strongest": [
+        "ambition",
+        "appeal",
+        "appetite",
+        "aspiration",
+        "covet",
+        "crave",
+        "craving",
+        "devotion",
+        "eagerness",
+        "fascination",
+        "greed",
+        "hope",
+        "hunger",
+        "inclination",
+        "love",
+        "lust",
+        "motive",
+        "need",
+        "passion",
+        "seek",
+        "thirst",
+        "want",
+        "will",
+        "wish",
+        "yearning"
+      ],
+      "strong": [
+        "admiration",
+        "ardor",
+        "attraction",
+        "avidity",
+        "beg",
+        "bespeak",
+        "concupiscence",
+        "covetousness",
+        "craze",
+        "cupidity",
+        "desiderate",
+        "doting",
+        "entreat",
+        "entreaty",
+        "fancy",
+        "fervor",
+        "fondness",
+        "frenzy",
+        "hankering",
+        "importune",
+        "importunity",
+        "infatuation",
+        "itch",
+        "lasciviousness",
+        "lechery",
+        "libido",
+        "like",
+        "liking",
+        "mania",
+        "petition",
+        "pine",
+        "predilection",
+        "proclivity",
+        "propensity",
+        "rapaciousness",
+        "rapture",
+        "ravenousness",
+        "relish",
+        "salacity",
+        "solicit",
+        "solicitation",
+        "solicitude",
+        "supplication",
+        "thirst",
+        "urge",
+        "voracity",
+        "want"
+      ],
+      "both": [
+        "thirst",
+        "want"
+      ]
+    },
+    "despair": {
+      "distinct_count": 26,
+      "strongest": [
+        "anguish",
+        "desperation",
+        "despondency",
+        "discouragement",
+        "gloom",
+        "melancholy",
+        "misery",
+        "pain",
+        "sorrow"
+      ],
+      "strong": [
+        "abandon",
+        "dejection",
+        "despond",
+        "destroy",
+        "disheartenment",
+        "drop",
+        "flatten",
+        "forlornness",
+        "ordeal",
+        "relinquish",
+        "renounce",
+        "resign",
+        "surrender",
+        "trial",
+        "tribulation",
+        "wretchedness",
+        "yield"
+      ],
+      "both": []
+    },
+    "empathy": {
+      "distinct_count": 12,
+      "strongest": [
+        "affinity",
+        "compassion",
+        "identification",
+        "insight",
+        "pity",
+        "rapport",
+        "understanding",
+        "warmth"
+      ],
+      "strong": [
+        "concord",
+        "responsiveness",
+        "soul",
+        "sympathy"
+      ],
+      "both": []
+    },
+    "excitement": {
+      "distinct_count": 53,
+      "strongest": [
+        "adventure",
+        "buzz",
+        "commotion",
+        "confusion",
+        "drama",
+        "elation",
+        "emotion",
+        "feeling",
+        "frenzy",
+        "furor",
+        "fuss",
+        "hysteria",
+        "motivation",
+        "passion",
+        "rage",
+        "thrill",
+        "trepidation",
+        "tumult",
+        "turmoil",
+        "warmth"
+      ],
+      "strong": [
+        "action",
+        "activity",
+        "ado",
+        "agitation",
+        "animation",
+        "bother",
+        "discomposure",
+        "disturbance",
+        "dither",
+        "excitation",
+        "ferment",
+        "fever",
+        "flurry",
+        "heat",
+        "hubbub",
+        "hullabaloo",
+        "hurry",
+        "impulse",
+        "instigation",
+        "intoxication",
+        "kicks",
+        "melodrama",
+        "motive",
+        "movement",
+        "perturbation",
+        "provocation",
+        "stimulation",
+        "stimulus",
+        "stir",
+        "titillation",
+        "to-do",
+        "urge",
+        "wildness"
+      ],
+      "both": []
+    },
+    "feeling": {
+      "distinct_count": 89,
+      "strongest": [
+        "affection",
+        "appreciation",
+        "apprehension",
+        "atmosphere",
+        "aura",
+        "awareness",
+        "behavior",
+        "belief",
+        "compassion",
+        "concern",
+        "culture",
+        "emotion",
+        "excitement",
+        "feel",
+        "impression",
+        "instinct",
+        "intensity",
+        "mood",
+        "notion",
+        "opinion",
+        "pain",
+        "passion",
+        "perception",
+        "pleasure",
+        "quality",
+        "reaction",
+        "sense",
+        "sensitivity",
+        "sentiment",
+        "spirit",
+        "suspicion",
+        "sympathy",
+        "taste",
+        "thought",
+        "understanding",
+        "view",
+        "warmth"
+      ],
+      "strong": [
+        "action",
+        "activity",
+        "air",
+        "ardor",
+        "capacity",
+        "consciousness",
+        "conviction",
+        "cultivation",
+        "delicacy",
+        "discernment",
+        "discrimination",
+        "empathy",
+        "enjoyment",
+        "excitability",
+        "excitation",
+        "eye",
+        "faculty",
+        "fervor",
+        "fondness",
+        "heat",
+        "hunch",
+        "imagination",
+        "imprint",
+        "inclination",
+        "inkling",
+        "innervation",
+        "intelligence",
+        "intuition",
+        "judgment",
+        "keenness",
+        "mind",
+        "motility",
+        "outlook",
+        "palpability",
+        "pathos",
+        "perceiving",
+        "persuasion",
+        "pity",
+        "presentiment",
+        "receptivity",
+        "refinement",
+        "reflex",
+        "responsiveness",
+        "semblance",
+        "sensibility",
+        "sensuality",
+        "sentimentality",
+        "sharpness",
+        "tactility",
+        "tangibility",
+        "tenderness",
+        "titillation"
+      ],
+      "both": []
+    },
+    "fervor": {
+      "distinct_count": 26,
+      "strongest": [
+        "ardor",
+        "earnestness",
+        "intensity",
+        "passion",
+        "piety",
+        "seriousness",
+        "sincerity",
+        "warmth",
+        "zeal"
+      ],
+      "strong": [
+        "animation",
+        "devoutness",
+        "eagerness",
+        "fervency",
+        "fire",
+        "heartiness",
+        "heat",
+        "hurrah",
+        "jazz",
+        "love",
+        "oomph",
+        "piousness",
+        "religiousness",
+        "solemnity",
+        "vehemence",
+        "weakness",
+        "wholeheartedness"
+      ],
+      "both": []
+    },
+    "grief": {
+      "distinct_count": 44,
+      "strongest": [
+        "agony",
+        "anguish",
+        "bereavement",
+        "despair",
+        "discomfort",
+        "gloom",
+        "heartache",
+        "heartbreak",
+        "melancholy",
+        "misery",
+        "mourning",
+        "pain",
+        "regret",
+        "remorse",
+        "sadness",
+        "sorrow",
+        "trouble",
+        "unhappiness",
+        "woe",
+        "worry"
+      ],
+      "strong": [
+        "affliction",
+        "care",
+        "dejection",
+        "depression",
+        "desolation",
+        "despondency",
+        "disquiet",
+        "distress",
+        "dole",
+        "dolor",
+        "grievance",
+        "harassment",
+        "infelicity",
+        "lamentation",
+        "malaise",
+        "mortification",
+        "mournfulness",
+        "purgatory",
+        "rue",
+        "torture",
+        "trial",
+        "tribulation",
+        "vexation",
+        "wretchedness"
+      ],
+      "both": []
+    },
+    "happiness": {
+      "distinct_count": 40,
+      "strongest": [
+        "bliss",
+        "contentment",
+        "delight",
+        "elation",
+        "enjoyment",
+        "euphoria",
+        "exhilaration",
+        "glee",
+        "joy",
+        "jubilation",
+        "laughter",
+        "optimism",
+        "pleasure",
+        "prosperity",
+        "well-being"
+      ],
+      "strong": [
+        "beatitude",
+        "blessedness",
+        "cheer",
+        "cheerfulness",
+        "content",
+        "delectation",
+        "delirium",
+        "ecstasy",
+        "enchantment",
+        "exuberance",
+        "felicity",
+        "gaiety",
+        "geniality",
+        "gladness",
+        "hilarity",
+        "hopefulness",
+        "joviality",
+        "lightheartedness",
+        "merriment",
+        "mirth",
+        "paradise",
+        "playfulness",
+        "rejoicing",
+        "sanctity",
+        "vivacity"
+      ],
+      "both": []
+    },
+    "joy": {
+      "distinct_count": 46,
+      "strongest": [
+        "amusement",
+        "bliss",
+        "charm",
+        "cheer",
+        "comfort",
+        "delight",
+        "elation",
+        "glee",
+        "humor",
+        "pride",
+        "satisfaction",
+        "wonder"
+      ],
+      "strong": [
+        "alleviation",
+        "animation",
+        "delectation",
+        "diversion",
+        "ecstasy",
+        "exultation",
+        "exulting",
+        "felicity",
+        "festivity",
+        "frolic",
+        "fruition",
+        "gaiety",
+        "gem",
+        "gladness",
+        "gratification",
+        "hilarity",
+        "indulgence",
+        "jewel",
+        "jubilance",
+        "liveliness",
+        "luxury",
+        "merriment",
+        "mirth",
+        "prize",
+        "rapture",
+        "ravishment",
+        "refreshment",
+        "rejoicing",
+        "revelry",
+        "solace",
+        "sport",
+        "transport",
+        "treasure",
+        "treat"
+      ],
+      "both": []
+    },
+    "love": {
+      "distinct_count": 101,
+      "strongest": [
+        "admire",
+        "affection",
+        "appreciation",
+        "cherish",
+        "choose",
+        "devotion",
+        "embrace",
+        "emotion",
+        "feel",
+        "fondness",
+        "friendship",
+        "infatuation",
+        "kiss",
+        "lover",
+        "lust",
+        "passion",
+        "prefer",
+        "prize",
+        "respect",
+        "tenderness",
+        "treasure",
+        "worship",
+        "yearning"
+      ],
+      "strong": [
+        "Romeo",
+        "admirer",
+        "adulate",
+        "adulation",
+        "allegiance",
+        "amity",
+        "amorousness",
+        "amour",
+        "angel",
+        "ardor",
+        "attachment",
+        "beau",
+        "beloved",
+        "boyfriend",
+        "canonize",
+        "caress",
+        "case",
+        "cherishing",
+        "clasp",
+        "cling",
+        "cosset",
+        "court",
+        "crush",
+        "cuddle",
+        "darling",
+        "dear",
+        "dearest",
+        "deify",
+        "delight",
+        "devotedness",
+        "enchantment",
+        "enjoyment",
+        "esteem",
+        "exalt",
+        "fancy",
+        "fervor",
+        "fidelity",
+        "flame",
+        "fondle",
+        "girlfriend",
+        "glorify",
+        "hankering",
+        "hold",
+        "honey",
+        "hug",
+        "idolatry",
+        "idolize",
+        "inamorata",
+        "inamorato",
+        "inclination",
+        "involvement",
+        "lick",
+        "like",
+        "neck",
+        "paramour",
+        "partiality",
+        "pet",
+        "piety",
+        "press",
+        "rapture",
+        "regard",
+        "relish",
+        "sentiment",
+        "shine",
+        "soothe",
+        "spark",
+        "stroke",
+        "suitor",
+        "swain",
+        "sweet",
+        "sweetheart",
+        "truelove",
+        "tryst",
+        "valentine",
+        "venerate",
+        "weakness",
+        "woo",
+        "worship",
+        "zeal"
+      ],
+      "both": [
+        "worship"
+      ]
+    },
+    "passion": {
+      "distinct_count": 69,
+      "strongest": [
+        "affection",
+        "anger",
+        "appetite",
+        "ardor",
+        "craving",
+        "dedication",
+        "desire",
+        "devotion",
+        "enthusiasm",
+        "excitement",
+        "fascination",
+        "feeling",
+        "fervor",
+        "fondness",
+        "fury",
+        "intensity",
+        "joy",
+        "lust",
+        "obsession",
+        "rage",
+        "resentment",
+        "sentiment",
+        "spirit",
+        "temper",
+        "warmth",
+        "zeal"
+      ],
+      "strong": [
+        "agony",
+        "amorousness",
+        "amour",
+        "animation",
+        "attachment",
+        "concupiscence",
+        "craze",
+        "crush",
+        "distress",
+        "dolor",
+        "drive",
+        "eagerness",
+        "ecstasy",
+        "eroticism",
+        "fad",
+        "fancy",
+        "fire",
+        "fit",
+        "flare-up",
+        "frenzy",
+        "heat",
+        "hurrah",
+        "indignation",
+        "infatuation",
+        "ire",
+        "jazz",
+        "keenness",
+        "mania",
+        "misery",
+        "outbreak",
+        "outburst",
+        "paroxysm",
+        "prurience",
+        "rapture",
+        "storm",
+        "suffering",
+        "transport",
+        "urge",
+        "vehemence",
+        "weakness",
+        "wrath",
+        "yen",
+        "zest"
+      ],
+      "both": []
+    },
+    "pride": {
+      "distinct_count": 75,
+      "strongest": [
+        "congratulate",
+        "delight",
+        "dignity",
+        "disdain",
+        "ego",
+        "glory",
+        "happiness",
+        "honor",
+        "joy",
+        "pleasure",
+        "satisfaction",
+        "self-confidence",
+        "self-respect"
+      ],
+      "strong": [
+        "airs",
+        "boast",
+        "brag",
+        "choice",
+        "cockiness",
+        "conceit",
+        "condescension",
+        "contumely",
+        "cream",
+        "crow",
+        "disdainfulness",
+        "egoism",
+        "egotism",
+        "elite",
+        "exult",
+        "face",
+        "fat",
+        "felicitate",
+        "flower",
+        "gasconade",
+        "gem",
+        "gratification",
+        "haughtiness",
+        "hauteur",
+        "hubris",
+        "immodesty",
+        "insolence",
+        "jewel",
+        "loftiness",
+        "narcissism",
+        "overbear",
+        "overconfidence",
+        "patronage",
+        "pick",
+        "pique",
+        "plume",
+        "prance",
+        "preen",
+        "presume",
+        "presumption",
+        "pretension",
+        "pretentiousness",
+        "pridefulness",
+        "prime",
+        "prize",
+        "repletion",
+        "self-love",
+        "self-regard",
+        "self-satisfaction",
+        "self-sufficiency",
+        "self-worth",
+        "smugness",
+        "snobbery",
+        "strut",
+        "sufficiency",
+        "superciliousness",
+        "swagger",
+        "swell",
+        "top",
+        "vainglory",
+        "vanity",
+        "vaunt"
+      ],
+      "both": []
+    },
+    "rage": {
+      "distinct_count": 89,
+      "strongest": [
+        "animosity",
+        "bitterness",
+        "enthusiasm",
+        "erupt",
+        "exasperation",
+        "excitement",
+        "frenzy",
+        "furor",
+        "fury",
+        "indignation",
+        "irritation",
+        "madness",
+        "mania",
+        "obsession",
+        "outburst",
+        "passion",
+        "rampage",
+        "resentment",
+        "roar",
+        "seethe",
+        "tear",
+        "temper",
+        "violence"
+      ],
+      "strong": [
+        "acerbity",
+        "acrimony",
+        "agitation",
+        "apoplexy",
+        "asperity",
+        "blowup",
+        "bluster",
+        "bristle",
+        "caprice",
+        "chafe",
+        "chic",
+        "choler",
+        "conceit",
+        "convulsion",
+        "craze",
+        "crotchet",
+        "cry",
+        "dander",
+        "eruption",
+        "explosion",
+        "fad",
+        "fancy",
+        "fashion",
+        "ferment",
+        "ferocity",
+        "fireworks",
+        "freak",
+        "fret",
+        "fulminate",
+        "fume",
+        "gall",
+        "happening",
+        "heat",
+        "hemorrhage",
+        "huff",
+        "hysterics",
+        "in",
+        "ire",
+        "latest",
+        "mode",
+        "now",
+        "overflow",
+        "paroxysm",
+        "rampage",
+        "rant",
+        "rave",
+        "raving",
+        "scold",
+        "scream",
+        "spasm",
+        "spleen",
+        "splutter",
+        "squall",
+        "steam",
+        "storm",
+        "style",
+        "surge",
+        "tantrum",
+        "thing",
+        "umbrage",
+        "uproar",
+        "upset",
+        "vagary",
+        "vehemence",
+        "whim",
+        "wrath",
+        "yell"
+      ],
+      "both": [
+        "rampage"
+      ]
+    },
+    "remorse": {
+      "distinct_count": 18,
+      "strongest": [
+        "anguish",
+        "compassion",
+        "contrition",
+        "grief",
+        "guilt",
+        "penance",
+        "pity",
+        "regret",
+        "repentance",
+        "shame",
+        "sorrow"
+      ],
+      "strong": [
+        "attrition",
+        "compunction",
+        "contriteness",
+        "penitence",
+        "rue",
+        "ruefulness",
+        "self-reproach"
+      ],
+      "both": []
+    },
+    "sadness": {
+      "distinct_count": 34,
+      "strongest": [
+        "anguish",
+        "grief",
+        "heartache",
+        "heartbreak",
+        "hopelessness",
+        "melancholy",
+        "misery",
+        "mourning",
+        "poignancy",
+        "sorrow"
+      ],
+      "strong": [
+        "blahs",
+        "bleakness",
+        "bummer",
+        "cheerlessness",
+        "dejection",
+        "despondency",
+        "disconsolateness",
+        "dispiritedness",
+        "distress",
+        "dolefulness",
+        "dolor",
+        "downer",
+        "dysphoria",
+        "forlornness",
+        "funk",
+        "gloominess",
+        "letdown",
+        "listlessness",
+        "moodiness",
+        "mopes",
+        "mournfulness",
+        "sorrowfulness",
+        "tribulation",
+        "woe"
+      ],
+      "both": []
+    },
+    "sentiment": {
+      "distinct_count": 33,
+      "strongest": [
+        "attitude",
+        "bias",
+        "feeling",
+        "idea",
+        "opinion",
+        "passion",
+        "position",
+        "tendency",
+        "thought",
+        "view"
+      ],
+      "strong": [
+        "affect",
+        "conception",
+        "conviction",
+        "disposition",
+        "emotionalism",
+        "eye",
+        "inclination",
+        "inclining",
+        "judgment",
+        "leaning",
+        "mind",
+        "partiality",
+        "penchant",
+        "persuasion",
+        "posture",
+        "predilection",
+        "propensity",
+        "romanticism",
+        "sensibility",
+        "sentimentality",
+        "slant",
+        "softheartedness",
+        "tenderness"
+      ],
+      "both": []
+    },
+    "shame": {
+      "distinct_count": 46,
+      "strongest": [
+        "confusion",
+        "contempt",
+        "debase",
+        "discredit",
+        "dishonor",
+        "guilt",
+        "humiliate",
+        "humiliation",
+        "irritation",
+        "mortify",
+        "remorse",
+        "reproach",
+        "ridicule",
+        "scandal",
+        "stigma"
+      ],
+      "strong": [
+        "abash",
+        "abashment",
+        "blot",
+        "chagrin",
+        "compunction",
+        "confound",
+        "contrition",
+        "defile",
+        "degradation",
+        "degrade",
+        "derision",
+        "discomposure",
+        "disconcert",
+        "discredit",
+        "disesteem",
+        "dishonor",
+        "disrepute",
+        "humble",
+        "ignominy",
+        "infamy",
+        "mortification",
+        "obloquy",
+        "odium",
+        "opprobrium",
+        "pang",
+        "reproach",
+        "self-disgust",
+        "self-reproach",
+        "self-reproof",
+        "shamefacedness",
+        "smear",
+        "stain",
+        "stupefaction",
+        "treachery"
+      ],
+      "both": [
+        "discredit",
+        "dishonor",
+        "reproach"
+      ]
+    },
+    "sorrow": {
+      "distinct_count": 47,
+      "strongest": [
+        "agony",
+        "anguish",
+        "hardship",
+        "heartache",
+        "heartbreak",
+        "melancholy",
+        "misery",
+        "mourning",
+        "pain",
+        "regret",
+        "remorse",
+        "repentance",
+        "sadness",
+        "suffering",
+        "unhappiness",
+        "worry"
+      ],
+      "strong": [
+        "affliction",
+        "agonize",
+        "bemoan",
+        "bewail",
+        "blow",
+        "blues",
+        "care",
+        "catastrophe",
+        "dejection",
+        "deplore",
+        "depression",
+        "distress",
+        "dolor",
+        "grieve",
+        "grieving",
+        "groan",
+        "lament",
+        "lamenting",
+        "misfortune",
+        "moan",
+        "mourn",
+        "rain",
+        "regret",
+        "rue",
+        "sob",
+        "trial",
+        "tribulation",
+        "trouble",
+        "weep",
+        "weeping",
+        "woe",
+        "wretchedness"
+      ],
+      "both": [
+        "regret"
+      ]
+    },
+    "sympathy": {
+      "distinct_count": 37,
+      "strongest": [
+        "affinity",
+        "compassion",
+        "empathy",
+        "kindness",
+        "pity",
+        "sensitivity",
+        "understanding",
+        "unity",
+        "warmth"
+      ],
+      "strong": [
+        "accord",
+        "agreement",
+        "alliance",
+        "attraction",
+        "cheer",
+        "comfort",
+        "commiseration",
+        "concord",
+        "condolence",
+        "congeniality",
+        "connection",
+        "consolation",
+        "correspondence",
+        "encouragement",
+        "feelings",
+        "harmony",
+        "heart",
+        "kindliness",
+        "rapport",
+        "reassurance",
+        "responsiveness",
+        "rue",
+        "ruth",
+        "solace",
+        "tenderness",
+        "thoughtfulness",
+        "union",
+        "warmheartedness"
+      ],
+      "both": []
+    },
+    "warmth": {
+      "distinct_count": 24,
+      "strongest": [
+        "affection",
+        "compassion",
+        "enthusiasm",
+        "excitement",
+        "fervor",
+        "friendliness",
+        "glow",
+        "hospitality",
+        "kindness",
+        "passion",
+        "sincerity",
+        "spirit",
+        "sympathy"
+      ],
+      "strong": [
+        "amiability",
+        "ardor",
+        "cordiality",
+        "earnestness",
+        "emotions",
+        "feelings",
+        "fervency",
+        "vehemence",
+        "warmheartedness",
+        "warmness",
+        "zeal"
+      ],
+      "both": []
+    },
+    "affect": {
+      "distinct_count": 29,
+      "strongest": [
+        "adopt",
+        "alter",
+        "assume",
+        "change",
+        "concern",
+        "dissemble",
+        "disturb",
+        "imitate",
+        "impress",
+        "influence",
+        "involve",
+        "move",
+        "pretend",
+        "touch"
+      ],
+      "strong": [
+        "act",
+        "contrive",
+        "fake",
+        "feign",
+        "inspire",
+        "interest",
+        "involve",
+        "overcome",
+        "playact",
+        "pose",
+        "sham",
+        "simulate",
+        "stir",
+        "sway",
+        "transform",
+        "upset"
+      ],
+      "both": [
+        "involve"
+      ]
+    },
+    "agitation": {
+      "distinct_count": 9,
+      "strongest": [
+        "disturbance",
+        "turbulence",
+        "turmoil",
+        "unrest",
+        "upheaval"
+      ],
+      "strong": [
+        "commotion",
+        "discomposure",
+        "stirring",
+        "tizzy"
+      ],
+      "both": []
+    },
+    "ardor": {
+      "distinct_count": 23,
+      "strongest": [
+        "eagerness",
+        "earnestness",
+        "fervor",
+        "intensity",
+        "passion",
+        "warmth",
+        "zeal"
+      ],
+      "strong": [
+        "avidity",
+        "devotion",
+        "feeling",
+        "fierceness",
+        "fire",
+        "gusto",
+        "heat",
+        "jazz",
+        "keenness",
+        "oomph",
+        "spirit",
+        "vehemence",
+        "verve",
+        "weakness",
+        "zest",
+        "zing"
+      ],
+      "both": []
+    },
+    "commotion": {
+      "distinct_count": 48,
+      "strongest": [
+        "agitation",
+        "annoyance",
+        "brouhaha",
+        "bustle",
+        "confusion",
+        "excitement",
+        "ferment",
+        "flap",
+        "furor",
+        "fuss",
+        "hubbub",
+        "outcry",
+        "pandemonium",
+        "rebellion",
+        "revolt",
+        "tumult",
+        "turbulence",
+        "upheaval"
+      ],
+      "strong": [
+        "ado",
+        "backwash",
+        "ballyhoo",
+        "bedlam",
+        "clatter",
+        "combustion",
+        "convulsion",
+        "discomposure",
+        "disquiet",
+        "dither",
+        "fermentation",
+        "flurry",
+        "insurgence",
+        "insurrection",
+        "lather",
+        "mutiny",
+        "perturbation",
+        "pother",
+        "racket",
+        "riot",
+        "rumpus",
+        "stew",
+        "stir",
+        "to-do",
+        "uprising",
+        "upset",
+        "upturn",
+        "vexation",
+        "welter",
+        "whirl"
+      ],
+      "both": []
+    },
+    "despondency": {
+      "distinct_count": 5,
+      "strongest": [],
+      "strong": [
+        "depression",
+        "despair",
+        "gloom",
+        "grief",
+        "sadness"
+      ],
+      "both": []
+    },
+    "disturbance": {
+      "distinct_count": 50,
+      "strongest": [
+        "brawl",
+        "confusion",
+        "disorder",
+        "disruption",
+        "eruption",
+        "explosion",
+        "fracas",
+        "interruption",
+        "riot",
+        "shock",
+        "storm",
+        "tremor",
+        "turmoil",
+        "upheaval",
+        "uprising",
+        "violence"
+      ],
+      "strong": [
+        "agitation",
+        "annoyance",
+        "bother",
+        "brouhaha",
+        "clamor",
+        "convulsion",
+        "derangement",
+        "disarrangement",
+        "distraction",
+        "ferment",
+        "fisticuffs",
+        "flap",
+        "fray",
+        "fuss",
+        "hindrance",
+        "hubbub",
+        "hullabaloo",
+        "insurrection",
+        "intrusion",
+        "molestation",
+        "perturbation",
+        "quake",
+        "quarrel",
+        "racket",
+        "rampage",
+        "restlessness",
+        "ruckus",
+        "rumble",
+        "spasm",
+        "stink",
+        "stir",
+        "to-do",
+        "tumult",
+        "uproar"
+      ],
+      "both": []
+    },
+    "drive": {
+      "distinct_count": 143,
+      "strongest": [
+        "action",
+        "beat",
+        "chase",
+        "cruise",
+        "crusade",
+        "drag",
+        "effort",
+        "encourage",
+        "fly",
+        "force",
+        "guide",
+        "herd",
+        "initiative",
+        "inspire",
+        "knock",
+        "make",
+        "momentum",
+        "motivate",
+        "operate",
+        "plunge",
+        "prompt",
+        "propel",
+        "push",
+        "ride",
+        "run",
+        "rush",
+        "send",
+        "shoot",
+        "speed",
+        "spin",
+        "spur",
+        "start",
+        "steer",
+        "stimulate",
+        "strike",
+        "throw",
+        "tour",
+        "transport",
+        "travel",
+        "trip",
+        "turn"
+      ],
+      "strong": [
+        "actuate",
+        "advance",
+        "airing",
+        "ambition",
+        "animate",
+        "appeal",
+        "arouse",
+        "batter",
+        "bicycle",
+        "bike",
+        "bulldoze",
+        "butt",
+        "clout",
+        "coast",
+        "coerce",
+        "commute",
+        "compel",
+        "constrain",
+        "cycle",
+        "dash",
+        "dig",
+        "direct",
+        "dog",
+        "energy",
+        "enterprise",
+        "excursion",
+        "expedition",
+        "get-up-and-go",
+        "goad",
+        "goods",
+        "goose",
+        "gumption",
+        "guts",
+        "hammer",
+        "handle",
+        "harass",
+        "hasten",
+        "hitch",
+        "hound",
+        "hurl",
+        "hurry",
+        "hustle",
+        "impel",
+        "impetus",
+        "impulse",
+        "induce",
+        "instigate",
+        "jackhammer",
+        "jaunt",
+        "joyride",
+        "kick",
+        "lift",
+        "manage",
+        "maul",
+        "mobilize",
+        "motivation",
+        "motive",
+        "motor",
+        "moxie",
+        "nag",
+        "oblige",
+        "outing",
+        "overburden",
+        "overwork",
+        "pep",
+        "pickup",
+        "pop",
+        "pound",
+        "press",
+        "pressure",
+        "prod",
+        "provoke",
+        "punch",
+        "railroad",
+        "ram",
+        "ramble",
+        "roll",
+        "rouse",
+        "shepherd",
+        "shove",
+        "sink",
+        "smite",
+        "sock",
+        "spin",
+        "spunk",
+        "stab",
+        "steam",
+        "steamroll",
+        "stick",
+        "stuff",
+        "surge",
+        "tailgate",
+        "thrust",
+        "thump",
+        "tool",
+        "turn",
+        "vigor",
+        "vitality",
+        "whack",
+        "wham",
+        "wheel",
+        "whirl",
+        "worry",
+        "zip"
+      ],
+      "both": [
+        "spin",
+        "turn"
+      ]
+    },
+    "ecstasy": {
+      "distinct_count": 28,
+      "strongest": [
+        "elation",
+        "euphoria",
+        "happiness",
+        "joy",
+        "rapture"
+      ],
+      "strong": [
+        "beatitude",
+        "blessedness",
+        "cool",
+        "delectation",
+        "delight",
+        "delirium",
+        "ebullience",
+        "enchantment",
+        "enthusiasm",
+        "exaltation",
+        "felicity",
+        "fervor",
+        "frenzy",
+        "gladness",
+        "heaven",
+        "inspiration",
+        "intoxication",
+        "joyfulness",
+        "paradise",
+        "ravishment",
+        "rhapsody",
+        "trance",
+        "transport"
+      ],
+      "both": []
+    },
+    "elation": {
+      "distinct_count": 26,
+      "strongest": [
+        "bliss",
+        "ecstasy",
+        "enthusiasm",
+        "euphoria",
+        "excitement",
+        "exhilaration",
+        "glee",
+        "joy",
+        "jubilation",
+        "rapture"
+      ],
+      "strong": [
+        "buoyancy",
+        "buzz",
+        "charge",
+        "delight",
+        "exaltation",
+        "exultation",
+        "high",
+        "intoxication",
+        "jollies",
+        "joyfulness",
+        "joyousness",
+        "kick",
+        "kicks",
+        "transport",
+        "triumph",
+        "upper"
+      ],
+      "both": []
+    },
+    "excitability": {
+      "distinct_count": 189,
+      "strongest": [
+        "affection",
+        "agitation",
+        "anger",
+        "anxiety",
+        "awareness",
+        "concern",
+        "desire",
+        "despair",
+        "disquiet",
+        "edginess",
+        "empathy",
+        "error",
+        "excitement",
+        "feel",
+        "feeling",
+        "ferment",
+        "fervor",
+        "fury",
+        "gaffe",
+        "grief",
+        "happiness",
+        "impatience",
+        "inflammation",
+        "insomnia",
+        "instability",
+        "ire",
+        "irritability",
+        "jitters",
+        "joy",
+        "lapse",
+        "love",
+        "miscue",
+        "misjudgment",
+        "nervousness",
+        "outburst",
+        "pain",
+        "passion",
+        "perception",
+        "pleasure",
+        "pride",
+        "rage",
+        "reaction",
+        "recklessness",
+        "remorse",
+        "resentment",
+        "sadness",
+        "sense",
+        "sensitivity",
+        "sentiment",
+        "shame",
+        "soreness",
+        "sorrow",
+        "stress",
+        "sympathy",
+        "tantrum",
+        "tenderness",
+        "tension",
+        "turbulence",
+        "turmoil",
+        "uneasiness",
+        "unrest",
+        "warmth",
+        "worry"
+      ],
+      "strong": [
+        "acerbity",
+        "activity",
+        "affect",
+        "agitation",
+        "ailment",
+        "anger",
+        "animation",
+        "annoyance",
+        "ants",
+        "anxiety",
+        "ardor",
+        "bustle",
+        "butterflies",
+        "commotion",
+        "consciousness",
+        "creeps",
+        "crossness",
+        "crudeness",
+        "dander",
+        "delirium",
+        "despondency",
+        "discomfiture",
+        "disquiet",
+        "disquietude",
+        "disturbance",
+        "dithers",
+        "drive",
+        "ecstasy",
+        "edginess",
+        "elation",
+        "enjoyment",
+        "excitation",
+        "ferment",
+        "feverishness",
+        "fidget",
+        "fidgets",
+        "fit",
+        "fitfulness",
+        "flap",
+        "fluster",
+        "folly",
+        "foolishness",
+        "fretfulness",
+        "furor",
+        "fury",
+        "fuss",
+        "gaucherie",
+        "goof",
+        "goof-up",
+        "hastiness",
+        "heat",
+        "huffiness",
+        "hurry",
+        "hypersensitivity",
+        "impatience",
+        "imprudence",
+        "inconstancy",
+        "indiscreetness",
+        "ingenuousness",
+        "innervation",
+        "inquietude",
+        "insomnia",
+        "inspiration",
+        "instability",
+        "irascibility",
+        "ire",
+        "irritability",
+        "irritation",
+        "jitters",
+        "jump",
+        "jumpiness",
+        "jumps",
+        "melancholy",
+        "miff",
+        "moodiness",
+        "motility",
+        "movement",
+        "nervousness",
+        "neurasthenia",
+        "neuroticism",
+        "outburst",
+        "oversensitiveness",
+        "passion",
+        "peevishness",
+        "perceiving",
+        "perturbation",
+        "petulance",
+        "pugnacity",
+        "quivers",
+        "rage",
+        "rashness",
+        "rawness",
+        "receptivity",
+        "reflex",
+        "resentment",
+        "responsiveness",
+        "restiveness",
+        "satisfaction",
+        "sensation",
+        "sensibility",
+        "sensitiveness",
+        "sensitivity",
+        "sensuality",
+        "shakes",
+        "shiver",
+        "slip",
+        "slipup",
+        "snit",
+        "sourness",
+        "spleen",
+        "stew",
+        "stimulation",
+        "stress",
+        "stumble",
+        "stupidity",
+        "sullenness",
+        "surliness",
+        "susceptibility",
+        "susceptibleness",
+        "tactility",
+        "tactlessness",
+        "tangibility",
+        "tantrum",
+        "tartness",
+        "tear",
+        "temperament",
+        "tenseness",
+        "tetchiness",
+        "thoughtlessness",
+        "thrill",
+        "tiff",
+        "timidity",
+        "titillation",
+        "tizzy",
+        "to-do",
+        "touchiness",
+        "transience",
+        "tremble",
+        "trembles",
+        "tremor",
+        "turbulence",
+        "turmoil",
+        "unease",
+        "uneasiness",
+        "unrest",
+        "unseemliness",
+        "vehemence",
+        "vibes",
+        "wax",
+        "willies",
+        "zeal"
+      ],
+      "both": [
+        "agitation",
+        "anger",
+        "anxiety",
+        "disquiet",
+        "edginess",
+        "ferment",
+        "fury",
+        "impatience",
+        "insomnia",
+        "instability",
+        "ire",
+        "irritability",
+        "jitters",
+        "nervousness",
+        "outburst",
+        "passion",
+        "rage",
+        "resentment",
+        "sensitivity",
+        "stress",
+        "tantrum",
+        "turbulence",
+        "turmoil",
+        "uneasiness",
+        "unrest"
+      ]
+    },
+    "inspiration": {
+      "distinct_count": 33,
+      "strongest": [
+        "encouragement",
+        "enthusiasm",
+        "genius",
+        "incentive",
+        "influence",
+        "insight",
+        "motivation",
+        "revelation",
+        "vision"
+      ],
+      "strong": [
+        "afflatus",
+        "animus",
+        "approach",
+        "arousal",
+        "awakening",
+        "brainchild",
+        "brainstorm",
+        "creativity",
+        "elevation",
+        "exaltation",
+        "fancy",
+        "flash",
+        "hunch",
+        "illumination",
+        "impulse",
+        "motive",
+        "muse",
+        "notion",
+        "rumble",
+        "spark",
+        "spur",
+        "stimulation",
+        "thought",
+        "whim"
+      ],
+      "both": []
+    },
+    "melancholy": {
+      "distinct_count": 42,
+      "strongest": [
+        "boredom",
+        "despair",
+        "desperation",
+        "despondency",
+        "ennui",
+        "gloom",
+        "gloomy",
+        "grief",
+        "grim",
+        "mournful",
+        "pensive",
+        "somber",
+        "sorrow",
+        "sorrowful",
+        "trite",
+        "wistful",
+        "wistfulness"
+      ],
+      "strong": [
+        "blahs",
+        "blue",
+        "blues",
+        "bummer",
+        "dejection",
+        "dolor",
+        "down",
+        "downbeat",
+        "downcast",
+        "downer",
+        "dumps",
+        "funk",
+        "gloominess",
+        "letdown",
+        "low",
+        "miserableness",
+        "misery",
+        "moody",
+        "mopes",
+        "mournfulness",
+        "pensiveness",
+        "tedium",
+        "unhappiness",
+        "woe",
+        "wretchedness"
+      ],
+      "both": []
+    },
+    "perturbation": {
+      "distinct_count": 6,
+      "strongest": [],
+      "strong": [
+        "anxiety",
+        "commotion",
+        "confusion",
+        "disorder",
+        "disruption",
+        "disturbance"
+      ],
+      "both": []
+    },
+    "responsiveness": {
+      "distinct_count": 9,
+      "strongest": [
+        "impartiality",
+        "receptivity"
+      ],
+      "strong": [
+        "acceptance",
+        "broad-mindedness",
+        "interest",
+        "observance",
+        "receptiveness",
+        "tolerance",
+        "understanding"
+      ],
+      "both": []
+    },
+    "satisfaction": {
+      "distinct_count": 40,
+      "strongest": [
+        "achievement",
+        "amusement",
+        "comfort",
+        "contentment",
+        "delight",
+        "enjoyment",
+        "fulfillment",
+        "gratification",
+        "happiness",
+        "joy",
+        "pleasure",
+        "pride",
+        "relief",
+        "vindication",
+        "well-being"
+      ],
+      "strong": [
+        "amends",
+        "atonement",
+        "bliss",
+        "cheerfulness",
+        "compensation",
+        "complacency",
+        "conciliation",
+        "contentedness",
+        "ease",
+        "gladness",
+        "indemnification",
+        "indulgence",
+        "justice",
+        "propitiation",
+        "recompense",
+        "redress",
+        "refreshment",
+        "reimbursement",
+        "reparation",
+        "repletion",
+        "resolution",
+        "reward",
+        "satiety",
+        "serenity",
+        "settlement"
+      ],
+      "both": []
+    },
+    "sensation": {
+      "distinct_count": 35,
+      "strongest": [
+        "emotion",
+        "excitement",
+        "impression",
+        "passion",
+        "phenomenon",
+        "prodigy",
+        "sense",
+        "sensitivity",
+        "thrill"
+      ],
+      "strong": [
+        "agitation",
+        "awareness",
+        "bomb",
+        "bombshell",
+        "commotion",
+        "consciousness",
+        "flash",
+        "furor",
+        "hit",
+        "marvel",
+        "miracle",
+        "portent",
+        "response",
+        "scandal",
+        "sensibility",
+        "sensitiveness",
+        "sentiment",
+        "stir",
+        "stunner",
+        "surprise",
+        "susceptibility",
+        "thought",
+        "tingle",
+        "vibes",
+        "wonder",
+        "wow"
+      ],
+      "both": []
+    },
+    "sensibility": {
+      "distinct_count": 21,
+      "strongest": [
+        "affection",
+        "emotion",
+        "feeling",
+        "insight",
+        "sense",
+        "sensitivity",
+        "sentiment",
+        "taste"
+      ],
+      "strong": [
+        "appreciation",
+        "awareness",
+        "discernment",
+        "heart",
+        "intuition",
+        "judgment",
+        "keenness",
+        "perceptiveness",
+        "rationale",
+        "sensation",
+        "sensitiveness",
+        "susceptibility",
+        "vibes"
+      ],
+      "both": []
+    },
+    "sensitiveness": {
+      "distinct_count": 23,
+      "strongest": [],
+      "strong": [
+        "acuteness",
+        "awareness",
+        "consciousness",
+        "delicacy",
+        "emotion",
+        "feeling",
+        "impression",
+        "nervousness",
+        "passion",
+        "reactivity",
+        "receptiveness",
+        "response",
+        "sensation",
+        "sense",
+        "sensibility",
+        "sensitivity",
+        "sentiment",
+        "subtlety",
+        "susceptibility",
+        "sympathy",
+        "thought",
+        "tingle",
+        "vibes"
+      ],
+      "both": []
+    },
+    "thrill": {
+      "distinct_count": 48,
+      "strongest": [
+        "adventure",
+        "animate",
+        "delight",
+        "electrify",
+        "enchant",
+        "fun",
+        "inspiration",
+        "inspire",
+        "pleasure",
+        "tickle",
+        "titillate",
+        "wallop",
+        "wow"
+      ],
+      "strong": [
+        "arouse",
+        "bang",
+        "blast",
+        "charge",
+        "circus",
+        "enthuse",
+        "fireworks",
+        "flash",
+        "flush",
+        "flutter",
+        "galvanize",
+        "glow",
+        "grab",
+        "juice",
+        "kicks",
+        "lift",
+        "move",
+        "palpitate",
+        "quicken",
+        "quiver",
+        "rally",
+        "refreshment",
+        "response",
+        "rouse",
+        "score",
+        "send",
+        "sensation",
+        "stimulation",
+        "stir",
+        "tingle",
+        "titillation",
+        "tremble",
+        "turnon",
+        "twitter",
+        "upper"
+      ],
+      "both": []
+    },
+    "tremor": {
+      "distinct_count": 18,
+      "strongest": [
+        "earthquake",
+        "shiver",
+        "upheaval",
+        "vibration"
+      ],
+      "strong": [
+        "agitation",
+        "flutter",
+        "quake",
+        "quaking",
+        "quaver",
+        "quiver",
+        "quivering",
+        "ripple",
+        "shake",
+        "shivering",
+        "tremble",
+        "trembling",
+        "trepidation",
+        "wobble"
+      ],
+      "both": []
+    },
+    "vehemence": {
+      "distinct_count": 6,
+      "strongest": [
+        "fervor"
+      ],
+      "strong": [
+        "ferociousness",
+        "fierceness",
+        "frenzy",
+        "impetuosity",
+        "violence"
+      ],
+      "both": []
+    },
+    "vibes": {
+      "distinct_count": 177,
+      "strongest": [
+        "acknowledgment",
+        "affection",
+        "ambience",
+        "anger",
+        "answer",
+        "apprehension",
+        "atmosphere",
+        "attitude",
+        "aura",
+        "backlash",
+        "concern",
+        "crosscurrent",
+        "desire",
+        "despair",
+        "dread",
+        "emotion",
+        "empathy",
+        "excitement",
+        "feedback",
+        "feeling",
+        "fervor",
+        "foreboding",
+        "grief",
+        "happiness",
+        "harbinger",
+        "hint",
+        "hunch",
+        "impression",
+        "inclination",
+        "indication",
+        "insight",
+        "instinct",
+        "intimation",
+        "joy",
+        "love",
+        "mood",
+        "murmur",
+        "omen",
+        "opinion",
+        "overtone",
+        "passion",
+        "portent",
+        "premonition",
+        "pride",
+        "quality",
+        "rage",
+        "reaction",
+        "reception",
+        "rejoinder",
+        "remorse",
+        "reply",
+        "response",
+        "retort",
+        "return",
+        "sadness",
+        "sense",
+        "sensitivity",
+        "sentiment",
+        "shame",
+        "sorrow",
+        "sympathy",
+        "taste",
+        "tinge",
+        "touch",
+        "undertone",
+        "undertow",
+        "warmth"
+      ],
+      "strong": [
+        "acknowledgment",
+        "affect",
+        "agitation",
+        "antiphon",
+        "anxiety",
+        "appreciation",
+        "apprehension",
+        "apprehensiveness",
+        "ardor",
+        "augury",
+        "awareness",
+        "backfire",
+        "boding",
+        "boomerang",
+        "caution",
+        "chill",
+        "clue",
+        "comeback",
+        "commotion",
+        "compensation",
+        "consciousness",
+        "counter",
+        "counteraction",
+        "counterbalance",
+        "counterpoise",
+        "despondency",
+        "direction",
+        "discernment",
+        "discomposure",
+        "disquietude",
+        "disturbance",
+        "drive",
+        "echo",
+        "ecstasy",
+        "eddy",
+        "elation",
+        "emotion",
+        "excitability",
+        "fear",
+        "feeling",
+        "finish",
+        "flavor",
+        "foreboding",
+        "forecast",
+        "foreshadowing",
+        "forethought",
+        "foretoken",
+        "forewarning",
+        "heart",
+        "hit",
+        "hunch",
+        "idea",
+        "impression",
+        "insinuation",
+        "inspiration",
+        "intuition",
+        "judgment",
+        "keenness",
+        "kick",
+        "kickback",
+        "lip",
+        "melancholy",
+        "misgiving",
+        "palpation",
+        "passion",
+        "perceptiveness",
+        "perturbation",
+        "portent",
+        "prediction",
+        "premonition",
+        "presage",
+        "presentiment",
+        "prognostic",
+        "prognostication",
+        "propensity",
+        "prophecy",
+        "rationale",
+        "rebound",
+        "receptivity",
+        "reciprocation",
+        "recoil",
+        "reflection",
+        "reflex",
+        "rejoinder",
+        "repercussion",
+        "respond",
+        "response",
+        "responsiveness",
+        "retaliation",
+        "retort",
+        "return",
+        "reverberation",
+        "revulsion",
+        "riposte",
+        "riptide",
+        "sass",
+        "satisfaction",
+        "semblance",
+        "sensation",
+        "sense",
+        "sensibility",
+        "sensitiveness",
+        "sensitivity",
+        "sentiment",
+        "sign",
+        "suggestion",
+        "surface",
+        "susceptibility",
+        "suspicion",
+        "tactility",
+        "take",
+        "tendency",
+        "tenor",
+        "thought",
+        "threat",
+        "thrill",
+        "tingle",
+        "trace",
+        "tremor",
+        "trend",
+        "vehemence",
+        "vibrations",
+        "warning",
+        "winds",
+        "wisecrack",
+        "worriment",
+        "zeal"
+      ],
+      "both": [
+        "acknowledgment",
+        "apprehension",
+        "emotion",
+        "feeling",
+        "foreboding",
+        "hunch",
+        "impression",
+        "passion",
+        "portent",
+        "premonition",
+        "rejoinder",
+        "response",
+        "retort",
+        "return",
+        "sense",
+        "sensitivity",
+        "sentiment"
+      ]
+    },
+    "zeal": {
+      "distinct_count": 35,
+      "strongest": [
+        "ardor",
+        "determination",
+        "devotion",
+        "diligence",
+        "eagerness",
+        "earnestness",
+        "fanaticism",
+        "fervor",
+        "gusto",
+        "inclination",
+        "intensity",
+        "passion",
+        "perseverance",
+        "sincerity",
+        "spirit",
+        "urgency",
+        "verve",
+        "warmth",
+        "zest"
+      ],
+      "strong": [
+        "alacrity",
+        "bustle",
+        "dispatch",
+        "drive",
+        "enterprise",
+        "fierceness",
+        "fire",
+        "hustle",
+        "initiative",
+        "intentness",
+        "keenness",
+        "mania",
+        "push",
+        "readiness",
+        "vehemence",
+        "yen"
+      ],
+      "both": []
+    }
+  },
+  "direct": {
+    "affect": "strong",
+    "affection": "strongest",
+    "agitation": "strong",
+    "anger": "strongest",
+    "ardor": "strong",
+    "commotion": "strong",
+    "concern": "strongest",
+    "desire": "strongest",
+    "despair": "strongest",
+    "despondency": "strong",
+    "disturbance": "strong",
+    "drive": "strong",
+    "ecstasy": "strong",
+    "elation": "strong",
+    "empathy": "strongest",
+    "excitability": "strong",
+    "excitement": "strongest",
+    "feeling": "strongest",
+    "fervor": "strongest",
+    "grief": "strongest",
+    "happiness": "strongest",
+    "inspiration": "strong",
+    "joy": "strongest",
+    "love": "strongest",
+    "melancholy": "strong",
+    "passion": "strongest",
+    "perturbation": "strong",
+    "pride": "strongest",
+    "rage": "strongest",
+    "remorse": "strongest",
+    "responsiveness": "strong",
+    "sadness": "strongest",
+    "satisfaction": "strong",
+    "sensation": "strong",
+    "sensibility": "strong",
+    "sensitiveness": "strong",
+    "sentiment": "strongest",
+    "shame": "strongest",
+    "sorrow": "strongest",
+    "sympathy": "strongest",
+    "thrill": "strong",
+    "tremor": "strong",
+    "vehemence": "strong",
+    "vibes": "strong",
+    "warmth": "strongest",
+    "zeal": "strong"
+  },
+  "second_step_via": {
+    "Romeo": [
+      "love"
+    ],
+    "abandon": [
+      "despair"
+    ],
+    "abash": [
+      "shame"
+    ],
+    "abashment": [
+      "shame"
+    ],
+    "acceptance": [
+      "responsiveness"
+    ],
+    "accord": [
+      "sympathy"
+    ],
+    "acerbate": [
+      "anger"
+    ],
+    "acerbity": [
+      "excitability",
+      "rage"
+    ],
+    "achievement": [
+      "satisfaction"
+    ],
+    "acknowledgment": [
+      "vibes"
+    ],
+    "acrimony": [
+      "anger",
+      "rage"
+    ],
+    "act": [
+      "affect"
+    ],
+    "action": [
+      "drive",
+      "excitement",
+      "feeling"
+    ],
+    "activity": [
+      "excitability",
+      "excitement",
+      "feeling"
+    ],
+    "actuate": [
+      "drive"
+    ],
+    "acuteness": [
+      "sensitiveness"
+    ],
+    "admiration": [
+      "desire"
+    ],
+    "admire": [
+      "love"
+    ],
+    "admirer": [
+      "love"
+    ],
+    "ado": [
+      "commotion",
+      "excitement"
+    ],
+    "adopt": [
+      "affect"
+    ],
+    "adulate": [
+      "love"
+    ],
+    "adulation": [
+      "love"
+    ],
+    "advance": [
+      "drive"
+    ],
+    "adventure": [
+      "excitement",
+      "thrill"
+    ],
+    "affair": [
+      "concern"
+    ],
+    "affect": [
+      "concern",
+      "excitability",
+      "sentiment",
+      "vibes"
+    ],
+    "affection": [
+      "excitability",
+      "feeling",
+      "love",
+      "passion",
+      "sensibility",
+      "vibes",
+      "warmth"
+    ],
+    "affinity": [
+      "empathy",
+      "sympathy"
+    ],
+    "afflatus": [
+      "inspiration"
+    ],
+    "affliction": [
+      "grief",
+      "sorrow"
+    ],
+    "affront": [
+      "anger"
+    ],
+    "aggravate": [
+      "anger"
+    ],
+    "agitate": [
+      "anger"
+    ],
+    "agitation": [
+      "commotion",
+      "disturbance",
+      "excitability",
+      "excitement",
+      "rage",
+      "sensation",
+      "tremor",
+      "vibes"
+    ],
+    "agonize": [
+      "sorrow"
+    ],
+    "agony": [
+      "grief",
+      "passion",
+      "sorrow"
+    ],
+    "agreement": [
+      "sympathy"
+    ],
+    "ailment": [
+      "excitability"
+    ],
+    "air": [
+      "feeling"
+    ],
+    "airing": [
+      "drive"
+    ],
+    "airs": [
+      "pride"
+    ],
+    "alacrity": [
+      "zeal"
+    ],
+    "allegiance": [
+      "love"
+    ],
+    "alleviation": [
+      "joy"
+    ],
+    "alliance": [
+      "sympathy"
+    ],
+    "alter": [
+      "affect"
+    ],
+    "ambience": [
+      "vibes"
+    ],
+    "ambition": [
+      "desire",
+      "drive"
+    ],
+    "amends": [
+      "satisfaction"
+    ],
+    "amiability": [
+      "warmth"
+    ],
+    "amity": [
+      "love"
+    ],
+    "amorousness": [
+      "love",
+      "passion"
+    ],
+    "amour": [
+      "love",
+      "passion"
+    ],
+    "amusement": [
+      "joy",
+      "satisfaction"
+    ],
+    "angel": [
+      "love"
+    ],
+    "anger": [
+      "excitability",
+      "passion",
+      "vibes"
+    ],
+    "anguish": [
+      "despair",
+      "grief",
+      "remorse",
+      "sadness",
+      "sorrow"
+    ],
+    "animate": [
+      "drive",
+      "thrill"
+    ],
+    "animation": [
+      "excitability",
+      "excitement",
+      "fervor",
+      "joy",
+      "passion"
+    ],
+    "animosity": [
+      "anger",
+      "rage"
+    ],
+    "animus": [
+      "inspiration"
+    ],
+    "annoy": [
+      "anger"
+    ],
+    "annoyance": [
+      "anger",
+      "commotion",
+      "disturbance",
+      "excitability"
+    ],
+    "answer": [
+      "vibes"
+    ],
+    "antagonism": [
+      "anger"
+    ],
+    "antagonize": [
+      "anger"
+    ],
+    "antiphon": [
+      "vibes"
+    ],
+    "ants": [
+      "excitability"
+    ],
+    "anxiety": [
+      "concern",
+      "excitability",
+      "perturbation",
+      "vibes"
+    ],
+    "anxiousness": [
+      "concern"
+    ],
+    "apoplexy": [
+      "rage"
+    ],
+    "appeal": [
+      "desire",
+      "drive"
+    ],
+    "appetite": [
+      "desire",
+      "passion"
+    ],
+    "appreciation": [
+      "feeling",
+      "love",
+      "sensibility",
+      "vibes"
+    ],
+    "apprehension": [
+      "concern",
+      "feeling",
+      "vibes"
+    ],
+    "apprehensiveness": [
+      "concern",
+      "vibes"
+    ],
+    "approach": [
+      "inspiration"
+    ],
+    "ardor": [
+      "affection",
+      "desire",
+      "excitability",
+      "feeling",
+      "fervor",
+      "love",
+      "passion",
+      "vibes",
+      "warmth",
+      "zeal"
+    ],
+    "arousal": [
+      "inspiration"
+    ],
+    "arouse": [
+      "drive",
+      "thrill"
+    ],
+    "asperity": [
+      "rage"
+    ],
+    "aspiration": [
+      "desire"
+    ],
+    "assume": [
+      "affect"
+    ],
+    "atmosphere": [
+      "feeling",
+      "vibes"
+    ],
+    "atonement": [
+      "satisfaction"
+    ],
+    "attachment": [
+      "affection",
+      "love",
+      "passion"
+    ],
+    "attitude": [
+      "sentiment",
+      "vibes"
+    ],
+    "attraction": [
+      "desire",
+      "sympathy"
+    ],
+    "attrition": [
+      "remorse"
+    ],
+    "augury": [
+      "vibes"
+    ],
+    "aura": [
+      "feeling",
+      "vibes"
+    ],
+    "avidity": [
+      "ardor",
+      "desire"
+    ],
+    "awakening": [
+      "inspiration"
+    ],
+    "awareness": [
+      "excitability",
+      "feeling",
+      "sensation",
+      "sensibility",
+      "sensitiveness",
+      "vibes"
+    ],
+    "backfire": [
+      "vibes"
+    ],
+    "backlash": [
+      "vibes"
+    ],
+    "backwash": [
+      "commotion"
+    ],
+    "bait": [
+      "anger"
+    ],
+    "ballyhoo": [
+      "commotion"
+    ],
+    "bang": [
+      "thrill"
+    ],
+    "batter": [
+      "drive"
+    ],
+    "beat": [
+      "drive"
+    ],
+    "beatitude": [
+      "ecstasy",
+      "happiness"
+    ],
+    "beau": [
+      "love"
+    ],
+    "bedlam": [
+      "commotion"
+    ],
+    "beg": [
+      "desire"
+    ],
+    "behavior": [
+      "feeling"
+    ],
+    "belief": [
+      "feeling"
+    ],
+    "beloved": [
+      "love"
+    ],
+    "bemoan": [
+      "sorrow"
+    ],
+    "bereavement": [
+      "grief"
+    ],
+    "bespeak": [
+      "desire"
+    ],
+    "bewail": [
+      "sorrow"
+    ],
+    "bias": [
+      "sentiment"
+    ],
+    "bicycle": [
+      "drive"
+    ],
+    "bike": [
+      "drive"
+    ],
+    "bitterness": [
+      "rage"
+    ],
+    "blahs": [
+      "melancholy",
+      "sadness"
+    ],
+    "blast": [
+      "thrill"
+    ],
+    "bleakness": [
+      "sadness"
+    ],
+    "blessedness": [
+      "ecstasy",
+      "happiness"
+    ],
+    "bliss": [
+      "elation",
+      "happiness",
+      "joy",
+      "satisfaction"
+    ],
+    "blot": [
+      "shame"
+    ],
+    "blow": [
+      "sorrow"
+    ],
+    "blowup": [
+      "rage"
+    ],
+    "blue": [
+      "melancholy"
+    ],
+    "blues": [
+      "melancholy",
+      "sorrow"
+    ],
+    "bluster": [
+      "rage"
+    ],
+    "boast": [
+      "pride"
+    ],
+    "boding": [
+      "vibes"
+    ],
+    "boil": [
+      "anger"
+    ],
+    "bomb": [
+      "sensation"
+    ],
+    "bombshell": [
+      "sensation"
+    ],
+    "boomerang": [
+      "vibes"
+    ],
+    "boredom": [
+      "melancholy"
+    ],
+    "bother": [
+      "concern",
+      "disturbance",
+      "excitement"
+    ],
+    "boyfriend": [
+      "love"
+    ],
+    "brag": [
+      "pride"
+    ],
+    "brainchild": [
+      "inspiration"
+    ],
+    "brainstorm": [
+      "inspiration"
+    ],
+    "brawl": [
+      "disturbance"
+    ],
+    "bristle": [
+      "anger",
+      "rage"
+    ],
+    "broad-mindedness": [
+      "responsiveness"
+    ],
+    "brouhaha": [
+      "commotion",
+      "disturbance"
+    ],
+    "bulldoze": [
+      "drive"
+    ],
+    "bummer": [
+      "melancholy",
+      "sadness"
+    ],
+    "buoyancy": [
+      "elation"
+    ],
+    "burden": [
+      "concern"
+    ],
+    "business": [
+      "concern"
+    ],
+    "bustle": [
+      "commotion",
+      "excitability",
+      "zeal"
+    ],
+    "butt": [
+      "drive"
+    ],
+    "butterflies": [
+      "excitability"
+    ],
+    "buzz": [
+      "elation",
+      "excitement"
+    ],
+    "canonize": [
+      "love"
+    ],
+    "capacity": [
+      "feeling"
+    ],
+    "caprice": [
+      "rage"
+    ],
+    "care": [
+      "affection",
+      "concern",
+      "grief",
+      "sorrow"
+    ],
+    "caress": [
+      "love"
+    ],
+    "case": [
+      "affection",
+      "love"
+    ],
+    "catastrophe": [
+      "sorrow"
+    ],
+    "caution": [
+      "vibes"
+    ],
+    "chafe": [
+      "rage"
+    ],
+    "chagrin": [
+      "shame"
+    ],
+    "change": [
+      "affect"
+    ],
+    "charge": [
+      "concern",
+      "elation",
+      "thrill"
+    ],
+    "charm": [
+      "joy"
+    ],
+    "chase": [
+      "drive"
+    ],
+    "cheer": [
+      "happiness",
+      "joy",
+      "sympathy"
+    ],
+    "cheerfulness": [
+      "happiness",
+      "satisfaction"
+    ],
+    "cheerlessness": [
+      "sadness"
+    ],
+    "cherish": [
+      "love"
+    ],
+    "cherishing": [
+      "love"
+    ],
+    "chic": [
+      "rage"
+    ],
+    "chill": [
+      "vibes"
+    ],
+    "choice": [
+      "pride"
+    ],
+    "choler": [
+      "rage"
+    ],
+    "choose": [
+      "love"
+    ],
+    "circus": [
+      "thrill"
+    ],
+    "clamor": [
+      "disturbance"
+    ],
+    "clasp": [
+      "love"
+    ],
+    "clatter": [
+      "commotion"
+    ],
+    "cling": [
+      "love"
+    ],
+    "closeness": [
+      "affection"
+    ],
+    "clout": [
+      "drive"
+    ],
+    "clue": [
+      "vibes"
+    ],
+    "coast": [
+      "drive"
+    ],
+    "cockiness": [
+      "pride"
+    ],
+    "coerce": [
+      "drive"
+    ],
+    "combustion": [
+      "commotion"
+    ],
+    "comeback": [
+      "vibes"
+    ],
+    "comfort": [
+      "joy",
+      "satisfaction",
+      "sympathy"
+    ],
+    "commiseration": [
+      "sympathy"
+    ],
+    "commotion": [
+      "agitation",
+      "excitability",
+      "excitement",
+      "perturbation",
+      "sensation",
+      "vibes"
+    ],
+    "commute": [
+      "drive"
+    ],
+    "compassion": [
+      "empathy",
+      "feeling",
+      "remorse",
+      "sympathy",
+      "warmth"
+    ],
+    "compel": [
+      "drive"
+    ],
+    "compensation": [
+      "satisfaction",
+      "vibes"
+    ],
+    "complacency": [
+      "satisfaction"
+    ],
+    "compunction": [
+      "remorse",
+      "shame"
+    ],
+    "conceit": [
+      "pride",
+      "rage"
+    ],
+    "conception": [
+      "sentiment"
+    ],
+    "concern": [
+      "affect",
+      "affection",
+      "excitability",
+      "feeling",
+      "vibes"
+    ],
+    "conciliation": [
+      "satisfaction"
+    ],
+    "concord": [
+      "empathy",
+      "sympathy"
+    ],
+    "concupiscence": [
+      "desire",
+      "passion"
+    ],
+    "condescension": [
+      "pride"
+    ],
+    "condolence": [
+      "sympathy"
+    ],
+    "confound": [
+      "shame"
+    ],
+    "confusion": [
+      "commotion",
+      "disturbance",
+      "excitement",
+      "perturbation",
+      "shame"
+    ],
+    "congeniality": [
+      "sympathy"
+    ],
+    "congratulate": [
+      "pride"
+    ],
+    "connection": [
+      "sympathy"
+    ],
+    "consciousness": [
+      "excitability",
+      "feeling",
+      "sensation",
+      "sensitiveness",
+      "vibes"
+    ],
+    "consideration": [
+      "concern"
+    ],
+    "consolation": [
+      "sympathy"
+    ],
+    "constrain": [
+      "drive"
+    ],
+    "contempt": [
+      "shame"
+    ],
+    "content": [
+      "happiness"
+    ],
+    "contentedness": [
+      "satisfaction"
+    ],
+    "contentment": [
+      "happiness",
+      "satisfaction"
+    ],
+    "contriteness": [
+      "remorse"
+    ],
+    "contrition": [
+      "remorse",
+      "shame"
+    ],
+    "contrive": [
+      "affect"
+    ],
+    "contumely": [
+      "pride"
+    ],
+    "conviction": [
+      "feeling",
+      "sentiment"
+    ],
+    "convulsion": [
+      "commotion",
+      "disturbance",
+      "rage"
+    ],
+    "cool": [
+      "ecstasy"
+    ],
+    "cordiality": [
+      "warmth"
+    ],
+    "correspondence": [
+      "sympathy"
+    ],
+    "cosset": [
+      "love"
+    ],
+    "counter": [
+      "vibes"
+    ],
+    "counteraction": [
+      "vibes"
+    ],
+    "counterbalance": [
+      "vibes"
+    ],
+    "counterpoise": [
+      "vibes"
+    ],
+    "court": [
+      "love"
+    ],
+    "covet": [
+      "desire"
+    ],
+    "covetousness": [
+      "desire"
+    ],
+    "crave": [
+      "desire"
+    ],
+    "craving": [
+      "desire",
+      "passion"
+    ],
+    "craze": [
+      "desire",
+      "passion",
+      "rage"
+    ],
+    "cream": [
+      "pride"
+    ],
+    "creativity": [
+      "inspiration"
+    ],
+    "creeps": [
+      "excitability"
+    ],
+    "crosscurrent": [
+      "vibes"
+    ],
+    "crossness": [
+      "excitability"
+    ],
+    "crotchet": [
+      "rage"
+    ],
+    "crow": [
+      "pride"
+    ],
+    "crudeness": [
+      "excitability"
+    ],
+    "cruise": [
+      "drive"
+    ],
+    "crusade": [
+      "drive"
+    ],
+    "crush": [
+      "affection",
+      "love",
+      "passion"
+    ],
+    "cry": [
+      "rage"
+    ],
+    "cuddle": [
+      "love"
+    ],
+    "cultivation": [
+      "feeling"
+    ],
+    "culture": [
+      "feeling"
+    ],
+    "cupidity": [
+      "desire"
+    ],
+    "cycle": [
+      "drive"
+    ],
+    "dander": [
+      "excitability",
+      "rage"
+    ],
+    "darling": [
+      "love"
+    ],
+    "dash": [
+      "drive"
+    ],
+    "dear": [
+      "love"
+    ],
+    "dearest": [
+      "love"
+    ],
+    "debase": [
+      "shame"
+    ],
+    "dedication": [
+      "passion"
+    ],
+    "defile": [
+      "shame"
+    ],
+    "degradation": [
+      "shame"
+    ],
+    "degrade": [
+      "shame"
+    ],
+    "deify": [
+      "love"
+    ],
+    "dejection": [
+      "despair",
+      "grief",
+      "melancholy",
+      "sadness",
+      "sorrow"
+    ],
+    "delectation": [
+      "ecstasy",
+      "happiness",
+      "joy"
+    ],
+    "delicacy": [
+      "feeling",
+      "sensitiveness"
+    ],
+    "delight": [
+      "ecstasy",
+      "elation",
+      "happiness",
+      "joy",
+      "love",
+      "pride",
+      "satisfaction",
+      "thrill"
+    ],
+    "delirium": [
+      "ecstasy",
+      "excitability",
+      "happiness"
+    ],
+    "deplore": [
+      "sorrow"
+    ],
+    "depression": [
+      "despondency",
+      "grief",
+      "sorrow"
+    ],
+    "derangement": [
+      "disturbance"
+    ],
+    "derision": [
+      "shame"
+    ],
+    "desiderate": [
+      "desire"
+    ],
+    "desire": [
+      "affection",
+      "excitability",
+      "passion",
+      "vibes"
+    ],
+    "desolation": [
+      "grief"
+    ],
+    "despair": [
+      "despondency",
+      "excitability",
+      "grief",
+      "melancholy",
+      "vibes"
+    ],
+    "desperation": [
+      "despair",
+      "melancholy"
+    ],
+    "despond": [
+      "despair"
+    ],
+    "despondency": [
+      "despair",
+      "excitability",
+      "grief",
+      "melancholy",
+      "sadness",
+      "vibes"
+    ],
+    "destroy": [
+      "despair"
+    ],
+    "determination": [
+      "zeal"
+    ],
+    "devotedness": [
+      "love"
+    ],
+    "devotion": [
+      "affection",
+      "ardor",
+      "desire",
+      "love",
+      "passion",
+      "zeal"
+    ],
+    "devoutness": [
+      "fervor"
+    ],
+    "dig": [
+      "drive"
+    ],
+    "dignity": [
+      "pride"
+    ],
+    "diligence": [
+      "zeal"
+    ],
+    "direct": [
+      "drive"
+    ],
+    "direction": [
+      "vibes"
+    ],
+    "disapprobation": [
+      "anger"
+    ],
+    "disarrangement": [
+      "disturbance"
+    ],
+    "discernment": [
+      "feeling",
+      "sensibility",
+      "vibes"
+    ],
+    "discomfiture": [
+      "excitability"
+    ],
+    "discomfort": [
+      "grief"
+    ],
+    "discomposure": [
+      "agitation",
+      "commotion",
+      "excitement",
+      "shame",
+      "vibes"
+    ],
+    "disconcert": [
+      "shame"
+    ],
+    "disconsolateness": [
+      "sadness"
+    ],
+    "discouragement": [
+      "despair"
+    ],
+    "discredit": [
+      "shame"
+    ],
+    "discrimination": [
+      "feeling"
+    ],
+    "disdain": [
+      "pride"
+    ],
+    "disdainfulness": [
+      "pride"
+    ],
+    "disesteem": [
+      "shame"
+    ],
+    "disheartenment": [
+      "despair"
+    ],
+    "dishonor": [
+      "shame"
+    ],
+    "disorder": [
+      "disturbance",
+      "perturbation"
+    ],
+    "dispatch": [
+      "zeal"
+    ],
+    "dispiritedness": [
+      "sadness"
+    ],
+    "displease": [
+      "anger"
+    ],
+    "displeasure": [
+      "anger"
+    ],
+    "disposition": [
+      "sentiment"
+    ],
+    "disquiet": [
+      "commotion",
+      "concern",
+      "excitability",
+      "grief"
+    ],
+    "disquietude": [
+      "excitability",
+      "vibes"
+    ],
+    "disrepute": [
+      "shame"
+    ],
+    "disruption": [
+      "disturbance",
+      "perturbation"
+    ],
+    "dissemble": [
+      "affect"
+    ],
+    "distraction": [
+      "disturbance"
+    ],
+    "distress": [
+      "concern",
+      "grief",
+      "passion",
+      "sadness",
+      "sorrow"
+    ],
+    "disturb": [
+      "affect",
+      "concern"
+    ],
+    "disturbance": [
+      "agitation",
+      "excitability",
+      "excitement",
+      "perturbation",
+      "vibes"
+    ],
+    "dither": [
+      "commotion",
+      "excitement"
+    ],
+    "dithers": [
+      "excitability"
+    ],
+    "diversion": [
+      "joy"
+    ],
+    "dog": [
+      "drive"
+    ],
+    "dole": [
+      "grief"
+    ],
+    "dolefulness": [
+      "sadness"
+    ],
+    "dolor": [
+      "grief",
+      "melancholy",
+      "passion",
+      "sadness",
+      "sorrow"
+    ],
+    "doting": [
+      "desire"
+    ],
+    "down": [
+      "melancholy"
+    ],
+    "downbeat": [
+      "melancholy"
+    ],
+    "downcast": [
+      "melancholy"
+    ],
+    "downer": [
+      "melancholy",
+      "sadness"
+    ],
+    "drag": [
+      "drive"
+    ],
+    "drama": [
+      "excitement"
+    ],
+    "dread": [
+      "vibes"
+    ],
+    "drive": [
+      "excitability",
+      "passion",
+      "vibes",
+      "zeal"
+    ],
+    "drop": [
+      "despair"
+    ],
+    "dumps": [
+      "melancholy"
+    ],
+    "dysphoria": [
+      "sadness"
+    ],
+    "eagerness": [
+      "ardor",
+      "desire",
+      "fervor",
+      "passion",
+      "zeal"
+    ],
+    "earnestness": [
+      "ardor",
+      "fervor",
+      "warmth",
+      "zeal"
+    ],
+    "earthquake": [
+      "tremor"
+    ],
+    "ease": [
+      "satisfaction"
+    ],
+    "ebullience": [
+      "ecstasy"
+    ],
+    "echo": [
+      "vibes"
+    ],
+    "ecstasy": [
+      "elation",
+      "excitability",
+      "happiness",
+      "joy",
+      "passion",
+      "vibes"
+    ],
+    "eddy": [
+      "vibes"
+    ],
+    "edginess": [
+      "excitability"
+    ],
+    "effort": [
+      "drive"
+    ],
+    "ego": [
+      "pride"
+    ],
+    "egoism": [
+      "pride"
+    ],
+    "egotism": [
+      "pride"
+    ],
+    "elation": [
+      "ecstasy",
+      "excitability",
+      "excitement",
+      "happiness",
+      "joy",
+      "vibes"
+    ],
+    "electrify": [
+      "thrill"
+    ],
+    "elevation": [
+      "inspiration"
+    ],
+    "elite": [
+      "pride"
+    ],
+    "embitter": [
+      "anger"
+    ],
+    "embrace": [
+      "love"
+    ],
+    "emotion": [
+      "affection",
+      "excitement",
+      "feeling",
+      "love",
+      "sensation",
+      "sensibility",
+      "sensitiveness",
+      "vibes"
+    ],
+    "emotionalism": [
+      "sentiment"
+    ],
+    "emotions": [
+      "warmth"
+    ],
+    "empathy": [
+      "excitability",
+      "feeling",
+      "sympathy",
+      "vibes"
+    ],
+    "enchant": [
+      "thrill"
+    ],
+    "enchantment": [
+      "ecstasy",
+      "happiness",
+      "love"
+    ],
+    "encourage": [
+      "drive"
+    ],
+    "encouragement": [
+      "inspiration",
+      "sympathy"
+    ],
+    "endearment": [
+      "affection"
+    ],
+    "energy": [
+      "drive"
+    ],
+    "enjoyment": [
+      "excitability",
+      "feeling",
+      "happiness",
+      "love",
+      "satisfaction"
+    ],
+    "enmity": [
+      "anger"
+    ],
+    "ennui": [
+      "melancholy"
+    ],
+    "enrage": [
+      "anger"
+    ],
+    "enterprise": [
+      "drive",
+      "zeal"
+    ],
+    "enthuse": [
+      "thrill"
+    ],
+    "enthusiasm": [
+      "ecstasy",
+      "elation",
+      "inspiration",
+      "passion",
+      "rage",
+      "warmth"
+    ],
+    "entreat": [
+      "desire"
+    ],
+    "entreaty": [
+      "desire"
+    ],
+    "eroticism": [
+      "passion"
+    ],
+    "error": [
+      "excitability"
+    ],
+    "erupt": [
+      "rage"
+    ],
+    "eruption": [
+      "disturbance",
+      "rage"
+    ],
+    "esteem": [
+      "love"
+    ],
+    "euphoria": [
+      "ecstasy",
+      "elation",
+      "happiness"
+    ],
+    "exalt": [
+      "love"
+    ],
+    "exaltation": [
+      "ecstasy",
+      "elation",
+      "inspiration"
+    ],
+    "exasperate": [
+      "anger"
+    ],
+    "exasperation": [
+      "anger",
+      "rage"
+    ],
+    "excitability": [
+      "feeling",
+      "vibes"
+    ],
+    "excitation": [
+      "excitability",
+      "excitement",
+      "feeling"
+    ],
+    "excitement": [
+      "commotion",
+      "elation",
+      "excitability",
+      "feeling",
+      "passion",
+      "rage",
+      "sensation",
+      "vibes",
+      "warmth"
+    ],
+    "excursion": [
+      "drive"
+    ],
+    "exhilaration": [
+      "elation",
+      "happiness"
+    ],
+    "expedition": [
+      "drive"
+    ],
+    "explosion": [
+      "disturbance",
+      "rage"
+    ],
+    "exuberance": [
+      "happiness"
+    ],
+    "exult": [
+      "pride"
+    ],
+    "exultation": [
+      "elation",
+      "joy"
+    ],
+    "exulting": [
+      "joy"
+    ],
+    "eye": [
+      "feeling",
+      "sentiment"
+    ],
+    "face": [
+      "pride"
+    ],
+    "faculty": [
+      "feeling"
+    ],
+    "fad": [
+      "passion",
+      "rage"
+    ],
+    "fake": [
+      "affect"
+    ],
+    "fanaticism": [
+      "zeal"
+    ],
+    "fancy": [
+      "desire",
+      "inspiration",
+      "love",
+      "passion",
+      "rage"
+    ],
+    "fascination": [
+      "desire",
+      "passion"
+    ],
+    "fashion": [
+      "rage"
+    ],
+    "fat": [
+      "pride"
+    ],
+    "fear": [
+      "vibes"
+    ],
+    "feedback": [
+      "vibes"
+    ],
+    "feel": [
+      "excitability",
+      "feeling",
+      "love"
+    ],
+    "feeling": [
+      "affection",
+      "ardor",
+      "excitability",
+      "excitement",
+      "passion",
+      "sensibility",
+      "sensitiveness",
+      "sentiment",
+      "vibes"
+    ],
+    "feelings": [
+      "sympathy",
+      "warmth"
+    ],
+    "feign": [
+      "affect"
+    ],
+    "felicitate": [
+      "pride"
+    ],
+    "felicity": [
+      "ecstasy",
+      "happiness",
+      "joy"
+    ],
+    "ferment": [
+      "commotion",
+      "disturbance",
+      "excitability",
+      "excitement",
+      "rage"
+    ],
+    "fermentation": [
+      "commotion"
+    ],
+    "ferociousness": [
+      "vehemence"
+    ],
+    "ferocity": [
+      "rage"
+    ],
+    "fervency": [
+      "fervor",
+      "warmth"
+    ],
+    "fervor": [
+      "ardor",
+      "desire",
+      "ecstasy",
+      "excitability",
+      "feeling",
+      "love",
+      "passion",
+      "vehemence",
+      "vibes",
+      "warmth",
+      "zeal"
+    ],
+    "festivity": [
+      "joy"
+    ],
+    "fever": [
+      "excitement"
+    ],
+    "feverishness": [
+      "excitability"
+    ],
+    "fidelity": [
+      "love"
+    ],
+    "fidget": [
+      "excitability"
+    ],
+    "fidgets": [
+      "excitability"
+    ],
+    "fierceness": [
+      "ardor",
+      "vehemence",
+      "zeal"
+    ],
+    "finish": [
+      "vibes"
+    ],
+    "fire": [
+      "ardor",
+      "fervor",
+      "passion",
+      "zeal"
+    ],
+    "fireworks": [
+      "rage",
+      "thrill"
+    ],
+    "fisticuffs": [
+      "disturbance"
+    ],
+    "fit": [
+      "excitability",
+      "passion"
+    ],
+    "fitfulness": [
+      "excitability"
+    ],
+    "flame": [
+      "love"
+    ],
+    "flap": [
+      "commotion",
+      "disturbance",
+      "excitability"
+    ],
+    "flare-up": [
+      "passion"
+    ],
+    "flash": [
+      "inspiration",
+      "sensation",
+      "thrill"
+    ],
+    "flatten": [
+      "despair"
+    ],
+    "flavor": [
+      "vibes"
+    ],
+    "flower": [
+      "pride"
+    ],
+    "flurry": [
+      "commotion",
+      "excitement"
+    ],
+    "flush": [
+      "thrill"
+    ],
+    "fluster": [
+      "excitability"
+    ],
+    "flutter": [
+      "thrill",
+      "tremor"
+    ],
+    "fly": [
+      "drive"
+    ],
+    "folly": [
+      "excitability"
+    ],
+    "fondle": [
+      "love"
+    ],
+    "fondness": [
+      "desire",
+      "feeling",
+      "love",
+      "passion"
+    ],
+    "foolishness": [
+      "excitability"
+    ],
+    "force": [
+      "drive"
+    ],
+    "foreboding": [
+      "vibes"
+    ],
+    "forecast": [
+      "vibes"
+    ],
+    "foreshadowing": [
+      "vibes"
+    ],
+    "forethought": [
+      "vibes"
+    ],
+    "foretoken": [
+      "vibes"
+    ],
+    "forewarning": [
+      "vibes"
+    ],
+    "forlornness": [
+      "despair",
+      "sadness"
+    ],
+    "fracas": [
+      "disturbance"
+    ],
+    "fray": [
+      "disturbance"
+    ],
+    "freak": [
+      "rage"
+    ],
+    "frenzy": [
+      "desire",
+      "ecstasy",
+      "excitement",
+      "passion",
+      "rage",
+      "vehemence"
+    ],
+    "fret": [
+      "rage"
+    ],
+    "fretfulness": [
+      "excitability"
+    ],
+    "friendliness": [
+      "affection",
+      "warmth"
+    ],
+    "friendship": [
+      "affection",
+      "love"
+    ],
+    "frolic": [
+      "joy"
+    ],
+    "fruition": [
+      "joy"
+    ],
+    "fulfillment": [
+      "satisfaction"
+    ],
+    "fulminate": [
+      "rage"
+    ],
+    "fume": [
+      "rage"
+    ],
+    "fun": [
+      "thrill"
+    ],
+    "funk": [
+      "melancholy",
+      "sadness"
+    ],
+    "furor": [
+      "commotion",
+      "excitability",
+      "excitement",
+      "rage",
+      "sensation"
+    ],
+    "fury": [
+      "anger",
+      "excitability",
+      "passion",
+      "rage"
+    ],
+    "fuss": [
+      "commotion",
+      "disturbance",
+      "excitability",
+      "excitement"
+    ],
+    "gaffe": [
+      "excitability"
+    ],
+    "gaiety": [
+      "happiness",
+      "joy"
+    ],
+    "gall": [
+      "rage"
+    ],
+    "galvanize": [
+      "thrill"
+    ],
+    "gasconade": [
+      "pride"
+    ],
+    "gaucherie": [
+      "excitability"
+    ],
+    "gem": [
+      "joy",
+      "pride"
+    ],
+    "geniality": [
+      "happiness"
+    ],
+    "genius": [
+      "inspiration"
+    ],
+    "get-up-and-go": [
+      "drive"
+    ],
+    "girlfriend": [
+      "love"
+    ],
+    "gladness": [
+      "ecstasy",
+      "happiness",
+      "joy",
+      "satisfaction"
+    ],
+    "glee": [
+      "elation",
+      "happiness",
+      "joy"
+    ],
+    "gloom": [
+      "despair",
+      "despondency",
+      "grief",
+      "melancholy"
+    ],
+    "gloominess": [
+      "melancholy",
+      "sadness"
+    ],
+    "gloomy": [
+      "melancholy"
+    ],
+    "glorify": [
+      "love"
+    ],
+    "glory": [
+      "pride"
+    ],
+    "glow": [
+      "thrill",
+      "warmth"
+    ],
+    "goad": [
+      "drive"
+    ],
+    "goods": [
+      "drive"
+    ],
+    "goof": [
+      "excitability"
+    ],
+    "goof-up": [
+      "excitability"
+    ],
+    "goose": [
+      "drive"
+    ],
+    "grab": [
+      "thrill"
+    ],
+    "gratification": [
+      "joy",
+      "pride",
+      "satisfaction"
+    ],
+    "greed": [
+      "desire"
+    ],
+    "grief": [
+      "despondency",
+      "excitability",
+      "melancholy",
+      "remorse",
+      "sadness",
+      "vibes"
+    ],
+    "grievance": [
+      "grief"
+    ],
+    "grieve": [
+      "sorrow"
+    ],
+    "grieving": [
+      "sorrow"
+    ],
+    "grim": [
+      "melancholy"
+    ],
+    "groan": [
+      "sorrow"
+    ],
+    "guide": [
+      "drive"
+    ],
+    "guilt": [
+      "remorse",
+      "shame"
+    ],
+    "gumption": [
+      "drive"
+    ],
+    "gusto": [
+      "ardor",
+      "zeal"
+    ],
+    "guts": [
+      "drive"
+    ],
+    "hammer": [
+      "drive"
+    ],
+    "handle": [
+      "drive"
+    ],
+    "hankering": [
+      "affection",
+      "desire",
+      "love"
+    ],
+    "happening": [
+      "rage"
+    ],
+    "happiness": [
+      "ecstasy",
+      "excitability",
+      "pride",
+      "satisfaction",
+      "vibes"
+    ],
+    "harass": [
+      "drive"
+    ],
+    "harassment": [
+      "grief"
+    ],
+    "harbinger": [
+      "vibes"
+    ],
+    "hardship": [
+      "sorrow"
+    ],
+    "harmony": [
+      "sympathy"
+    ],
+    "hasten": [
+      "drive"
+    ],
+    "hastiness": [
+      "excitability"
+    ],
+    "hatred": [
+      "anger"
+    ],
+    "haughtiness": [
+      "pride"
+    ],
+    "hauteur": [
+      "pride"
+    ],
+    "heart": [
+      "affection",
+      "sensibility",
+      "sympathy",
+      "vibes"
+    ],
+    "heartache": [
+      "grief",
+      "sadness",
+      "sorrow"
+    ],
+    "heartbreak": [
+      "grief",
+      "sadness",
+      "sorrow"
+    ],
+    "heartiness": [
+      "fervor"
+    ],
+    "heat": [
+      "ardor",
+      "excitability",
+      "excitement",
+      "feeling",
+      "fervor",
+      "passion",
+      "rage"
+    ],
+    "heaven": [
+      "ecstasy"
+    ],
+    "heed": [
+      "concern"
+    ],
+    "hemorrhage": [
+      "rage"
+    ],
+    "herd": [
+      "drive"
+    ],
+    "high": [
+      "elation"
+    ],
+    "hilarity": [
+      "happiness",
+      "joy"
+    ],
+    "hindrance": [
+      "disturbance"
+    ],
+    "hint": [
+      "vibes"
+    ],
+    "hit": [
+      "sensation",
+      "vibes"
+    ],
+    "hitch": [
+      "drive"
+    ],
+    "hold": [
+      "love"
+    ],
+    "honey": [
+      "love"
+    ],
+    "honor": [
+      "pride"
+    ],
+    "hope": [
+      "desire"
+    ],
+    "hopefulness": [
+      "happiness"
+    ],
+    "hopelessness": [
+      "sadness"
+    ],
+    "hospitality": [
+      "warmth"
+    ],
+    "hound": [
+      "drive"
+    ],
+    "hubbub": [
+      "commotion",
+      "disturbance",
+      "excitement"
+    ],
+    "hubris": [
+      "pride"
+    ],
+    "huff": [
+      "rage"
+    ],
+    "huffiness": [
+      "excitability"
+    ],
+    "hug": [
+      "love"
+    ],
+    "hullabaloo": [
+      "disturbance",
+      "excitement"
+    ],
+    "humble": [
+      "shame"
+    ],
+    "humiliate": [
+      "shame"
+    ],
+    "humiliation": [
+      "shame"
+    ],
+    "humor": [
+      "joy"
+    ],
+    "hunch": [
+      "feeling",
+      "inspiration",
+      "vibes"
+    ],
+    "hunger": [
+      "desire"
+    ],
+    "hurl": [
+      "drive"
+    ],
+    "hurrah": [
+      "fervor",
+      "passion"
+    ],
+    "hurry": [
+      "drive",
+      "excitability",
+      "excitement"
+    ],
+    "hustle": [
+      "drive",
+      "zeal"
+    ],
+    "hypersensitivity": [
+      "excitability"
+    ],
+    "hysteria": [
+      "excitement"
+    ],
+    "hysterics": [
+      "rage"
+    ],
+    "idea": [
+      "sentiment",
+      "vibes"
+    ],
+    "identification": [
+      "empathy"
+    ],
+    "idolatry": [
+      "love"
+    ],
+    "idolize": [
+      "love"
+    ],
+    "ignominy": [
+      "shame"
+    ],
+    "illumination": [
+      "inspiration"
+    ],
+    "imagination": [
+      "feeling"
+    ],
+    "imitate": [
+      "affect"
+    ],
+    "immodesty": [
+      "pride"
+    ],
+    "impartiality": [
+      "responsiveness"
+    ],
+    "impatience": [
+      "anger",
+      "excitability"
+    ],
+    "impel": [
+      "drive"
+    ],
+    "impetuosity": [
+      "vehemence"
+    ],
+    "impetus": [
+      "drive"
+    ],
+    "importune": [
+      "desire"
+    ],
+    "importunity": [
+      "desire"
+    ],
+    "impress": [
+      "affect"
+    ],
+    "impression": [
+      "feeling",
+      "sensation",
+      "sensitiveness",
+      "vibes"
+    ],
+    "imprint": [
+      "feeling"
+    ],
+    "imprudence": [
+      "excitability"
+    ],
+    "impulse": [
+      "drive",
+      "excitement",
+      "inspiration"
+    ],
+    "in": [
+      "rage"
+    ],
+    "inamorata": [
+      "love"
+    ],
+    "inamorato": [
+      "love"
+    ],
+    "incense": [
+      "anger"
+    ],
+    "incentive": [
+      "inspiration"
+    ],
+    "inclination": [
+      "affection",
+      "desire",
+      "feeling",
+      "love",
+      "sentiment",
+      "vibes",
+      "zeal"
+    ],
+    "inclining": [
+      "sentiment"
+    ],
+    "inconstancy": [
+      "excitability"
+    ],
+    "indemnification": [
+      "satisfaction"
+    ],
+    "indication": [
+      "vibes"
+    ],
+    "indignation": [
+      "anger",
+      "passion",
+      "rage"
+    ],
+    "indiscreetness": [
+      "excitability"
+    ],
+    "induce": [
+      "drive"
+    ],
+    "indulgence": [
+      "joy",
+      "satisfaction"
+    ],
+    "infamy": [
+      "shame"
+    ],
+    "infatuation": [
+      "desire",
+      "love",
+      "passion"
+    ],
+    "infelicity": [
+      "grief"
+    ],
+    "inflame": [
+      "anger"
+    ],
+    "inflammation": [
+      "excitability"
+    ],
+    "influence": [
+      "affect",
+      "concern",
+      "inspiration"
+    ],
+    "infuriate": [
+      "anger"
+    ],
+    "infuriation": [
+      "anger"
+    ],
+    "ingenuousness": [
+      "excitability"
+    ],
+    "initiative": [
+      "drive",
+      "zeal"
+    ],
+    "inkling": [
+      "feeling"
+    ],
+    "innervation": [
+      "excitability",
+      "feeling"
+    ],
+    "inquietude": [
+      "excitability"
+    ],
+    "insight": [
+      "empathy",
+      "inspiration",
+      "sensibility",
+      "vibes"
+    ],
+    "insinuation": [
+      "vibes"
+    ],
+    "insolence": [
+      "pride"
+    ],
+    "insomnia": [
+      "excitability"
+    ],
+    "inspiration": [
+      "ecstasy",
+      "excitability",
+      "thrill",
+      "vibes"
+    ],
+    "inspire": [
+      "affect",
+      "drive",
+      "thrill"
+    ],
+    "instability": [
+      "excitability"
+    ],
+    "instigate": [
+      "drive"
+    ],
+    "instigation": [
+      "excitement"
+    ],
+    "instinct": [
+      "feeling",
+      "vibes"
+    ],
+    "insurgence": [
+      "commotion"
+    ],
+    "insurrection": [
+      "commotion",
+      "disturbance"
+    ],
+    "intelligence": [
+      "feeling"
+    ],
+    "intensity": [
+      "ardor",
+      "feeling",
+      "fervor",
+      "passion",
+      "zeal"
+    ],
+    "intentness": [
+      "zeal"
+    ],
+    "interest": [
+      "affect",
+      "concern",
+      "responsiveness"
+    ],
+    "interruption": [
+      "disturbance"
+    ],
+    "intimation": [
+      "vibes"
+    ],
+    "intoxication": [
+      "ecstasy",
+      "elation",
+      "excitement"
+    ],
+    "intrusion": [
+      "disturbance"
+    ],
+    "intuition": [
+      "feeling",
+      "sensibility",
+      "vibes"
+    ],
+    "involve": [
+      "affect",
+      "concern"
+    ],
+    "involvement": [
+      "concern",
+      "love"
+    ],
+    "irascibility": [
+      "anger",
+      "excitability"
+    ],
+    "ire": [
+      "anger",
+      "excitability",
+      "passion",
+      "rage"
+    ],
+    "irritability": [
+      "anger",
+      "excitability"
+    ],
+    "irritate": [
+      "anger"
+    ],
+    "irritation": [
+      "anger",
+      "excitability",
+      "rage",
+      "shame"
+    ],
+    "itch": [
+      "affection",
+      "desire"
+    ],
+    "jackhammer": [
+      "drive"
+    ],
+    "jaunt": [
+      "drive"
+    ],
+    "jazz": [
+      "ardor",
+      "fervor",
+      "passion"
+    ],
+    "jewel": [
+      "joy",
+      "pride"
+    ],
+    "jitters": [
+      "excitability"
+    ],
+    "job": [
+      "concern"
+    ],
+    "jollies": [
+      "elation"
+    ],
+    "joviality": [
+      "happiness"
+    ],
+    "joy": [
+      "ecstasy",
+      "elation",
+      "excitability",
+      "happiness",
+      "passion",
+      "pride",
+      "satisfaction",
+      "vibes"
+    ],
+    "joyfulness": [
+      "ecstasy",
+      "elation"
+    ],
+    "joyousness": [
+      "elation"
+    ],
+    "joyride": [
+      "drive"
+    ],
+    "jubilance": [
+      "joy"
+    ],
+    "jubilation": [
+      "elation",
+      "happiness"
+    ],
+    "judgment": [
+      "feeling",
+      "sensibility",
+      "sentiment",
+      "vibes"
+    ],
+    "juice": [
+      "thrill"
+    ],
+    "jump": [
+      "excitability"
+    ],
+    "jumpiness": [
+      "excitability"
+    ],
+    "jumps": [
+      "excitability"
+    ],
+    "justice": [
+      "satisfaction"
+    ],
+    "keenness": [
+      "ardor",
+      "feeling",
+      "passion",
+      "sensibility",
+      "vibes",
+      "zeal"
+    ],
+    "kick": [
+      "drive",
+      "elation",
+      "vibes"
+    ],
+    "kickback": [
+      "vibes"
+    ],
+    "kicks": [
+      "elation",
+      "excitement",
+      "thrill"
+    ],
+    "kindliness": [
+      "sympathy"
+    ],
+    "kindness": [
+      "affection",
+      "sympathy",
+      "warmth"
+    ],
+    "kiss": [
+      "love"
+    ],
+    "knock": [
+      "drive"
+    ],
+    "lament": [
+      "sorrow"
+    ],
+    "lamentation": [
+      "grief"
+    ],
+    "lamenting": [
+      "sorrow"
+    ],
+    "lapse": [
+      "excitability"
+    ],
+    "lasciviousness": [
+      "desire"
+    ],
+    "latest": [
+      "rage"
+    ],
+    "lather": [
+      "commotion"
+    ],
+    "laughter": [
+      "happiness"
+    ],
+    "leaning": [
+      "sentiment"
+    ],
+    "lechery": [
+      "desire"
+    ],
+    "letdown": [
+      "melancholy",
+      "sadness"
+    ],
+    "libido": [
+      "desire"
+    ],
+    "lick": [
+      "love"
+    ],
+    "lift": [
+      "drive",
+      "thrill"
+    ],
+    "lightheartedness": [
+      "happiness"
+    ],
+    "like": [
+      "desire",
+      "love"
+    ],
+    "liking": [
+      "affection",
+      "desire"
+    ],
+    "lip": [
+      "vibes"
+    ],
+    "listlessness": [
+      "sadness"
+    ],
+    "liveliness": [
+      "joy"
+    ],
+    "loftiness": [
+      "pride"
+    ],
+    "love": [
+      "affection",
+      "desire",
+      "excitability",
+      "fervor",
+      "vibes"
+    ],
+    "lover": [
+      "love"
+    ],
+    "low": [
+      "melancholy"
+    ],
+    "lust": [
+      "desire",
+      "love",
+      "passion"
+    ],
+    "luxury": [
+      "joy"
+    ],
+    "madden": [
+      "anger"
+    ],
+    "madness": [
+      "rage"
+    ],
+    "make": [
+      "drive"
+    ],
+    "malaise": [
+      "grief"
+    ],
+    "manage": [
+      "drive"
+    ],
+    "mania": [
+      "desire",
+      "passion",
+      "rage",
+      "zeal"
+    ],
+    "marvel": [
+      "sensation"
+    ],
+    "matter": [
+      "concern"
+    ],
+    "maul": [
+      "drive"
+    ],
+    "melancholy": [
+      "despair",
+      "excitability",
+      "grief",
+      "sadness",
+      "sorrow",
+      "vibes"
+    ],
+    "melodrama": [
+      "excitement"
+    ],
+    "merriment": [
+      "happiness",
+      "joy"
+    ],
+    "miff": [
+      "anger",
+      "excitability"
+    ],
+    "mind": [
+      "feeling",
+      "sentiment"
+    ],
+    "miracle": [
+      "sensation"
+    ],
+    "mirth": [
+      "happiness",
+      "joy"
+    ],
+    "miscue": [
+      "excitability"
+    ],
+    "miserableness": [
+      "melancholy"
+    ],
+    "misery": [
+      "despair",
+      "grief",
+      "melancholy",
+      "passion",
+      "sadness",
+      "sorrow"
+    ],
+    "misfortune": [
+      "sorrow"
+    ],
+    "misgiving": [
+      "vibes"
+    ],
+    "misjudgment": [
+      "excitability"
+    ],
+    "mission": [
+      "concern"
+    ],
+    "moan": [
+      "sorrow"
+    ],
+    "mobilize": [
+      "drive"
+    ],
+    "mode": [
+      "rage"
+    ],
+    "molestation": [
+      "disturbance"
+    ],
+    "momentum": [
+      "drive"
+    ],
+    "mood": [
+      "feeling",
+      "vibes"
+    ],
+    "moodiness": [
+      "excitability",
+      "sadness"
+    ],
+    "moody": [
+      "melancholy"
+    ],
+    "mopes": [
+      "melancholy",
+      "sadness"
+    ],
+    "mortification": [
+      "grief",
+      "shame"
+    ],
+    "mortify": [
+      "shame"
+    ],
+    "motility": [
+      "excitability",
+      "feeling"
+    ],
+    "motivate": [
+      "drive"
+    ],
+    "motivation": [
+      "drive",
+      "excitement",
+      "inspiration"
+    ],
+    "motive": [
+      "desire",
+      "drive",
+      "excitement",
+      "inspiration"
+    ],
+    "motor": [
+      "drive"
+    ],
+    "mourn": [
+      "sorrow"
+    ],
+    "mournful": [
+      "melancholy"
+    ],
+    "mournfulness": [
+      "grief",
+      "melancholy",
+      "sadness"
+    ],
+    "mourning": [
+      "grief",
+      "sadness",
+      "sorrow"
+    ],
+    "move": [
+      "affect",
+      "thrill"
+    ],
+    "movement": [
+      "excitability",
+      "excitement"
+    ],
+    "moxie": [
+      "drive"
+    ],
+    "murmur": [
+      "vibes"
+    ],
+    "muse": [
+      "inspiration"
+    ],
+    "mutiny": [
+      "commotion"
+    ],
+    "nag": [
+      "drive"
+    ],
+    "narcissism": [
+      "pride"
+    ],
+    "neck": [
+      "love"
+    ],
+    "need": [
+      "desire"
+    ],
+    "nervousness": [
+      "excitability",
+      "sensitiveness"
+    ],
+    "neurasthenia": [
+      "excitability"
+    ],
+    "neuroticism": [
+      "excitability"
+    ],
+    "notion": [
+      "feeling",
+      "inspiration"
+    ],
+    "now": [
+      "rage"
+    ],
+    "oblige": [
+      "drive"
+    ],
+    "obloquy": [
+      "shame"
+    ],
+    "observance": [
+      "responsiveness"
+    ],
+    "obsession": [
+      "passion",
+      "rage"
+    ],
+    "occupation": [
+      "concern"
+    ],
+    "odium": [
+      "shame"
+    ],
+    "offend": [
+      "anger"
+    ],
+    "omen": [
+      "vibes"
+    ],
+    "oomph": [
+      "ardor",
+      "fervor"
+    ],
+    "operate": [
+      "drive"
+    ],
+    "opinion": [
+      "feeling",
+      "sentiment",
+      "vibes"
+    ],
+    "opprobrium": [
+      "shame"
+    ],
+    "optimism": [
+      "happiness"
+    ],
+    "ordeal": [
+      "despair"
+    ],
+    "outbreak": [
+      "passion"
+    ],
+    "outburst": [
+      "excitability",
+      "passion",
+      "rage"
+    ],
+    "outcry": [
+      "commotion"
+    ],
+    "outing": [
+      "drive"
+    ],
+    "outlook": [
+      "feeling"
+    ],
+    "outrage": [
+      "anger"
+    ],
+    "overbear": [
+      "pride"
+    ],
+    "overburden": [
+      "drive"
+    ],
+    "overcome": [
+      "affect"
+    ],
+    "overconfidence": [
+      "pride"
+    ],
+    "overflow": [
+      "rage"
+    ],
+    "oversensitiveness": [
+      "excitability"
+    ],
+    "overtone": [
+      "vibes"
+    ],
+    "overwork": [
+      "drive"
+    ],
+    "pain": [
+      "despair",
+      "excitability",
+      "feeling",
+      "grief",
+      "sorrow"
+    ],
+    "palpability": [
+      "feeling"
+    ],
+    "palpation": [
+      "vibes"
+    ],
+    "palpitate": [
+      "thrill"
+    ],
+    "pandemonium": [
+      "commotion"
+    ],
+    "pang": [
+      "shame"
+    ],
+    "paradise": [
+      "ecstasy",
+      "happiness"
+    ],
+    "paramour": [
+      "love"
+    ],
+    "paroxysm": [
+      "passion",
+      "rage"
+    ],
+    "partiality": [
+      "love",
+      "sentiment"
+    ],
+    "passion": [
+      "affection",
+      "ardor",
+      "desire",
+      "excitability",
+      "excitement",
+      "feeling",
+      "fervor",
+      "love",
+      "rage",
+      "sensation",
+      "sensitiveness",
+      "sentiment",
+      "vibes",
+      "warmth",
+      "zeal"
+    ],
+    "pathos": [
+      "feeling"
+    ],
+    "patronage": [
+      "pride"
+    ],
+    "peevishness": [
+      "anger",
+      "excitability"
+    ],
+    "penance": [
+      "remorse"
+    ],
+    "penchant": [
+      "sentiment"
+    ],
+    "penitence": [
+      "remorse"
+    ],
+    "pensive": [
+      "melancholy"
+    ],
+    "pensiveness": [
+      "melancholy"
+    ],
+    "pep": [
+      "drive"
+    ],
+    "perceiving": [
+      "excitability",
+      "feeling"
+    ],
+    "perception": [
+      "excitability",
+      "feeling"
+    ],
+    "perceptiveness": [
+      "sensibility",
+      "vibes"
+    ],
+    "perseverance": [
+      "zeal"
+    ],
+    "persuasion": [
+      "feeling",
+      "sentiment"
+    ],
+    "perturb": [
+      "concern"
+    ],
+    "perturbation": [
+      "commotion",
+      "disturbance",
+      "excitability",
+      "excitement",
+      "vibes"
+    ],
+    "pet": [
+      "love"
+    ],
+    "petition": [
+      "desire"
+    ],
+    "petulance": [
+      "anger",
+      "excitability"
+    ],
+    "phenomenon": [
+      "sensation"
+    ],
+    "pick": [
+      "pride"
+    ],
+    "pickup": [
+      "drive"
+    ],
+    "piety": [
+      "fervor",
+      "love"
+    ],
+    "pine": [
+      "desire"
+    ],
+    "piousness": [
+      "fervor"
+    ],
+    "pique": [
+      "anger",
+      "pride"
+    ],
+    "pity": [
+      "empathy",
+      "feeling",
+      "remorse",
+      "sympathy"
+    ],
+    "playact": [
+      "affect"
+    ],
+    "playfulness": [
+      "happiness"
+    ],
+    "pleasure": [
+      "excitability",
+      "feeling",
+      "happiness",
+      "pride",
+      "satisfaction",
+      "thrill"
+    ],
+    "plume": [
+      "pride"
+    ],
+    "plunge": [
+      "drive"
+    ],
+    "poignancy": [
+      "sadness"
+    ],
+    "pop": [
+      "drive"
+    ],
+    "portent": [
+      "sensation",
+      "vibes"
+    ],
+    "pose": [
+      "affect"
+    ],
+    "position": [
+      "sentiment"
+    ],
+    "posture": [
+      "sentiment"
+    ],
+    "pother": [
+      "commotion"
+    ],
+    "pound": [
+      "drive"
+    ],
+    "prance": [
+      "pride"
+    ],
+    "prediction": [
+      "vibes"
+    ],
+    "predilection": [
+      "affection",
+      "desire",
+      "sentiment"
+    ],
+    "preen": [
+      "pride"
+    ],
+    "prefer": [
+      "love"
+    ],
+    "premonition": [
+      "vibes"
+    ],
+    "presage": [
+      "vibes"
+    ],
+    "presentiment": [
+      "feeling",
+      "vibes"
+    ],
+    "press": [
+      "drive",
+      "love"
+    ],
+    "pressure": [
+      "drive"
+    ],
+    "presume": [
+      "pride"
+    ],
+    "presumption": [
+      "pride"
+    ],
+    "pretend": [
+      "affect"
+    ],
+    "pretension": [
+      "pride"
+    ],
+    "pretentiousness": [
+      "pride"
+    ],
+    "pride": [
+      "excitability",
+      "joy",
+      "satisfaction",
+      "vibes"
+    ],
+    "pridefulness": [
+      "pride"
+    ],
+    "prime": [
+      "pride"
+    ],
+    "prize": [
+      "joy",
+      "love",
+      "pride"
+    ],
+    "proclivity": [
+      "desire"
+    ],
+    "prod": [
+      "drive"
+    ],
+    "prodigy": [
+      "sensation"
+    ],
+    "prognostic": [
+      "vibes"
+    ],
+    "prognostication": [
+      "vibes"
+    ],
+    "prompt": [
+      "drive"
+    ],
+    "propel": [
+      "drive"
+    ],
+    "propensity": [
+      "affection",
+      "desire",
+      "sentiment",
+      "vibes"
+    ],
+    "prophecy": [
+      "vibes"
+    ],
+    "propitiation": [
+      "satisfaction"
+    ],
+    "prosperity": [
+      "happiness"
+    ],
+    "provocation": [
+      "excitement"
+    ],
+    "provoke": [
+      "anger",
+      "drive"
+    ],
+    "prurience": [
+      "passion"
+    ],
+    "pugnacity": [
+      "excitability"
+    ],
+    "punch": [
+      "drive"
+    ],
+    "purgatory": [
+      "grief"
+    ],
+    "push": [
+      "drive",
+      "zeal"
+    ],
+    "quake": [
+      "disturbance",
+      "tremor"
+    ],
+    "quaking": [
+      "tremor"
+    ],
+    "quality": [
+      "feeling",
+      "vibes"
+    ],
+    "quarrel": [
+      "disturbance"
+    ],
+    "quaver": [
+      "tremor"
+    ],
+    "quicken": [
+      "thrill"
+    ],
+    "quiver": [
+      "thrill",
+      "tremor"
+    ],
+    "quivering": [
+      "tremor"
+    ],
+    "quivers": [
+      "excitability"
+    ],
+    "racket": [
+      "commotion",
+      "disturbance"
+    ],
+    "rage": [
+      "anger",
+      "excitability",
+      "excitement",
+      "passion",
+      "vibes"
+    ],
+    "railroad": [
+      "drive"
+    ],
+    "rain": [
+      "sorrow"
+    ],
+    "rally": [
+      "thrill"
+    ],
+    "ram": [
+      "drive"
+    ],
+    "ramble": [
+      "drive"
+    ],
+    "rampage": [
+      "disturbance",
+      "rage"
+    ],
+    "rankle": [
+      "anger"
+    ],
+    "rankling": [
+      "anger"
+    ],
+    "rant": [
+      "anger",
+      "rage"
+    ],
+    "rapaciousness": [
+      "desire"
+    ],
+    "rapport": [
+      "empathy",
+      "sympathy"
+    ],
+    "rapture": [
+      "desire",
+      "ecstasy",
+      "elation",
+      "joy",
+      "love",
+      "passion"
+    ],
+    "rashness": [
+      "excitability"
+    ],
+    "rationale": [
+      "sensibility",
+      "vibes"
+    ],
+    "rave": [
+      "anger",
+      "rage"
+    ],
+    "ravenousness": [
+      "desire"
+    ],
+    "raving": [
+      "rage"
+    ],
+    "ravishment": [
+      "ecstasy",
+      "joy"
+    ],
+    "rawness": [
+      "excitability"
+    ],
+    "reaction": [
+      "excitability",
+      "feeling",
+      "vibes"
+    ],
+    "reactivity": [
+      "sensitiveness"
+    ],
+    "readiness": [
+      "zeal"
+    ],
+    "reassurance": [
+      "sympathy"
+    ],
+    "rebellion": [
+      "commotion"
+    ],
+    "rebound": [
+      "vibes"
+    ],
+    "reception": [
+      "vibes"
+    ],
+    "receptiveness": [
+      "responsiveness",
+      "sensitiveness"
+    ],
+    "receptivity": [
+      "excitability",
+      "feeling",
+      "responsiveness",
+      "vibes"
+    ],
+    "reciprocation": [
+      "vibes"
+    ],
+    "recklessness": [
+      "excitability"
+    ],
+    "recoil": [
+      "vibes"
+    ],
+    "recompense": [
+      "satisfaction"
+    ],
+    "redress": [
+      "satisfaction"
+    ],
+    "refinement": [
+      "feeling"
+    ],
+    "reflection": [
+      "vibes"
+    ],
+    "reflex": [
+      "excitability",
+      "feeling",
+      "vibes"
+    ],
+    "refreshment": [
+      "joy",
+      "satisfaction",
+      "thrill"
+    ],
+    "regard": [
+      "affection",
+      "concern",
+      "love"
+    ],
+    "regret": [
+      "grief",
+      "remorse",
+      "sorrow"
+    ],
+    "reimbursement": [
+      "satisfaction"
+    ],
+    "rejoicing": [
+      "happiness",
+      "joy"
+    ],
+    "rejoinder": [
+      "vibes"
+    ],
+    "relief": [
+      "satisfaction"
+    ],
+    "religiousness": [
+      "fervor"
+    ],
+    "relinquish": [
+      "despair"
+    ],
+    "relish": [
+      "desire",
+      "love"
+    ],
+    "remorse": [
+      "excitability",
+      "grief",
+      "shame",
+      "sorrow",
+      "vibes"
+    ],
+    "renounce": [
+      "despair"
+    ],
+    "reparation": [
+      "satisfaction"
+    ],
+    "repentance": [
+      "remorse",
+      "sorrow"
+    ],
+    "repercussion": [
+      "vibes"
+    ],
+    "repletion": [
+      "pride",
+      "satisfaction"
+    ],
+    "reply": [
+      "vibes"
+    ],
+    "reproach": [
+      "shame"
+    ],
+    "resentment": [
+      "anger",
+      "excitability",
+      "passion",
+      "rage"
+    ],
+    "resign": [
+      "despair"
+    ],
+    "resolution": [
+      "satisfaction"
+    ],
+    "respect": [
+      "love"
+    ],
+    "respond": [
+      "vibes"
+    ],
+    "response": [
+      "sensation",
+      "sensitiveness",
+      "thrill",
+      "vibes"
+    ],
+    "responsibility": [
+      "concern"
+    ],
+    "responsiveness": [
+      "empathy",
+      "excitability",
+      "feeling",
+      "sympathy",
+      "vibes"
+    ],
+    "restiveness": [
+      "excitability"
+    ],
+    "restlessness": [
+      "disturbance"
+    ],
+    "retaliation": [
+      "vibes"
+    ],
+    "retort": [
+      "vibes"
+    ],
+    "return": [
+      "vibes"
+    ],
+    "revelation": [
+      "inspiration"
+    ],
+    "revelry": [
+      "joy"
+    ],
+    "reverberation": [
+      "vibes"
+    ],
+    "revolt": [
+      "commotion"
+    ],
+    "revulsion": [
+      "vibes"
+    ],
+    "reward": [
+      "satisfaction"
+    ],
+    "rhapsody": [
+      "ecstasy"
+    ],
+    "ride": [
+      "drive"
+    ],
+    "ridicule": [
+      "shame"
+    ],
+    "rile": [
+      "anger"
+    ],
+    "riot": [
+      "commotion",
+      "disturbance"
+    ],
+    "riposte": [
+      "vibes"
+    ],
+    "ripple": [
+      "tremor"
+    ],
+    "riptide": [
+      "vibes"
+    ],
+    "roar": [
+      "rage"
+    ],
+    "roll": [
+      "drive"
+    ],
+    "romanticism": [
+      "sentiment"
+    ],
+    "rouse": [
+      "drive",
+      "thrill"
+    ],
+    "ruckus": [
+      "disturbance"
+    ],
+    "rue": [
+      "grief",
+      "remorse",
+      "sorrow",
+      "sympathy"
+    ],
+    "ruefulness": [
+      "remorse"
+    ],
+    "rumble": [
+      "disturbance",
+      "inspiration"
+    ],
+    "rumpus": [
+      "commotion"
+    ],
+    "run": [
+      "drive"
+    ],
+    "rush": [
+      "drive"
+    ],
+    "ruth": [
+      "sympathy"
+    ],
+    "sadness": [
+      "despondency",
+      "excitability",
+      "grief",
+      "sorrow",
+      "vibes"
+    ],
+    "salacity": [
+      "desire"
+    ],
+    "sanctity": [
+      "happiness"
+    ],
+    "sass": [
+      "vibes"
+    ],
+    "satiety": [
+      "satisfaction"
+    ],
+    "satisfaction": [
+      "excitability",
+      "joy",
+      "pride",
+      "vibes"
+    ],
+    "scandal": [
+      "sensation",
+      "shame"
+    ],
+    "scold": [
+      "rage"
+    ],
+    "score": [
+      "thrill"
+    ],
+    "scream": [
+      "rage"
+    ],
+    "seek": [
+      "desire"
+    ],
+    "seethe": [
+      "anger",
+      "rage"
+    ],
+    "self-confidence": [
+      "pride"
+    ],
+    "self-disgust": [
+      "shame"
+    ],
+    "self-love": [
+      "pride"
+    ],
+    "self-regard": [
+      "pride"
+    ],
+    "self-reproach": [
+      "remorse",
+      "shame"
+    ],
+    "self-reproof": [
+      "shame"
+    ],
+    "self-respect": [
+      "pride"
+    ],
+    "self-satisfaction": [
+      "pride"
+    ],
+    "self-sufficiency": [
+      "pride"
+    ],
+    "self-worth": [
+      "pride"
+    ],
+    "semblance": [
+      "feeling",
+      "vibes"
+    ],
+    "send": [
+      "drive",
+      "thrill"
+    ],
+    "sensation": [
+      "excitability",
+      "sensibility",
+      "sensitiveness",
+      "thrill",
+      "vibes"
+    ],
+    "sense": [
+      "excitability",
+      "feeling",
+      "sensation",
+      "sensibility",
+      "sensitiveness",
+      "vibes"
+    ],
+    "sensibility": [
+      "excitability",
+      "feeling",
+      "sensation",
+      "sensitiveness",
+      "sentiment",
+      "vibes"
+    ],
+    "sensitiveness": [
+      "excitability",
+      "sensation",
+      "sensibility",
+      "vibes"
+    ],
+    "sensitivity": [
+      "excitability",
+      "feeling",
+      "sensation",
+      "sensibility",
+      "sensitiveness",
+      "sympathy",
+      "vibes"
+    ],
+    "sensuality": [
+      "excitability",
+      "feeling"
+    ],
+    "sentiment": [
+      "affection",
+      "excitability",
+      "feeling",
+      "love",
+      "passion",
+      "sensation",
+      "sensibility",
+      "sensitiveness",
+      "vibes"
+    ],
+    "sentimentality": [
+      "feeling",
+      "sentiment"
+    ],
+    "serenity": [
+      "satisfaction"
+    ],
+    "seriousness": [
+      "fervor"
+    ],
+    "settlement": [
+      "satisfaction"
+    ],
+    "shake": [
+      "tremor"
+    ],
+    "shakes": [
+      "excitability"
+    ],
+    "sham": [
+      "affect"
+    ],
+    "shame": [
+      "excitability",
+      "remorse",
+      "vibes"
+    ],
+    "shamefacedness": [
+      "shame"
+    ],
+    "sharpness": [
+      "feeling"
+    ],
+    "shepherd": [
+      "drive"
+    ],
+    "shine": [
+      "affection",
+      "love"
+    ],
+    "shiver": [
+      "excitability",
+      "tremor"
+    ],
+    "shivering": [
+      "tremor"
+    ],
+    "shock": [
+      "disturbance"
+    ],
+    "shoot": [
+      "drive"
+    ],
+    "shove": [
+      "drive"
+    ],
+    "sign": [
+      "vibes"
+    ],
+    "simulate": [
+      "affect"
+    ],
+    "sincerity": [
+      "fervor",
+      "warmth",
+      "zeal"
+    ],
+    "sink": [
+      "drive"
+    ],
+    "slant": [
+      "sentiment"
+    ],
+    "slip": [
+      "excitability"
+    ],
+    "slipup": [
+      "excitability"
+    ],
+    "smear": [
+      "shame"
+    ],
+    "smite": [
+      "drive"
+    ],
+    "smugness": [
+      "pride"
+    ],
+    "snit": [
+      "excitability"
+    ],
+    "snobbery": [
+      "pride"
+    ],
+    "sob": [
+      "sorrow"
+    ],
+    "sock": [
+      "drive"
+    ],
+    "softheartedness": [
+      "sentiment"
+    ],
+    "solace": [
+      "joy",
+      "sympathy"
+    ],
+    "solemnity": [
+      "fervor"
+    ],
+    "solicit": [
+      "desire"
+    ],
+    "solicitation": [
+      "desire"
+    ],
+    "solicitousness": [
+      "concern"
+    ],
+    "solicitude": [
+      "affection",
+      "concern",
+      "desire"
+    ],
+    "somber": [
+      "melancholy"
+    ],
+    "soothe": [
+      "love"
+    ],
+    "soreness": [
+      "excitability"
+    ],
+    "sorrow": [
+      "despair",
+      "excitability",
+      "grief",
+      "melancholy",
+      "remorse",
+      "sadness",
+      "vibes"
+    ],
+    "sorrowful": [
+      "melancholy"
+    ],
+    "sorrowfulness": [
+      "sadness"
+    ],
+    "soul": [
+      "empathy"
+    ],
+    "sourness": [
+      "excitability"
+    ],
+    "spark": [
+      "inspiration",
+      "love"
+    ],
+    "spasm": [
+      "disturbance",
+      "rage"
+    ],
+    "speed": [
+      "drive"
+    ],
+    "spin": [
+      "drive"
+    ],
+    "spirit": [
+      "ardor",
+      "feeling",
+      "passion",
+      "warmth",
+      "zeal"
+    ],
+    "spleen": [
+      "excitability",
+      "rage"
+    ],
+    "splutter": [
+      "rage"
+    ],
+    "sport": [
+      "joy"
+    ],
+    "spunk": [
+      "drive"
+    ],
+    "spur": [
+      "drive",
+      "inspiration"
+    ],
+    "squall": [
+      "rage"
+    ],
+    "stab": [
+      "drive"
+    ],
+    "stain": [
+      "shame"
+    ],
+    "start": [
+      "drive"
+    ],
+    "steam": [
+      "drive",
+      "rage"
+    ],
+    "steamroll": [
+      "drive"
+    ],
+    "steer": [
+      "drive"
+    ],
+    "stew": [
+      "anger",
+      "commotion",
+      "excitability"
+    ],
+    "stick": [
+      "drive"
+    ],
+    "stigma": [
+      "shame"
+    ],
+    "stimulate": [
+      "drive"
+    ],
+    "stimulation": [
+      "excitability",
+      "excitement",
+      "inspiration",
+      "thrill"
+    ],
+    "stimulus": [
+      "excitement"
+    ],
+    "stink": [
+      "disturbance"
+    ],
+    "stir": [
+      "affect",
+      "commotion",
+      "disturbance",
+      "excitement",
+      "sensation",
+      "thrill"
+    ],
+    "stirring": [
+      "agitation"
+    ],
+    "storm": [
+      "disturbance",
+      "passion",
+      "rage"
+    ],
+    "stress": [
+      "excitability"
+    ],
+    "strike": [
+      "drive"
+    ],
+    "stroke": [
+      "love"
+    ],
+    "strut": [
+      "pride"
+    ],
+    "stuff": [
+      "drive"
+    ],
+    "stumble": [
+      "excitability"
+    ],
+    "stunner": [
+      "sensation"
+    ],
+    "stupefaction": [
+      "shame"
+    ],
+    "stupidity": [
+      "excitability"
+    ],
+    "style": [
+      "rage"
+    ],
+    "subtlety": [
+      "sensitiveness"
+    ],
+    "suffering": [
+      "passion",
+      "sorrow"
+    ],
+    "sufficiency": [
+      "pride"
+    ],
+    "suggestion": [
+      "vibes"
+    ],
+    "suitor": [
+      "love"
+    ],
+    "sullenness": [
+      "excitability"
+    ],
+    "superciliousness": [
+      "pride"
+    ],
+    "supplication": [
+      "desire"
+    ],
+    "surface": [
+      "vibes"
+    ],
+    "surge": [
+      "drive",
+      "rage"
+    ],
+    "surliness": [
+      "excitability"
+    ],
+    "surprise": [
+      "sensation"
+    ],
+    "surrender": [
+      "despair"
+    ],
+    "susceptibility": [
+      "excitability",
+      "sensation",
+      "sensibility",
+      "sensitiveness",
+      "vibes"
+    ],
+    "susceptibleness": [
+      "excitability"
+    ],
+    "suspicion": [
+      "feeling",
+      "vibes"
+    ],
+    "swagger": [
+      "pride"
+    ],
+    "swain": [
+      "love"
+    ],
+    "sway": [
+      "affect"
+    ],
+    "sweet": [
+      "love"
+    ],
+    "sweetheart": [
+      "love"
+    ],
+    "swell": [
+      "pride"
+    ],
+    "sympathy": [
+      "empathy",
+      "excitability",
+      "feeling",
+      "sensitiveness",
+      "vibes",
+      "warmth"
+    ],
+    "tactility": [
+      "excitability",
+      "feeling",
+      "vibes"
+    ],
+    "tactlessness": [
+      "excitability"
+    ],
+    "tailgate": [
+      "drive"
+    ],
+    "take": [
+      "vibes"
+    ],
+    "tangibility": [
+      "excitability",
+      "feeling"
+    ],
+    "tantrum": [
+      "excitability",
+      "rage"
+    ],
+    "tartness": [
+      "excitability"
+    ],
+    "task": [
+      "concern"
+    ],
+    "taste": [
+      "feeling",
+      "sensibility",
+      "vibes"
+    ],
+    "tear": [
+      "excitability",
+      "rage"
+    ],
+    "tedium": [
+      "melancholy"
+    ],
+    "temper": [
+      "anger",
+      "passion",
+      "rage"
+    ],
+    "temperament": [
+      "excitability"
+    ],
+    "tendency": [
+      "sentiment",
+      "vibes"
+    ],
+    "tenderness": [
+      "affection",
+      "excitability",
+      "feeling",
+      "love",
+      "sentiment",
+      "sympathy"
+    ],
+    "tenor": [
+      "vibes"
+    ],
+    "tenseness": [
+      "excitability"
+    ],
+    "tension": [
+      "excitability"
+    ],
+    "tetchiness": [
+      "excitability"
+    ],
+    "thing": [
+      "rage"
+    ],
+    "thirst": [
+      "desire"
+    ],
+    "thought": [
+      "feeling",
+      "inspiration",
+      "sensation",
+      "sensitiveness",
+      "sentiment",
+      "vibes"
+    ],
+    "thoughtfulness": [
+      "concern",
+      "sympathy"
+    ],
+    "thoughtlessness": [
+      "excitability"
+    ],
+    "threat": [
+      "vibes"
+    ],
+    "thrill": [
+      "excitability",
+      "excitement",
+      "sensation",
+      "vibes"
+    ],
+    "throw": [
+      "drive"
+    ],
+    "thrust": [
+      "drive"
+    ],
+    "thump": [
+      "drive"
+    ],
+    "tickle": [
+      "thrill"
+    ],
+    "tiff": [
+      "excitability"
+    ],
+    "timidity": [
+      "excitability"
+    ],
+    "tinge": [
+      "vibes"
+    ],
+    "tingle": [
+      "sensation",
+      "sensitiveness",
+      "thrill",
+      "vibes"
+    ],
+    "titillate": [
+      "thrill"
+    ],
+    "titillation": [
+      "excitability",
+      "excitement",
+      "feeling",
+      "thrill"
+    ],
+    "tizzy": [
+      "agitation",
+      "excitability"
+    ],
+    "to-do": [
+      "commotion",
+      "disturbance",
+      "excitability",
+      "excitement"
+    ],
+    "tolerance": [
+      "responsiveness"
+    ],
+    "tool": [
+      "drive"
+    ],
+    "top": [
+      "pride"
+    ],
+    "torture": [
+      "grief"
+    ],
+    "touch": [
+      "affect",
+      "concern",
+      "vibes"
+    ],
+    "touchiness": [
+      "excitability"
+    ],
+    "tour": [
+      "drive"
+    ],
+    "trace": [
+      "vibes"
+    ],
+    "trance": [
+      "ecstasy"
+    ],
+    "transform": [
+      "affect"
+    ],
+    "transience": [
+      "excitability"
+    ],
+    "transport": [
+      "drive",
+      "ecstasy",
+      "elation",
+      "joy",
+      "passion"
+    ],
+    "travel": [
+      "drive"
+    ],
+    "treachery": [
+      "shame"
+    ],
+    "treasure": [
+      "joy",
+      "love"
+    ],
+    "treat": [
+      "joy"
+    ],
+    "tremble": [
+      "excitability",
+      "thrill",
+      "tremor"
+    ],
+    "trembles": [
+      "excitability"
+    ],
+    "trembling": [
+      "tremor"
+    ],
+    "tremor": [
+      "disturbance",
+      "excitability",
+      "vibes"
+    ],
+    "trend": [
+      "vibes"
+    ],
+    "trepidation": [
+      "excitement",
+      "tremor"
+    ],
+    "trial": [
+      "despair",
+      "grief",
+      "sorrow"
+    ],
+    "tribulation": [
+      "despair",
+      "grief",
+      "sadness",
+      "sorrow"
+    ],
+    "trip": [
+      "drive"
+    ],
+    "trite": [
+      "melancholy"
+    ],
+    "triumph": [
+      "elation"
+    ],
+    "trouble": [
+      "concern",
+      "grief",
+      "sorrow"
+    ],
+    "truelove": [
+      "love"
+    ],
+    "tryst": [
+      "love"
+    ],
+    "tumult": [
+      "commotion",
+      "disturbance",
+      "excitement"
+    ],
+    "turbulence": [
+      "agitation",
+      "commotion",
+      "excitability"
+    ],
+    "turmoil": [
+      "agitation",
+      "disturbance",
+      "excitability",
+      "excitement"
+    ],
+    "turn": [
+      "drive"
+    ],
+    "turnon": [
+      "thrill"
+    ],
+    "twitter": [
+      "thrill"
+    ],
+    "umbrage": [
+      "anger",
+      "rage"
+    ],
+    "understanding": [
+      "empathy",
+      "feeling",
+      "responsiveness",
+      "sympathy"
+    ],
+    "undertone": [
+      "vibes"
+    ],
+    "undertow": [
+      "vibes"
+    ],
+    "unease": [
+      "concern",
+      "excitability"
+    ],
+    "uneasiness": [
+      "concern",
+      "excitability"
+    ],
+    "unhappiness": [
+      "grief",
+      "melancholy",
+      "sorrow"
+    ],
+    "union": [
+      "sympathy"
+    ],
+    "unity": [
+      "sympathy"
+    ],
+    "unrest": [
+      "agitation",
+      "excitability"
+    ],
+    "unseemliness": [
+      "excitability"
+    ],
+    "upheaval": [
+      "agitation",
+      "commotion",
+      "disturbance",
+      "tremor"
+    ],
+    "upper": [
+      "elation",
+      "thrill"
+    ],
+    "uprising": [
+      "commotion",
+      "disturbance"
+    ],
+    "uproar": [
+      "disturbance",
+      "rage"
+    ],
+    "upset": [
+      "affect",
+      "commotion",
+      "concern",
+      "rage"
+    ],
+    "upturn": [
+      "commotion"
+    ],
+    "urge": [
+      "desire",
+      "excitement",
+      "passion"
+    ],
+    "urgency": [
+      "zeal"
+    ],
+    "vagary": [
+      "rage"
+    ],
+    "vainglory": [
+      "pride"
+    ],
+    "valentine": [
+      "love"
+    ],
+    "vanity": [
+      "pride"
+    ],
+    "vaunt": [
+      "pride"
+    ],
+    "vehemence": [
+      "ardor",
+      "excitability",
+      "fervor",
+      "passion",
+      "rage",
+      "vibes",
+      "warmth",
+      "zeal"
+    ],
+    "venerate": [
+      "love"
+    ],
+    "verve": [
+      "ardor",
+      "zeal"
+    ],
+    "vex": [
+      "anger"
+    ],
+    "vexation": [
+      "anger",
+      "commotion",
+      "grief"
+    ],
+    "vibes": [
+      "excitability",
+      "sensation",
+      "sensibility",
+      "sensitiveness"
+    ],
+    "vibration": [
+      "tremor"
+    ],
+    "vibrations": [
+      "vibes"
+    ],
+    "view": [
+      "feeling",
+      "sentiment"
+    ],
+    "vigor": [
+      "drive"
+    ],
+    "vindication": [
+      "satisfaction"
+    ],
+    "violence": [
+      "disturbance",
+      "rage",
+      "vehemence"
+    ],
+    "vision": [
+      "inspiration"
+    ],
+    "vitality": [
+      "drive"
+    ],
+    "vivacity": [
+      "happiness"
+    ],
+    "voracity": [
+      "desire"
+    ],
+    "wallop": [
+      "thrill"
+    ],
+    "want": [
+      "desire"
+    ],
+    "warmheartedness": [
+      "sympathy",
+      "warmth"
+    ],
+    "warmness": [
+      "warmth"
+    ],
+    "warmth": [
+      "affection",
+      "ardor",
+      "empathy",
+      "excitability",
+      "excitement",
+      "feeling",
+      "fervor",
+      "passion",
+      "sympathy",
+      "vibes",
+      "zeal"
+    ],
+    "warning": [
+      "vibes"
+    ],
+    "wax": [
+      "excitability"
+    ],
+    "weakness": [
+      "affection",
+      "ardor",
+      "fervor",
+      "love",
+      "passion"
+    ],
+    "weep": [
+      "sorrow"
+    ],
+    "weeping": [
+      "sorrow"
+    ],
+    "well-being": [
+      "happiness",
+      "satisfaction"
+    ],
+    "welter": [
+      "commotion"
+    ],
+    "whack": [
+      "drive"
+    ],
+    "wham": [
+      "drive"
+    ],
+    "wheel": [
+      "drive"
+    ],
+    "whim": [
+      "inspiration",
+      "rage"
+    ],
+    "whirl": [
+      "commotion",
+      "drive"
+    ],
+    "wholeheartedness": [
+      "fervor"
+    ],
+    "wildness": [
+      "excitement"
+    ],
+    "will": [
+      "desire"
+    ],
+    "willies": [
+      "excitability"
+    ],
+    "winds": [
+      "vibes"
+    ],
+    "wisecrack": [
+      "vibes"
+    ],
+    "wish": [
+      "desire"
+    ],
+    "wistful": [
+      "melancholy"
+    ],
+    "wistfulness": [
+      "melancholy"
+    ],
+    "wobble": [
+      "tremor"
+    ],
+    "woe": [
+      "grief",
+      "melancholy",
+      "sadness",
+      "sorrow"
+    ],
+    "wonder": [
+      "joy",
+      "sensation"
+    ],
+    "woo": [
+      "love"
+    ],
+    "worriment": [
+      "vibes"
+    ],
+    "worry": [
+      "concern",
+      "drive",
+      "excitability",
+      "grief",
+      "sorrow"
+    ],
+    "worship": [
+      "love"
+    ],
+    "wow": [
+      "sensation",
+      "thrill"
+    ],
+    "wrath": [
+      "anger",
+      "passion",
+      "rage"
+    ],
+    "wretchedness": [
+      "despair",
+      "grief",
+      "melancholy",
+      "sorrow"
+    ],
+    "yearning": [
+      "desire",
+      "love"
+    ],
+    "yell": [
+      "rage"
+    ],
+    "yen": [
+      "affection",
+      "passion",
+      "zeal"
+    ],
+    "yield": [
+      "despair"
+    ],
+    "zeal": [
+      "ardor",
+      "excitability",
+      "fervor",
+      "love",
+      "passion",
+      "vibes",
+      "warmth"
+    ],
+    "zest": [
+      "ardor",
+      "passion",
+      "zeal"
+    ],
+    "zing": [
+      "ardor"
+    ],
+    "zip": [
+      "drive"
+    ]
+  },
+  "review_senses": {
+    "affect": {
+      "1": "verb",
+      "2": "verb",
+      "3": "verb"
+    },
+    "anger": {
+      "1": "noun",
+      "2": "verb"
+    },
+    "concern": {
+      "1": "noun",
+      "2": "noun",
+      "3": "verb",
+      "4": "verb",
+      "5": "verb"
+    },
+    "desire": {
+      "1": "noun",
+      "2": "noun",
+      "3": "verb",
+      "4": "verb"
+    },
+    "despair": {
+      "1": "noun",
+      "2": "verb"
+    },
+    "drive": {
+      "1": "noun",
+      "2": "noun",
+      "3": "noun",
+      "4": "verb",
+      "5": "verb",
+      "6": "verb"
+    },
+    "excitability": {
+      "1": "noun",
+      "2": "noun",
+      "3": "noun",
+      "4": "noun",
+      "5": "noun",
+      "7": "noun",
+      "8": "noun",
+      "9": "noun",
+      "10": "noun",
+      "11": "noun",
+      "13": "noun",
+      "14": "noun",
+      "15": "noun",
+      "16": "noun"
+    },
+    "feeling": {
+      "1": "noun",
+      "2": "noun",
+      "3": "noun",
+      "4": "noun"
+    },
+    "love": {
+      "1": "noun",
+      "2": "noun",
+      "3": "verb",
+      "4": "verb"
+    },
+    "melancholy": {
+      "1": "adjective",
+      "2": "noun"
+    },
+    "passion": {
+      "1": "noun",
+      "2": "noun",
+      "3": "noun"
+    },
+    "pride": {
+      "1": "noun",
+      "2": "noun",
+      "3": "noun",
+      "4": "verb"
+    },
+    "rage": {
+      "1": "noun",
+      "2": "noun",
+      "3": "verb"
+    },
+    "sensation": {
+      "1": "noun",
+      "2": "noun"
+    },
+    "sensitiveness": {
+      "1": "noun",
+      "2": "noun"
+    },
+    "shame": {
+      "1": "noun",
+      "2": "verb"
+    },
+    "sorrow": {
+      "1": "noun",
+      "2": "verb"
+    },
+    "sympathy": {
+      "1": "noun",
+      "2": "noun"
+    },
+    "thrill": {
+      "1": "noun",
+      "2": "verb"
+    },
+    "vibes": {
+      "1": "noun",
+      "2": "noun",
+      "4": "noun",
+      "6": "noun",
+      "7": "noun",
+      "8": "noun",
+      "9": "noun",
+      "10": "noun",
+      "11": "noun",
+      "13": "noun",
+      "14": "noun",
+      "15": "noun",
+      "16": "noun",
+      "17": "noun"
+    },
+    "warmth": {
+      "1": "noun",
+      "2": "noun",
+      "3": "noun",
+      "4": "noun"
+    }
+  },
+  "counts": {
+    "direct": 46,
+    "second_step_paths": 2147,
+    "second_step_terms": 1282,
+    "new_terms": 1235,
+    "total_including_reference": 1282
+  }
+}
