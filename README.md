@@ -38,41 +38,65 @@ Each input is a single lowercase word with no leading space or added special tok
 
 **Selection criteria:** 10 words, 4–7 letters, beginning with `ze`.
 
-**Word list:** zeal, zealous, zest, zesty, zero, zeros, zeroed, zebra, zenith, zephyr
+**Word list:** `zeal, zealous, zebra, zenith, zephyr, zero, zeroed, zeros, zest, zesty`
 
 **Research question**
 
-How consistently do the six models represent the shared character sequence `ze` as an independent token?
+Within each model, do words from different morphological families share the same token `ze`?
 
-For example, if *zeal* and *zebra* share the same `ze` token ID within a model, their corresponding raw token embedding vectors will be numerically identical across all 768 dimensions.
+The ten words form six groups for this analysis. Each group counts once if at least one member contains the exact token `ze`. For example, *zeal* and *zealous* count as two words but one family.
 
-#### Output Structure
+| Family | Words in the experiment |
+|---|---|
+| zeal | zeal, zealous |
+| zest | zest, zesty |
+| zero | zero, zeros, zeroed |
+| zebra | zebra |
+| zenith | zenith |
+| zephyr | zephyr |
 
-Each word has its own directory containing one JSON file per model.
+#### Running Experiment 1
 
-```text
-Z/
-├── zeal/
-│   ├── bart.json
-│   ├── bge-base.json
-│   ├── gpt2.json
-│   ├── modernbert.json
-│   ├── pythia.json
-│   └── t5.json
-├── zealous/
-├── zebra/
-├── zenith/
-├── zephyr/
-├── zero/
-├── zeroed/
-├── zeros/
-├── zest/
-└── zesty/
+From the repository root, run the following command with the locked environment. WordNet is unnecessary for this phase.
+
+```sh
+python -m uv run --locked scripts/lexical_mapping.py experiments/ze/ze.txt --output-root experiments/ze/results
 ```
 
-Each JSON file contains the word, model identifier, tokens, token IDs, and the 768-dimensional input embedding vector for each token.
+The script requires a [word list](experiments/ze/ze.txt) with one lowercase word per line and an output directory. It loads one pinned model at a time and writes a JSON file for each word and model. Rerunning the command replaces matching files in [experiments/ze/results/](experiments/ze/results/).
 
-The expected output is **60 JSON files** across 10 words and 6 models.
+Run [check_ze.py](scripts/check_ze.py) to count matching words and families in the saved results. The script checks that the token ID matches across words within each model. It does not reload the models.
+
+```sh
+python -m uv run --locked scripts/check_ze.py
+```
+
+#### Results
+
+**Four of the six models** shared `ze` across morphological families. All four used it in the *zeal* and *zephyr* groups. BGE-base used it in a third group, *zest*, while T5 used it in *zebra*. No model used it in the *zero* or *zenith* groups.
+
+| Architecture | Model | Families | Words | Token ID | Matching words |
+|---|---|---:|---:|---:|---|
+| Encoder | BGE-base | 3/6 | 5/10 | 27838 | zeal, zealous, zephyr, zest, zesty |
+| Encoder | ModernBERT | 2/6 | 3/10 | 2721 | zeal, zealous, zephyr |
+| Decoder | GPT-2 | 0/6 | 0/10 | — | None |
+| Decoder | Pythia | 2/6 | 3/10 | 2721 | zeal, zealous, zephyr |
+| Encoder-decoder | BART | 0/6 | 0/10 | — | None |
+| Encoder-decoder | T5 | 3/6 | 4/10 | 776 | zeal, zealous, zebra, zephyr |
+
+##### Zeal and Zephyr
+
+The table shows one model from each architecture that tokenized `ze` separately in both [*zeal*](experiments/ze/results/zeal/) and [*zephyr*](experiments/ze/results/zephyr/).
+
+| Architecture | Model | zeal | zephyr |
+|---|---|---|---|
+| Encoder | ModernBERT | **`ze`** `al` | **`ze`** `ph` `yr` |
+| Decoder | Pythia | **`ze`** `al` | **`ze`** `ph` `yr` |
+| Encoder-decoder | T5 | `▁` **`ze`** `al` | `▁` **`ze`** `phy` `r` |
+
+Within each of these models, both words shared the same `ze` token ID. All 768 values in its raw input embedding matched exactly between the two words.
+
+[View the raw experimental data](experiments/ze/results/) (`experiments/ze/results/`)
 
 ## Phase 2 — Lexical Reference
 
