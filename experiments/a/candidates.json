@@ -1,0 +1,2361 @@
+{
+  "source": {
+    "url": "https://raw.githubusercontent.com/cgg-projects/BAWF_V1/ea16eab03561b897007d2555e9b2c1816beaa7fe/BAWF_FINAL.csv.gz",
+    "sha256": "e334f4548d707dca647c083af69d54f2dd01dc9d1960cc9a93163932f4d8c9e5"
+  },
+  "wordnet": {
+    "version": "3.0",
+    "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+  },
+  "prefix": "a",
+  "limit": 46,
+  "eligible": 46,
+  "families": [
+    {
+      "base": "allow",
+      "minimum_verb_zipf": 4.6255,
+      "verb_forms": [
+        {
+          "Baseword": "allow",
+          "Word": "allow",
+          "FLemma": "allow",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.0095",
+          "GPT_Coded_Word_Parts": "[(allow)]"
+        },
+        {
+          "Baseword": "allow",
+          "Word": "allows",
+          "FLemma": "allow",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.7226",
+          "GPT_Coded_Word_Parts": "[(allow)]"
+        },
+        {
+          "Baseword": "allow",
+          "Word": "allowed",
+          "FLemma": "allow",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.0058",
+          "GPT_Coded_Word_Parts": "[(allow)]"
+        },
+        {
+          "Baseword": "allow",
+          "Word": "allowing",
+          "FLemma": "allow",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.6255",
+          "GPT_Coded_Word_Parts": "[(allow)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "allow",
+        "Word": "allowance",
+        "FLemma": "allowance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "3.9376",
+        "GPT_Coded_Word_Parts": "[(allow)]>ance>"
+      }
+    },
+    {
+      "base": "ask",
+      "minimum_verb_zipf": 4.5727,
+      "verb_forms": [
+        {
+          "Baseword": "ask",
+          "Word": "ask",
+          "FLemma": "ask",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.332",
+          "GPT_Coded_Word_Parts": "[(ask)]"
+        },
+        {
+          "Baseword": "ask",
+          "Word": "asks",
+          "FLemma": "ask",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.5727",
+          "GPT_Coded_Word_Parts": "[(ask)]"
+        },
+        {
+          "Baseword": "ask",
+          "Word": "asked",
+          "FLemma": "ask",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.5085",
+          "GPT_Coded_Word_Parts": "[(ask)]"
+        },
+        {
+          "Baseword": "ask",
+          "Word": "asking",
+          "FLemma": "ask",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.9181",
+          "GPT_Coded_Word_Parts": "[(ask)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "ask",
+        "Word": "asker",
+        "FLemma": "asker",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "2.3624",
+        "GPT_Coded_Word_Parts": "[(ask)]>er>"
+      }
+    },
+    {
+      "base": "act",
+      "minimum_verb_zipf": 4.2069,
+      "verb_forms": [
+        {
+          "Baseword": "act",
+          "Word": "act",
+          "FLemma": "act",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.2122",
+          "GPT_Coded_Word_Parts": "[(act)]"
+        },
+        {
+          "Baseword": "act",
+          "Word": "acts",
+          "FLemma": "act",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.5659",
+          "GPT_Coded_Word_Parts": "[(act)]"
+        },
+        {
+          "Baseword": "act",
+          "Word": "acted",
+          "FLemma": "act",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.2069",
+          "GPT_Coded_Word_Parts": "[(act)]"
+        },
+        {
+          "Baseword": "act",
+          "Word": "acting",
+          "FLemma": "act",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.657",
+          "GPT_Coded_Word_Parts": "[(act)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "act",
+        "Word": "action",
+        "FLemma": "action",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "5.181",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>"
+      }
+    },
+    {
+      "base": "attack",
+      "minimum_verb_zipf": 4.1822,
+      "verb_forms": [
+        {
+          "Baseword": "attack",
+          "Word": "attack",
+          "FLemma": "attack",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.9734",
+          "GPT_Coded_Word_Parts": "[(attack)]"
+        },
+        {
+          "Baseword": "attack",
+          "Word": "attacks",
+          "FLemma": "attack",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.6035",
+          "GPT_Coded_Word_Parts": "[(attack)]"
+        },
+        {
+          "Baseword": "attack",
+          "Word": "attacked",
+          "FLemma": "attack",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.3421",
+          "GPT_Coded_Word_Parts": "[(attack)]"
+        },
+        {
+          "Baseword": "attack",
+          "Word": "attacking",
+          "FLemma": "attack",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.1822",
+          "GPT_Coded_Word_Parts": "[(attack)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "attack",
+        "Word": "attacker",
+        "FLemma": "attacker",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "3.559",
+        "GPT_Coded_Word_Parts": "[(attack)]>er>"
+      }
+    },
+    {
+      "base": "affect",
+      "minimum_verb_zipf": 4.1446,
+      "verb_forms": [
+        {
+          "Baseword": "affect",
+          "Word": "affect",
+          "FLemma": "affect",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.7107",
+          "GPT_Coded_Word_Parts": "[(affect)]"
+        },
+        {
+          "Baseword": "affect",
+          "Word": "affects",
+          "FLemma": "affect",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.2476",
+          "GPT_Coded_Word_Parts": "[(affect)]"
+        },
+        {
+          "Baseword": "affect",
+          "Word": "affected",
+          "FLemma": "affect",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.6577",
+          "GPT_Coded_Word_Parts": "[(affect)]"
+        },
+        {
+          "Baseword": "affect",
+          "Word": "affecting",
+          "FLemma": "affect",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.1446",
+          "GPT_Coded_Word_Parts": "[(affect)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "affect",
+        "Word": "affectation",
+        "FLemma": "affectation",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "2.5966",
+        "GPT_Coded_Word_Parts": "[(affect)]>ion>"
+      }
+    },
+    {
+      "base": "appear",
+      "minimum_verb_zipf": 4.1192,
+      "verb_forms": [
+        {
+          "Baseword": "appear",
+          "Word": "appear",
+          "FLemma": "appear",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.8889",
+          "GPT_Coded_Word_Parts": "[(appear)]"
+        },
+        {
+          "Baseword": "appear",
+          "Word": "appears",
+          "FLemma": "appear",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.8552",
+          "GPT_Coded_Word_Parts": "[(appear)]"
+        },
+        {
+          "Baseword": "appear",
+          "Word": "appeared",
+          "FLemma": "appear",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.8596",
+          "GPT_Coded_Word_Parts": "[(appear)]"
+        },
+        {
+          "Baseword": "appear",
+          "Word": "appearing",
+          "FLemma": "appear",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.1192",
+          "GPT_Coded_Word_Parts": "[(appear)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "appear",
+        "Word": "appearance",
+        "FLemma": "appearance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "4.5948",
+        "GPT_Coded_Word_Parts": "[(appear)]>ance>"
+      }
+    },
+    {
+      "base": "account",
+      "minimum_verb_zipf": 4.1122,
+      "verb_forms": [
+        {
+          "Baseword": "account",
+          "Word": "account",
+          "FLemma": "account",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.0745",
+          "GPT_Coded_Word_Parts": "[(account)]"
+        },
+        {
+          "Baseword": "account",
+          "Word": "accounts",
+          "FLemma": "account",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.8194",
+          "GPT_Coded_Word_Parts": "[(account)]"
+        },
+        {
+          "Baseword": "account",
+          "Word": "accounted",
+          "FLemma": "account",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.1122",
+          "GPT_Coded_Word_Parts": "[(account)]"
+        },
+        {
+          "Baseword": "account",
+          "Word": "accounting",
+          "FLemma": "account",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.5616",
+          "GPT_Coded_Word_Parts": "[(account)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "account",
+        "Word": "accountability",
+        "FLemma": "accountability",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "4.0442",
+        "GPT_Coded_Word_Parts": "[(account)]>able>>ity>"
+      }
+    },
+    {
+      "base": "answer",
+      "minimum_verb_zipf": 4.1065,
+      "verb_forms": [
+        {
+          "Baseword": "answer",
+          "Word": "answer",
+          "FLemma": "answer",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.1343",
+          "GPT_Coded_Word_Parts": "[(answer)]"
+        },
+        {
+          "Baseword": "answer",
+          "Word": "answers",
+          "FLemma": "answer",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.5885",
+          "GPT_Coded_Word_Parts": "[(answer)]"
+        },
+        {
+          "Baseword": "answer",
+          "Word": "answered",
+          "FLemma": "answer",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.4664",
+          "GPT_Coded_Word_Parts": "[(answer)]"
+        },
+        {
+          "Baseword": "answer",
+          "Word": "answering",
+          "FLemma": "answer",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.1065",
+          "GPT_Coded_Word_Parts": "[(answer)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "answer",
+        "Word": "answerable",
+        "FLemma": "answerable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "2.7286",
+        "GPT_Coded_Word_Parts": "[(answer)]>able>"
+      }
+    },
+    {
+      "base": "aim",
+      "minimum_verb_zipf": 3.973,
+      "verb_forms": [
+        {
+          "Baseword": "aim",
+          "Word": "aim",
+          "FLemma": "aim",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.629",
+          "GPT_Coded_Word_Parts": "[(aim)]"
+        },
+        {
+          "Baseword": "aim",
+          "Word": "aims",
+          "FLemma": "aim",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.2835",
+          "GPT_Coded_Word_Parts": "[(aim)]"
+        },
+        {
+          "Baseword": "aim",
+          "Word": "aimed",
+          "FLemma": "aim",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.418",
+          "GPT_Coded_Word_Parts": "[(aim)]"
+        },
+        {
+          "Baseword": "aim",
+          "Word": "aiming",
+          "FLemma": "aim",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.973",
+          "GPT_Coded_Word_Parts": "[(aim)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "aim",
+        "Word": "aimlessly",
+        "FLemma": "aimlessly",
+        "Prefix_1": "",
+        "Suffix_1": "less",
+        "Word_frq_Zipf": "2.9583",
+        "GPT_Coded_Word_Parts": "[(aim)]>less>>ly>"
+      }
+    },
+    {
+      "base": "appeal",
+      "minimum_verb_zipf": 3.7504,
+      "verb_forms": [
+        {
+          "Baseword": "appeal",
+          "Word": "appeal",
+          "FLemma": "appeal",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.6348",
+          "GPT_Coded_Word_Parts": "[(appeal)]"
+        },
+        {
+          "Baseword": "appeal",
+          "Word": "appeals",
+          "FLemma": "appeal",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.0785",
+          "GPT_Coded_Word_Parts": "[(appeal)]"
+        },
+        {
+          "Baseword": "appeal",
+          "Word": "appealed",
+          "FLemma": "appeal",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.7504",
+          "GPT_Coded_Word_Parts": "[(appeal)]"
+        },
+        {
+          "Baseword": "appeal",
+          "Word": "appealing",
+          "FLemma": "appeal",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.0672",
+          "GPT_Coded_Word_Parts": "[(appeal)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "appeal",
+        "Word": "appealingly",
+        "FLemma": "appealingly",
+        "Prefix_1": "",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "2.2572",
+        "GPT_Coded_Word_Parts": "[(appeal)]>ly>"
+      }
+    },
+    {
+      "base": "accept",
+      "minimum_verb_zipf": 3.7298,
+      "verb_forms": [
+        {
+          "Baseword": "accept",
+          "Word": "accept",
+          "FLemma": "accept",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.7766",
+          "GPT_Coded_Word_Parts": "[(accept)]"
+        },
+        {
+          "Baseword": "accept",
+          "Word": "accepts",
+          "FLemma": "accept",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.7298",
+          "GPT_Coded_Word_Parts": "[(accept)]"
+        },
+        {
+          "Baseword": "accept",
+          "Word": "accepted",
+          "FLemma": "accept",
+          "Prefix_1": "",
+          "Suffix_1": "ed",
+          "Word_frq_Zipf": "4.6127",
+          "GPT_Coded_Word_Parts": "[(accept)]"
+        },
+        {
+          "Baseword": "accept",
+          "Word": "accepting",
+          "FLemma": "accept",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.1056",
+          "GPT_Coded_Word_Parts": "[(accept)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "accept",
+        "Word": "acceptable",
+        "FLemma": "acceptable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "4.3317",
+        "GPT_Coded_Word_Parts": "[(accept)]>able>"
+      }
+    },
+    {
+      "base": "alarm",
+      "minimum_verb_zipf": 3.5465,
+      "verb_forms": [
+        {
+          "Baseword": "alarm",
+          "Word": "alarm",
+          "FLemma": "alarm",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.3102",
+          "GPT_Coded_Word_Parts": "[(alarm)]"
+        },
+        {
+          "Baseword": "alarm",
+          "Word": "alarms",
+          "FLemma": "alarm",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.5465",
+          "GPT_Coded_Word_Parts": "[(alarm)]"
+        },
+        {
+          "Baseword": "alarm",
+          "Word": "alarmed",
+          "FLemma": "alarm",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6433",
+          "GPT_Coded_Word_Parts": "[(alarm)]"
+        },
+        {
+          "Baseword": "alarm",
+          "Word": "alarming",
+          "FLemma": "alarm",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.7255",
+          "GPT_Coded_Word_Parts": "[(alarm)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "alarm",
+        "Word": "alarmingly",
+        "FLemma": "alarmingly",
+        "Prefix_1": "",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "3.1006",
+        "GPT_Coded_Word_Parts": "[(alarm)]>ly>"
+      }
+    },
+    {
+      "base": "air",
+      "minimum_verb_zipf": 3.3518,
+      "verb_forms": [
+        {
+          "Baseword": "air",
+          "Word": "air",
+          "FLemma": "air",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.3152",
+          "GPT_Coded_Word_Parts": "[(air)]"
+        },
+        {
+          "Baseword": "air",
+          "Word": "airs",
+          "FLemma": "air",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3518",
+          "GPT_Coded_Word_Parts": "[(air)]"
+        },
+        {
+          "Baseword": "air",
+          "Word": "aired",
+          "FLemma": "air",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6186",
+          "GPT_Coded_Word_Parts": "[(air)]"
+        },
+        {
+          "Baseword": "air",
+          "Word": "airing",
+          "FLemma": "air",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3691",
+          "GPT_Coded_Word_Parts": "[(air)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "air",
+        "Word": "airy",
+        "FLemma": "airy",
+        "Prefix_1": "",
+        "Suffix_1": "y",
+        "Word_frq_Zipf": "3.3762",
+        "GPT_Coded_Word_Parts": "[(air)]>y>"
+      }
+    },
+    {
+      "base": "aid",
+      "minimum_verb_zipf": 3.299,
+      "verb_forms": [
+        {
+          "Baseword": "aid",
+          "Word": "aid",
+          "FLemma": "aid",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.6911",
+          "GPT_Coded_Word_Parts": "[(aid)]"
+        },
+        {
+          "Baseword": "aid",
+          "Word": "aids",
+          "FLemma": "aid",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.2376",
+          "GPT_Coded_Word_Parts": "[(aid)]"
+        },
+        {
+          "Baseword": "aid",
+          "Word": "aided",
+          "FLemma": "aid",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6635",
+          "GPT_Coded_Word_Parts": "[(aid)]"
+        },
+        {
+          "Baseword": "aid",
+          "Word": "aiding",
+          "FLemma": "aid",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.299",
+          "GPT_Coded_Word_Parts": "[(aid)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "aid",
+        "Word": "aider",
+        "FLemma": "aider",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "2.1156",
+        "GPT_Coded_Word_Parts": "[(aid)]>er>"
+      }
+    },
+    {
+      "base": "adopt",
+      "minimum_verb_zipf": 3.2929,
+      "verb_forms": [
+        {
+          "Baseword": "adopt",
+          "Word": "adopt",
+          "FLemma": "adopt",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.2569",
+          "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+        },
+        {
+          "Baseword": "adopt",
+          "Word": "adopts",
+          "FLemma": "adopt",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.2929",
+          "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+        },
+        {
+          "Baseword": "adopt",
+          "Word": "adopted",
+          "FLemma": "adopt",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.5589",
+          "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+        },
+        {
+          "Baseword": "adopt",
+          "Word": "adopting",
+          "FLemma": "adopt",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.8841",
+          "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "adopt",
+        "Word": "adoption",
+        "FLemma": "adoption",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.3141",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ion>"
+      }
+    },
+    {
+      "base": "accord",
+      "minimum_verb_zipf": 3.1993,
+      "verb_forms": [
+        {
+          "Baseword": "accord",
+          "Word": "accord",
+          "FLemma": "accord",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.7905",
+          "GPT_Coded_Word_Parts": "[(accord)]"
+        },
+        {
+          "Baseword": "accord",
+          "Word": "accords",
+          "FLemma": "accord",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.2497",
+          "GPT_Coded_Word_Parts": "[(accord)]"
+        },
+        {
+          "Baseword": "accord",
+          "Word": "accorded",
+          "FLemma": "accord",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1993",
+          "GPT_Coded_Word_Parts": "[(accord)]"
+        },
+        {
+          "Baseword": "accord",
+          "Word": "according",
+          "FLemma": "accord",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "5.2805",
+          "GPT_Coded_Word_Parts": "[(accord)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "accord",
+        "Word": "accordance",
+        "FLemma": "accordance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "4.2711",
+        "GPT_Coded_Word_Parts": "[(accord)]>ance>"
+      }
+    },
+    {
+      "base": "annoy",
+      "minimum_verb_zipf": 3.1713,
+      "verb_forms": [
+        {
+          "Baseword": "annoy",
+          "Word": "annoy",
+          "FLemma": "annoy",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3902",
+          "GPT_Coded_Word_Parts": "[(annoy)]"
+        },
+        {
+          "Baseword": "annoy",
+          "Word": "annoys",
+          "FLemma": "annoy",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1713",
+          "GPT_Coded_Word_Parts": "[(annoy)]"
+        },
+        {
+          "Baseword": "annoy",
+          "Word": "annoyed",
+          "FLemma": "annoy",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.9826",
+          "GPT_Coded_Word_Parts": "[(annoy)]"
+        },
+        {
+          "Baseword": "annoy",
+          "Word": "annoying",
+          "FLemma": "annoy",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.1986",
+          "GPT_Coded_Word_Parts": "[(annoy)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "annoy",
+        "Word": "annoyance",
+        "FLemma": "annoyance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "3.5039",
+        "GPT_Coded_Word_Parts": "[(annoy)]>ance>"
+      }
+    },
+    {
+      "base": "absorb",
+      "minimum_verb_zipf": 3.1385,
+      "verb_forms": [
+        {
+          "Baseword": "absorb",
+          "Word": "absorb",
+          "FLemma": "absorb",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.8649",
+          "GPT_Coded_Word_Parts": "[(absorb)]"
+        },
+        {
+          "Baseword": "absorb",
+          "Word": "absorbs",
+          "FLemma": "absorb",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1385",
+          "GPT_Coded_Word_Parts": "[(absorb)]"
+        },
+        {
+          "Baseword": "absorb",
+          "Word": "absorbed",
+          "FLemma": "absorb",
+          "Prefix_1": "",
+          "Suffix_1": "ed",
+          "Word_frq_Zipf": "3.9615",
+          "GPT_Coded_Word_Parts": "[(absorb)]"
+        },
+        {
+          "Baseword": "absorb",
+          "Word": "absorbing",
+          "FLemma": "absorb",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.5707",
+          "GPT_Coded_Word_Parts": "[(absorb)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "absorb",
+        "Word": "absorber",
+        "FLemma": "absorber",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "2.8708",
+        "GPT_Coded_Word_Parts": "[(absorb)]>er>"
+      }
+    },
+    {
+      "base": "align",
+      "minimum_verb_zipf": 3.0961,
+      "verb_forms": [
+        {
+          "Baseword": "align",
+          "Word": "align",
+          "FLemma": "align",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6869",
+          "GPT_Coded_Word_Parts": "[(align)]"
+        },
+        {
+          "Baseword": "align",
+          "Word": "aligns",
+          "FLemma": "align",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.0961",
+          "GPT_Coded_Word_Parts": "[(align)]"
+        },
+        {
+          "Baseword": "align",
+          "Word": "aligned",
+          "FLemma": "align",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.9135",
+          "GPT_Coded_Word_Parts": "[(align)]"
+        },
+        {
+          "Baseword": "align",
+          "Word": "aligning",
+          "FLemma": "align",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1758",
+          "GPT_Coded_Word_Parts": "[(align)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "align",
+        "Word": "alignment",
+        "FLemma": "alignment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.8877",
+        "GPT_Coded_Word_Parts": "[(align)]>ment>"
+      }
+    },
+    {
+      "base": "anchor",
+      "minimum_verb_zipf": 3.0489,
+      "verb_forms": [
+        {
+          "Baseword": "anchor",
+          "Word": "anchor",
+          "FLemma": "anchor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.9997",
+          "GPT_Coded_Word_Parts": "[(anchor)]"
+        },
+        {
+          "Baseword": "anchor",
+          "Word": "anchors",
+          "FLemma": "anchor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.2284",
+          "GPT_Coded_Word_Parts": "[(anchor)]"
+        },
+        {
+          "Baseword": "anchor",
+          "Word": "anchored",
+          "FLemma": "anchor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.4854",
+          "GPT_Coded_Word_Parts": "[(anchor)]"
+        },
+        {
+          "Baseword": "anchor",
+          "Word": "anchoring",
+          "FLemma": "anchor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.0489",
+          "GPT_Coded_Word_Parts": "[(anchor)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "anchor",
+        "Word": "anchorage",
+        "FLemma": "anchorage",
+        "Prefix_1": "",
+        "Suffix_1": "age",
+        "Word_frq_Zipf": "3.0377",
+        "GPT_Coded_Word_Parts": "[(anchor)]>age>"
+      }
+    },
+    {
+      "base": "alert",
+      "minimum_verb_zipf": 3.048,
+      "verb_forms": [
+        {
+          "Baseword": "alert",
+          "Word": "alert",
+          "FLemma": "alert",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.2396",
+          "GPT_Coded_Word_Parts": "[(alert)]"
+        },
+        {
+          "Baseword": "alert",
+          "Word": "alerts",
+          "FLemma": "alert",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.4908",
+          "GPT_Coded_Word_Parts": "[(alert)]"
+        },
+        {
+          "Baseword": "alert",
+          "Word": "alerted",
+          "FLemma": "alert",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.5073",
+          "GPT_Coded_Word_Parts": "[(alert)]"
+        },
+        {
+          "Baseword": "alert",
+          "Word": "alerting",
+          "FLemma": "alert",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.048",
+          "GPT_Coded_Word_Parts": "[(alert)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "alert",
+        "Word": "alertness",
+        "FLemma": "alertness",
+        "Prefix_1": "",
+        "Suffix_1": "ness",
+        "Word_frq_Zipf": "2.9964",
+        "GPT_Coded_Word_Parts": "[(alert)]>ness>"
+      }
+    },
+    {
+      "base": "arm",
+      "minimum_verb_zipf": 3.0335,
+      "verb_forms": [
+        {
+          "Baseword": "arm",
+          "Word": "arm",
+          "FLemma": "arm",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.9403",
+          "GPT_Coded_Word_Parts": "[(arm)]"
+        },
+        {
+          "Baseword": "arm",
+          "Word": "arms",
+          "FLemma": "arm",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.9811",
+          "GPT_Coded_Word_Parts": "[(arm)]"
+        },
+        {
+          "Baseword": "arm",
+          "Word": "armed",
+          "FLemma": "arm",
+          "Prefix_1": "",
+          "Suffix_1": "ed",
+          "Word_frq_Zipf": "4.5378",
+          "GPT_Coded_Word_Parts": "[(arm)]"
+        },
+        {
+          "Baseword": "arm",
+          "Word": "arming",
+          "FLemma": "arm",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.0335",
+          "GPT_Coded_Word_Parts": "[(arm)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "arm",
+        "Word": "armful",
+        "FLemma": "armful",
+        "Prefix_1": "",
+        "Suffix_1": "ful",
+        "Word_frq_Zipf": "2.5434",
+        "GPT_Coded_Word_Parts": "[(arm)]>ful>"
+      }
+    },
+    {
+      "base": "amend",
+      "minimum_verb_zipf": 2.987,
+      "verb_forms": [
+        {
+          "Baseword": "amend",
+          "Word": "amend",
+          "FLemma": "amend",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.4386",
+          "GPT_Coded_Word_Parts": "[(amend)]"
+        },
+        {
+          "Baseword": "amend",
+          "Word": "amends",
+          "FLemma": "amend",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.2965",
+          "GPT_Coded_Word_Parts": "[(amend)]"
+        },
+        {
+          "Baseword": "amend",
+          "Word": "amended",
+          "FLemma": "amend",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.7909",
+          "GPT_Coded_Word_Parts": "[(amend)]"
+        },
+        {
+          "Baseword": "amend",
+          "Word": "amending",
+          "FLemma": "amend",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.987",
+          "GPT_Coded_Word_Parts": "[(amend)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "amend",
+        "Word": "amendment",
+        "FLemma": "amendment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "4.3766",
+        "GPT_Coded_Word_Parts": "[(amend)]>ment>"
+      }
+    },
+    {
+      "base": "afford",
+      "minimum_verb_zipf": 2.9841,
+      "verb_forms": [
+        {
+          "Baseword": "afford",
+          "Word": "afford",
+          "FLemma": "afford",
+          "Prefix_1": "a",
+          "Suffix_1": " ",
+          "Word_frq_Zipf": "4.6046",
+          "GPT_Coded_Word_Parts": "[(afford)]"
+        },
+        {
+          "Baseword": "afford",
+          "Word": "affords",
+          "FLemma": "afford",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.2471",
+          "GPT_Coded_Word_Parts": "[(afford)]"
+        },
+        {
+          "Baseword": "afford",
+          "Word": "afforded",
+          "FLemma": "afford",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6943",
+          "GPT_Coded_Word_Parts": "[(afford)]"
+        },
+        {
+          "Baseword": "afford",
+          "Word": "affording",
+          "FLemma": "afford",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.9841",
+          "GPT_Coded_Word_Parts": "[(afford)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "afford",
+        "Word": "affordable",
+        "FLemma": "affordable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "4.2487",
+        "GPT_Coded_Word_Parts": "[(afford)]>able>"
+      }
+    },
+    {
+      "base": "assign",
+      "minimum_verb_zipf": 2.9736,
+      "verb_forms": [
+        {
+          "Baseword": "assign",
+          "Word": "assign",
+          "FLemma": "assign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.5938",
+          "GPT_Coded_Word_Parts": "[(assign)]"
+        },
+        {
+          "Baseword": "assign",
+          "Word": "assigns",
+          "FLemma": "assign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.9736",
+          "GPT_Coded_Word_Parts": "[(assign)]"
+        },
+        {
+          "Baseword": "assign",
+          "Word": "assigned",
+          "FLemma": "assign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.275",
+          "GPT_Coded_Word_Parts": "[(assign)]"
+        },
+        {
+          "Baseword": "assign",
+          "Word": "assigning",
+          "FLemma": "assign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3089",
+          "GPT_Coded_Word_Parts": "[(assign)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "assign",
+        "Word": "assignation",
+        "FLemma": "assignation",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "2.35",
+        "GPT_Coded_Word_Parts": "[(assign)]>ion>"
+      }
+    },
+    {
+      "base": "abandon",
+      "minimum_verb_zipf": 2.8983,
+      "verb_forms": [
+        {
+          "Baseword": "abandon",
+          "Word": "abandon",
+          "FLemma": "abandon",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.0247",
+          "GPT_Coded_Word_Parts": "[(abandon)]"
+        },
+        {
+          "Baseword": "abandon",
+          "Word": "abandons",
+          "FLemma": "abandon",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.8983",
+          "GPT_Coded_Word_Parts": "[(abandon)]"
+        },
+        {
+          "Baseword": "abandon",
+          "Word": "abandoned",
+          "FLemma": "abandon",
+          "Prefix_1": "",
+          "Suffix_1": "ed",
+          "Word_frq_Zipf": "4.3816",
+          "GPT_Coded_Word_Parts": "[(abandon)]"
+        },
+        {
+          "Baseword": "abandon",
+          "Word": "abandoning",
+          "FLemma": "abandon",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6051",
+          "GPT_Coded_Word_Parts": "[(abandon)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "abandon",
+        "Word": "abandonment",
+        "FLemma": "abandonment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.5497",
+        "GPT_Coded_Word_Parts": "[(abandon)]>ment>"
+      }
+    },
+    {
+      "base": "appoint",
+      "minimum_verb_zipf": 2.8086,
+      "verb_forms": [
+        {
+          "Baseword": "appoint",
+          "Word": "appoint",
+          "FLemma": "appoint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.7331",
+          "GPT_Coded_Word_Parts": "[(appoint)]"
+        },
+        {
+          "Baseword": "appoint",
+          "Word": "appoints",
+          "FLemma": "appoint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.8086",
+          "GPT_Coded_Word_Parts": "[(appoint)]"
+        },
+        {
+          "Baseword": "appoint",
+          "Word": "appointed",
+          "FLemma": "appoint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.4328",
+          "GPT_Coded_Word_Parts": "[(appoint)]"
+        },
+        {
+          "Baseword": "appoint",
+          "Word": "appointing",
+          "FLemma": "appoint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.2651",
+          "GPT_Coded_Word_Parts": "[(appoint)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "appoint",
+        "Word": "appointment",
+        "FLemma": "appointment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "4.4342",
+        "GPT_Coded_Word_Parts": "[(appoint)]>ment>"
+      }
+    },
+    {
+      "base": "ascend",
+      "minimum_verb_zipf": 2.5876,
+      "verb_forms": [
+        {
+          "Baseword": "ascend",
+          "Word": "ascend",
+          "FLemma": "ascend",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1346",
+          "GPT_Coded_Word_Parts": "[<a<(scend)]"
+        },
+        {
+          "Baseword": "ascend",
+          "Word": "ascends",
+          "FLemma": "ascend",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.5876",
+          "GPT_Coded_Word_Parts": "[<a<(scend)]"
+        },
+        {
+          "Baseword": "ascend",
+          "Word": "ascended",
+          "FLemma": "ascend",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1005",
+          "GPT_Coded_Word_Parts": "[<a<(scend)]"
+        },
+        {
+          "Baseword": "ascend",
+          "Word": "ascending",
+          "FLemma": "ascend",
+          "Prefix_1": "a",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.327",
+          "GPT_Coded_Word_Parts": "[<a<(scend)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "ascend",
+        "Word": "ascendancy",
+        "FLemma": "ascendancy",
+        "Prefix_1": "a",
+        "Suffix_1": "ancy",
+        "Word_frq_Zipf": "2.9336",
+        "GPT_Coded_Word_Parts": "[<a<(scend)]>ancy>"
+      }
+    },
+    {
+      "base": "attain",
+      "minimum_verb_zipf": 2.5458,
+      "verb_forms": [
+        {
+          "Baseword": "attain",
+          "Word": "attain",
+          "FLemma": "attain",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.5534",
+          "GPT_Coded_Word_Parts": "[(attain)]"
+        },
+        {
+          "Baseword": "attain",
+          "Word": "attains",
+          "FLemma": "attain",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.5458",
+          "GPT_Coded_Word_Parts": "[(attain)]"
+        },
+        {
+          "Baseword": "attain",
+          "Word": "attained",
+          "FLemma": "attain",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.5154",
+          "GPT_Coded_Word_Parts": "[(attain)]"
+        },
+        {
+          "Baseword": "attain",
+          "Word": "attaining",
+          "FLemma": "attain",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1764",
+          "GPT_Coded_Word_Parts": "[(attain)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "attain",
+        "Word": "attainment",
+        "FLemma": "attainment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.6401",
+        "GPT_Coded_Word_Parts": "[(attain)]>ment>"
+      }
+    },
+    {
+      "base": "adorn",
+      "minimum_verb_zipf": 2.448,
+      "verb_forms": [
+        {
+          "Baseword": "adorn",
+          "Word": "adorn",
+          "FLemma": "adorn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.9523",
+          "GPT_Coded_Word_Parts": "[(adorn)]"
+        },
+        {
+          "Baseword": "adorn",
+          "Word": "adorns",
+          "FLemma": "adorn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.448",
+          "GPT_Coded_Word_Parts": "[(adorn)]"
+        },
+        {
+          "Baseword": "adorn",
+          "Word": "adorned",
+          "FLemma": "adorn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3701",
+          "GPT_Coded_Word_Parts": "[(adorn)]"
+        },
+        {
+          "Baseword": "adorn",
+          "Word": "adorning",
+          "FLemma": "adorn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.7121",
+          "GPT_Coded_Word_Parts": "[(adorn)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "adorn",
+        "Word": "adornment",
+        "FLemma": "adornment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.6169",
+        "GPT_Coded_Word_Parts": "[(adorn)]>ment>"
+      }
+    },
+    {
+      "base": "astound",
+      "minimum_verb_zipf": 2.0863,
+      "verb_forms": [
+        {
+          "Baseword": "astound",
+          "Word": "astound",
+          "FLemma": "astound",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.2333",
+          "GPT_Coded_Word_Parts": "[(astound)]"
+        },
+        {
+          "Baseword": "astound",
+          "Word": "astounds",
+          "FLemma": "astound",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.0863",
+          "GPT_Coded_Word_Parts": "[(astound)]"
+        },
+        {
+          "Baseword": "astound",
+          "Word": "astounded",
+          "FLemma": "astound",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1191",
+          "GPT_Coded_Word_Parts": "[(astound)]"
+        },
+        {
+          "Baseword": "astound",
+          "Word": "astounding",
+          "FLemma": "astound",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.4466",
+          "GPT_Coded_Word_Parts": "[(astound)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "astound",
+        "Word": "astoundingly",
+        "FLemma": "astoundingly",
+        "Prefix_1": "",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "2.5231",
+        "GPT_Coded_Word_Parts": "[(astound)]>ly>"
+      }
+    },
+    {
+      "base": "addict",
+      "minimum_verb_zipf": 2.0113,
+      "verb_forms": [
+        {
+          "Baseword": "addict",
+          "Word": "addict",
+          "FLemma": "addict",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6114",
+          "GPT_Coded_Word_Parts": "[(addict)]"
+        },
+        {
+          "Baseword": "addict",
+          "Word": "addicts",
+          "FLemma": "addict",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.4733",
+          "GPT_Coded_Word_Parts": "[(addict)]"
+        },
+        {
+          "Baseword": "addict",
+          "Word": "addicted",
+          "FLemma": "addict",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.7305",
+          "GPT_Coded_Word_Parts": "[(addict)]"
+        },
+        {
+          "Baseword": "addict",
+          "Word": "addicting",
+          "FLemma": "addict",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.0113",
+          "GPT_Coded_Word_Parts": "[(addict)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "addict",
+        "Word": "addiction",
+        "FLemma": "addiction",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.0486",
+        "GPT_Coded_Word_Parts": "[(addict)]>ion>"
+      }
+    },
+    {
+      "base": "ail",
+      "minimum_verb_zipf": 1.9601,
+      "verb_forms": [
+        {
+          "Baseword": "ail",
+          "Word": "ail",
+          "FLemma": "ail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.4635",
+          "GPT_Coded_Word_Parts": "[(ail)]"
+        },
+        {
+          "Baseword": "ail",
+          "Word": "ails",
+          "FLemma": "ail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.491",
+          "GPT_Coded_Word_Parts": "[(ail)]"
+        },
+        {
+          "Baseword": "ail",
+          "Word": "ailed",
+          "FLemma": "ail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.9601",
+          "GPT_Coded_Word_Parts": "[(ail)]"
+        },
+        {
+          "Baseword": "ail",
+          "Word": "ailing",
+          "FLemma": "ail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3213",
+          "GPT_Coded_Word_Parts": "[(ail)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "ail",
+        "Word": "ailment",
+        "FLemma": "ailment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.8627",
+        "GPT_Coded_Word_Parts": "[(ail)]>ment>"
+      }
+    },
+    {
+      "base": "accent",
+      "minimum_verb_zipf": 1.954,
+      "verb_forms": [
+        {
+          "Baseword": "accent",
+          "Word": "accent",
+          "FLemma": "accent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.2378",
+          "GPT_Coded_Word_Parts": "[(accent)]"
+        },
+        {
+          "Baseword": "accent",
+          "Word": "accents",
+          "FLemma": "accent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6027",
+          "GPT_Coded_Word_Parts": "[(accent)]"
+        },
+        {
+          "Baseword": "accent",
+          "Word": "accented",
+          "FLemma": "accent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.0478",
+          "GPT_Coded_Word_Parts": "[(accent)]"
+        },
+        {
+          "Baseword": "accent",
+          "Word": "accenting",
+          "FLemma": "accent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.954",
+          "GPT_Coded_Word_Parts": "[(accent)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "accent",
+        "Word": "accentuate",
+        "FLemma": "accentuate",
+        "Prefix_1": "",
+        "Suffix_1": "uate",
+        "Word_frq_Zipf": "2.9352",
+        "GPT_Coded_Word_Parts": "[(accent)]>uate>"
+      }
+    },
+    {
+      "base": "assail",
+      "minimum_verb_zipf": 1.8894,
+      "verb_forms": [
+        {
+          "Baseword": "assail",
+          "Word": "assail",
+          "FLemma": "assail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.2721",
+          "GPT_Coded_Word_Parts": "[(assail)]"
+        },
+        {
+          "Baseword": "assail",
+          "Word": "assails",
+          "FLemma": "assail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.8894",
+          "GPT_Coded_Word_Parts": "[(assail)]"
+        },
+        {
+          "Baseword": "assail",
+          "Word": "assailed",
+          "FLemma": "assail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.8167",
+          "GPT_Coded_Word_Parts": "[(assail)]"
+        },
+        {
+          "Baseword": "assail",
+          "Word": "assailing",
+          "FLemma": "assail",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.0612",
+          "GPT_Coded_Word_Parts": "[(assail)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "assail",
+        "Word": "assailant",
+        "FLemma": "assailant",
+        "Prefix_1": "",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "3.1513",
+        "GPT_Coded_Word_Parts": "[(assail)]>ant>"
+      }
+    },
+    {
+      "base": "abduct",
+      "minimum_verb_zipf": 1.813,
+      "verb_forms": [
+        {
+          "Baseword": "abduct",
+          "Word": "abduct",
+          "FLemma": "abduct",
+          "Prefix_1": "ab",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.5569",
+          "GPT_Coded_Word_Parts": "[<ab<(duct)]"
+        },
+        {
+          "Baseword": "abduct",
+          "Word": "abducts",
+          "FLemma": "abduct",
+          "Prefix_1": "ab",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.813",
+          "GPT_Coded_Word_Parts": "[<ab<(duct)]"
+        },
+        {
+          "Baseword": "abduct",
+          "Word": "abducted",
+          "FLemma": "abduct",
+          "Prefix_1": "ab",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3617",
+          "GPT_Coded_Word_Parts": "[<ab<(duct)]"
+        },
+        {
+          "Baseword": "abduct",
+          "Word": "abducting",
+          "FLemma": "abduct",
+          "Prefix_1": "ab",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.3966",
+          "GPT_Coded_Word_Parts": "[<ab<(duct)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "abduct",
+        "Word": "abduction",
+        "FLemma": "abduction",
+        "Prefix_1": "ab",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "3.4095",
+        "GPT_Coded_Word_Parts": "[<ab<(duct)]>ion>"
+      }
+    },
+    {
+      "base": "abort",
+      "minimum_verb_zipf": 1.7241,
+      "verb_forms": [
+        {
+          "Baseword": "abort",
+          "Word": "abort",
+          "FLemma": "abort",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.1442",
+          "GPT_Coded_Word_Parts": "[(abort)]"
+        },
+        {
+          "Baseword": "abort",
+          "Word": "aborts",
+          "FLemma": "abort",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.7241",
+          "GPT_Coded_Word_Parts": "[(abort)]"
+        },
+        {
+          "Baseword": "abort",
+          "Word": "aborted",
+          "FLemma": "abort",
+          "Prefix_1": "",
+          "Suffix_1": "ed",
+          "Word_frq_Zipf": "3.1837",
+          "GPT_Coded_Word_Parts": "[(abort)]"
+        },
+        {
+          "Baseword": "abort",
+          "Word": "aborting",
+          "FLemma": "abort",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.4077",
+          "GPT_Coded_Word_Parts": "[(abort)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "abort",
+        "Word": "abortion",
+        "FLemma": "abortion",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.2812",
+        "GPT_Coded_Word_Parts": "[(abort)]>ion>"
+      }
+    },
+    {
+      "base": "armor",
+      "minimum_verb_zipf": 1.5876,
+      "verb_forms": [
+        {
+          "Baseword": "armor",
+          "Word": "armor",
+          "FLemma": "armor",
+          "Prefix_1": "",
+          "Suffix_1": "or",
+          "Word_frq_Zipf": "3.4391",
+          "GPT_Coded_Word_Parts": "[(armor)]"
+        },
+        {
+          "Baseword": "armor",
+          "Word": "armors",
+          "FLemma": "armor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.5876",
+          "GPT_Coded_Word_Parts": "[(armor)]"
+        },
+        {
+          "Baseword": "armor",
+          "Word": "armored",
+          "FLemma": "armor",
+          "Prefix_1": "",
+          "Suffix_1": "ed",
+          "Word_frq_Zipf": "3.2791",
+          "GPT_Coded_Word_Parts": "[(armor)]"
+        },
+        {
+          "Baseword": "armor",
+          "Word": "armoring",
+          "FLemma": "armor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.9305",
+          "GPT_Coded_Word_Parts": "[(armor)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "armor",
+        "Word": "armory",
+        "FLemma": "armory",
+        "Prefix_1": "",
+        "Suffix_1": "y",
+        "Word_frq_Zipf": "2.7258",
+        "GPT_Coded_Word_Parts": "[(armor)]>y>"
+      }
+    },
+    {
+      "base": "adjourn",
+      "minimum_verb_zipf": 1.498,
+      "verb_forms": [
+        {
+          "Baseword": "adjourn",
+          "Word": "adjourn",
+          "FLemma": "adjourn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.6399",
+          "GPT_Coded_Word_Parts": "[(adjourn)]"
+        },
+        {
+          "Baseword": "adjourn",
+          "Word": "adjourns",
+          "FLemma": "adjourn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.498",
+          "GPT_Coded_Word_Parts": "[(adjourn)]"
+        },
+        {
+          "Baseword": "adjourn",
+          "Word": "adjourned",
+          "FLemma": "adjourn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.2827",
+          "GPT_Coded_Word_Parts": "[(adjourn)]"
+        },
+        {
+          "Baseword": "adjourn",
+          "Word": "adjourning",
+          "FLemma": "adjourn",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.823",
+          "GPT_Coded_Word_Parts": "[(adjourn)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "adjourn",
+        "Word": "adjournment",
+        "FLemma": "adjournment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.6331",
+        "GPT_Coded_Word_Parts": "[(adjourn)]>ment>"
+      }
+    },
+    {
+      "base": "append",
+      "minimum_verb_zipf": 1.387,
+      "verb_forms": [
+        {
+          "Baseword": "append",
+          "Word": "append",
+          "FLemma": "append",
+          "Prefix_1": "ad",
+          "Suffix_1": " ",
+          "Word_frq_Zipf": "2.1677",
+          "GPT_Coded_Word_Parts": "[(append)]"
+        },
+        {
+          "Baseword": "append",
+          "Word": "appends",
+          "FLemma": "append",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.387",
+          "GPT_Coded_Word_Parts": "[(append)]"
+        },
+        {
+          "Baseword": "append",
+          "Word": "appended",
+          "FLemma": "append",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.7132",
+          "GPT_Coded_Word_Parts": "[(append)]"
+        },
+        {
+          "Baseword": "append",
+          "Word": "appending",
+          "FLemma": "append",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.9871",
+          "GPT_Coded_Word_Parts": "[(append)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "append",
+        "Word": "appendage",
+        "FLemma": "appendage",
+        "Prefix_1": "",
+        "Suffix_1": "age",
+        "Word_frq_Zipf": "2.7429",
+        "GPT_Coded_Word_Parts": "[(append)]>age>"
+      }
+    },
+    {
+      "base": "absent",
+      "minimum_verb_zipf": 1.3703,
+      "verb_forms": [
+        {
+          "Baseword": "absent",
+          "Word": "absent",
+          "FLemma": "absent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "4.11",
+          "GPT_Coded_Word_Parts": "[(absent)]"
+        },
+        {
+          "Baseword": "absent",
+          "Word": "absents",
+          "FLemma": "absent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.3703",
+          "GPT_Coded_Word_Parts": "[(absent)]"
+        },
+        {
+          "Baseword": "absent",
+          "Word": "absented",
+          "FLemma": "absent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.9718",
+          "GPT_Coded_Word_Parts": "[(absent)]"
+        },
+        {
+          "Baseword": "absent",
+          "Word": "absenting",
+          "FLemma": "absent",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.5314",
+          "GPT_Coded_Word_Parts": "[(absent)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "absent",
+        "Word": "absentee",
+        "FLemma": "absentee",
+        "Prefix_1": "",
+        "Suffix_1": "ee",
+        "Word_frq_Zipf": "3.2151",
+        "GPT_Coded_Word_Parts": "[(absent)]>ee>"
+      }
+    },
+    {
+      "base": "armour",
+      "minimum_verb_zipf": 1.3153,
+      "verb_forms": [
+        {
+          "Baseword": "armour",
+          "Word": "armour",
+          "FLemma": "armour",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.6255",
+          "GPT_Coded_Word_Parts": "[(armour)]"
+        },
+        {
+          "Baseword": "armour",
+          "Word": "armours",
+          "FLemma": "armour",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.3522",
+          "GPT_Coded_Word_Parts": "[(armour)]"
+        },
+        {
+          "Baseword": "armour",
+          "Word": "armoured",
+          "FLemma": "armour",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.9731",
+          "GPT_Coded_Word_Parts": "[(armour)]"
+        },
+        {
+          "Baseword": "armour",
+          "Word": "armouring",
+          "FLemma": "armour",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.3153",
+          "GPT_Coded_Word_Parts": "[(armour)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "armour",
+        "Word": "armoury",
+        "FLemma": "armoury",
+        "Prefix_1": "",
+        "Suffix_1": "y",
+        "Word_frq_Zipf": "2.5622",
+        "GPT_Coded_Word_Parts": "[(armour)]>y>"
+      }
+    },
+    {
+      "base": "acquaint",
+      "minimum_verb_zipf": 1.2801,
+      "verb_forms": [
+        {
+          "Baseword": "acquaint",
+          "Word": "acquaint",
+          "FLemma": "acquaint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.4881",
+          "GPT_Coded_Word_Parts": "[(acquaint)]"
+        },
+        {
+          "Baseword": "acquaint",
+          "Word": "acquaints",
+          "FLemma": "acquaint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.2801",
+          "GPT_Coded_Word_Parts": "[(acquaint)]"
+        },
+        {
+          "Baseword": "acquaint",
+          "Word": "acquainted",
+          "FLemma": "acquaint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3913",
+          "GPT_Coded_Word_Parts": "[(acquaint)]"
+        },
+        {
+          "Baseword": "acquaint",
+          "Word": "acquainting",
+          "FLemma": "acquaint",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.8431",
+          "GPT_Coded_Word_Parts": "[(acquaint)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "acquaint",
+        "Word": "acquaintance",
+        "FLemma": "acquaintance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "3.5659",
+        "GPT_Coded_Word_Parts": "[(acquaint)]>ance>"
+      }
+    },
+    {
+      "base": "arraign",
+      "minimum_verb_zipf": 0.8703,
+      "verb_forms": [
+        {
+          "Baseword": "arraign",
+          "Word": "arraign",
+          "FLemma": "arraign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.3376",
+          "GPT_Coded_Word_Parts": "[(arraign)]"
+        },
+        {
+          "Baseword": "arraign",
+          "Word": "arraigns",
+          "FLemma": "arraign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "0.8703",
+          "GPT_Coded_Word_Parts": "[(arraign)]"
+        },
+        {
+          "Baseword": "arraign",
+          "Word": "arraigned",
+          "FLemma": "arraign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.5081",
+          "GPT_Coded_Word_Parts": "[(arraign)]"
+        },
+        {
+          "Baseword": "arraign",
+          "Word": "arraigning",
+          "FLemma": "arraign",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.2315",
+          "GPT_Coded_Word_Parts": "[(arraign)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "arraign",
+        "Word": "arraignment",
+        "FLemma": "arraignment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.4323",
+        "GPT_Coded_Word_Parts": "[(arraign)]>ment>"
+      }
+    },
+    {
+      "base": "abhor",
+      "minimum_verb_zipf": 0.5045,
+      "verb_forms": [
+        {
+          "Baseword": "abhor",
+          "Word": "abhor",
+          "FLemma": "abhor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.7244",
+          "GPT_Coded_Word_Parts": "[(abhor)]"
+        },
+        {
+          "Baseword": "abhor",
+          "Word": "abhors",
+          "FLemma": "abhor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "2.4117",
+          "GPT_Coded_Word_Parts": "[(abhor)]"
+        },
+        {
+          "Baseword": "abhor",
+          "Word": "abhored",
+          "FLemma": "abhor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "0.6295",
+          "GPT_Coded_Word_Parts": "[(abhor)]"
+        },
+        {
+          "Baseword": "abhor",
+          "Word": "abhoring",
+          "FLemma": "abhor",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "0.5045",
+          "GPT_Coded_Word_Parts": "[(abhor)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "abhor",
+        "Word": "abhorrent",
+        "FLemma": "abhorrent",
+        "Prefix_1": "",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "2.9758",
+        "GPT_Coded_Word_Parts": "[(abhor)]>ant>"
+      }
+    },
+    {
+      "base": "assort",
+      "minimum_verb_zipf": 0.5045,
+      "verb_forms": [
+        {
+          "Baseword": "assort",
+          "Word": "assort",
+          "FLemma": "assort",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "1.1602",
+          "GPT_Coded_Word_Parts": "[(assort)]"
+        },
+        {
+          "Baseword": "assort",
+          "Word": "assorts",
+          "FLemma": "assort",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "0.5045",
+          "GPT_Coded_Word_Parts": "[(assort)]"
+        },
+        {
+          "Baseword": "assort",
+          "Word": "assorted",
+          "FLemma": "assort",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "3.3807",
+          "GPT_Coded_Word_Parts": "[(assort)]"
+        },
+        {
+          "Baseword": "assort",
+          "Word": "assorting",
+          "FLemma": "assort",
+          "Prefix_1": "",
+          "Suffix_1": "",
+          "Word_frq_Zipf": "0.6295",
+          "GPT_Coded_Word_Parts": "[(assort)]"
+        }
+      ],
+      "suffixed_lemma": {
+        "Baseword": "assort",
+        "Word": "assortment",
+        "FLemma": "assortment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.3751",
+        "GPT_Coded_Word_Parts": "[(assort)]>ment>"
+      }
+    }
+  ]
+}

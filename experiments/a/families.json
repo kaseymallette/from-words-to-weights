@@ -1,0 +1,4519 @@
+{
+  "source": {
+    "url": "https://raw.githubusercontent.com/cgg-projects/BAWF_V1/ea16eab03561b897007d2555e9b2c1816beaa7fe/BAWF_FINAL.csv.gz",
+    "sha256": "e334f4548d707dca647c083af69d54f2dd01dc9d1960cc9a93163932f4d8c9e5"
+  },
+  "families": {
+    "absorb": [
+      {
+        "Baseword": "absorb",
+        "Word": "absorb",
+        "FLemma": "absorb",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.8649",
+        "GPT_Coded_Word_Parts": "[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbability",
+        "FLemma": "absorbability",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(absorb)]>able>>ity>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbable",
+        "FLemma": "absorbable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "1.983",
+        "GPT_Coded_Word_Parts": "[(absorb)]>able>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbance",
+        "FLemma": "absorbance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "2.7826",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ance>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbances",
+        "FLemma": "absorbance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "1.1229",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ance>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbancy",
+        "FLemma": "absorbancy",
+        "Prefix_1": "",
+        "Suffix_1": "ancy",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ancy>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbant",
+        "FLemma": "absorbant",
+        "Prefix_1": "",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "1.483",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ant>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbate",
+        "FLemma": "absorbate",
+        "Prefix_1": "",
+        "Suffix_1": "ate",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ate>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbativity",
+        "FLemma": "absorbativity",
+        "Prefix_1": "",
+        "Suffix_1": "ative",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ative>>ity>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbed",
+        "FLemma": "absorb",
+        "Prefix_1": "",
+        "Suffix_1": "ed",
+        "Word_frq_Zipf": "3.9615",
+        "GPT_Coded_Word_Parts": "[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbedly",
+        "FLemma": "absorbedly",
+        "Prefix_1": "",
+        "Suffix_1": " ",
+        "Word_frq_Zipf": "1.2109",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ed>>ly>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbedness",
+        "FLemma": "absorbedness",
+        "Prefix_1": "",
+        "Suffix_1": " ",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ed>>ness>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbence",
+        "FLemma": "absorbence",
+        "Prefix_1": "",
+        "Suffix_1": "ence",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ence>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbencies",
+        "FLemma": "absorbency",
+        "Prefix_1": "",
+        "Suffix_1": "ency",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ency>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbency",
+        "FLemma": "absorbency",
+        "Prefix_1": "",
+        "Suffix_1": "ency",
+        "Word_frq_Zipf": "1.8949",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ency>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbent",
+        "FLemma": "absorbent",
+        "Prefix_1": "",
+        "Suffix_1": "ent",
+        "Word_frq_Zipf": "2.774",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ent>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbents",
+        "FLemma": "absorbent",
+        "Prefix_1": "",
+        "Suffix_1": "ent",
+        "Word_frq_Zipf": "1.3325",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ent>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorber",
+        "FLemma": "absorber",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "2.8708",
+        "GPT_Coded_Word_Parts": "[(absorb)]>er>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbers",
+        "FLemma": "absorber",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "2.5516",
+        "GPT_Coded_Word_Parts": "[(absorb)]>er>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbing",
+        "FLemma": "absorb",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.5707",
+        "GPT_Coded_Word_Parts": "[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbingly",
+        "FLemma": "absorbingly",
+        "Prefix_1": "",
+        "Suffix_1": " ",
+        "Word_frq_Zipf": "1.1714",
+        "GPT_Coded_Word_Parts": "[(absorb)]>ing>>ly>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbs",
+        "FLemma": "absorb",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.1385",
+        "GPT_Coded_Word_Parts": "[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbsion",
+        "FLemma": "absorbsion",
+        "Prefix_1": "",
+        "Suffix_1": "sion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(absorb)]>sion>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbtion",
+        "FLemma": "absorbtion",
+        "Prefix_1": "",
+        "Suffix_1": "tion",
+        "Word_frq_Zipf": "1.8403",
+        "GPT_Coded_Word_Parts": "[(absorb)]>tion>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "absorbtivity",
+        "FLemma": "absorbtivity",
+        "Prefix_1": "",
+        "Suffix_1": "tive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(absorb)]>tive>>ity>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "malabsorbers",
+        "FLemma": "malabsorbers",
+        "Prefix_1": "mal",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<mal<[(absorb)]>er>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "malabsorbs",
+        "FLemma": "malabsorbs",
+        "Prefix_1": "mal",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<mal<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "malabsorbtion",
+        "FLemma": "malabsorbtion",
+        "Prefix_1": "mal",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<mal<[(absorb)]>ion>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "malabsorption",
+        "FLemma": "malabsorption",
+        "Prefix_1": "mal",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.8988",
+        "GPT_Coded_Word_Parts": "<mal<[(absorb)]>ion>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "malabsorptive",
+        "FLemma": "malabsorptive",
+        "Prefix_1": "mal",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<mal<[(absorb)]>ive>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "nonabsorbable",
+        "FLemma": "nonabsorbable",
+        "Prefix_1": "non",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<non<[(absorb)]>able>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "nonabsorbent",
+        "FLemma": "nonabsorbent",
+        "Prefix_1": "non",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "1.1089",
+        "GPT_Coded_Word_Parts": "<non<[(absorb)]>ant>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "nonabsorbing",
+        "FLemma": "nonabsorbing",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<non<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "overabsorbing",
+        "FLemma": "overabsorbing",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<over<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "postabsorptive",
+        "FLemma": "postabsorptive",
+        "Prefix_1": "post",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<post<[(absorb)]>ive>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "preabsorbed",
+        "FLemma": "preabsorbed",
+        "Prefix_1": "pre",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<pre<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "preabsorbing",
+        "FLemma": "preabsorbing",
+        "Prefix_1": "pre",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<pre<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "reabsorb",
+        "FLemma": "reabsorb",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.5314",
+        "GPT_Coded_Word_Parts": "<re<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "reabsorbed",
+        "FLemma": "reabsorbed",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.9011",
+        "GPT_Coded_Word_Parts": "<re<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "reabsorbing",
+        "FLemma": "reabsorbing",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.0939",
+        "GPT_Coded_Word_Parts": "<re<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "reabsorbs",
+        "FLemma": "reabsorbs",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.0688",
+        "GPT_Coded_Word_Parts": "<re<[(absorb)]"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "reabsorption",
+        "FLemma": "reabsorption",
+        "Prefix_1": "re",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.8659",
+        "GPT_Coded_Word_Parts": "<re<[(absorb)]>ion>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "superabsorbent",
+        "FLemma": "superabsorbent",
+        "Prefix_1": "super",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "1.4898",
+        "GPT_Coded_Word_Parts": "<super<[(absorb)]>ant>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "superabsorbents",
+        "FLemma": "superabsorbents",
+        "Prefix_1": "super",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<super<[(absorb)]>ant>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "superabsorber",
+        "FLemma": "superabsorber",
+        "Prefix_1": "super",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<super<[(absorb)]>er>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "unabsorbable",
+        "FLemma": "unabsorbable",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "<un<[(absorb)]>able>"
+      },
+      {
+        "Baseword": "absorb",
+        "Word": "unabsorbed",
+        "FLemma": "unabsorbed",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.1714",
+        "GPT_Coded_Word_Parts": "<un<[(absorb)]"
+      }
+    ],
+    "accept": [
+      {
+        "Baseword": "accept",
+        "Word": "accept",
+        "FLemma": "accept",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.7766",
+        "GPT_Coded_Word_Parts": "[(accept)]"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptability",
+        "FLemma": "acceptability",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "3.286",
+        "GPT_Coded_Word_Parts": "[(accept)]>able>>ity>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptable",
+        "FLemma": "acceptable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "4.3317",
+        "GPT_Coded_Word_Parts": "[(accept)]>able>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptableness",
+        "FLemma": "acceptableness",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(accept)]>able>>ness>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptables",
+        "FLemma": "acceptables",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(accept)]>able>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptably",
+        "FLemma": "acceptably",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "2.2697",
+        "GPT_Coded_Word_Parts": "[(accept)]>able>>y>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptance",
+        "FLemma": "acceptance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "4.164",
+        "GPT_Coded_Word_Parts": "[(accept)]>ance>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptances",
+        "FLemma": "acceptance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "2.6615",
+        "GPT_Coded_Word_Parts": "[(accept)]>ance>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptant",
+        "FLemma": "acceptant",
+        "Prefix_1": "",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(accept)]>ant>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptation",
+        "FLemma": "acceptation",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.4669",
+        "GPT_Coded_Word_Parts": "[(accept)]>ion>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptations",
+        "FLemma": "acceptation",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(accept)]>ion>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "accepted",
+        "FLemma": "accept",
+        "Prefix_1": "",
+        "Suffix_1": "ed",
+        "Word_frq_Zipf": "4.6127",
+        "GPT_Coded_Word_Parts": "[(accept)]"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptedly",
+        "FLemma": "acceptedly",
+        "Prefix_1": "",
+        "Suffix_1": " ",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(accept)]>ed>>ly>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptee",
+        "FLemma": "acceptee",
+        "Prefix_1": "",
+        "Suffix_1": "ee",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(accept)]>ee>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptees",
+        "FLemma": "acceptees",
+        "Prefix_1": "",
+        "Suffix_1": "ee",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(accept)]>ee>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "accepter",
+        "FLemma": "accepter",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.1714",
+        "GPT_Coded_Word_Parts": "[(accept)]>er>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "accepters",
+        "FLemma": "accepters",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(accept)]>er>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "accepteth",
+        "FLemma": "accepteth",
+        "Prefix_1": "",
+        "Suffix_1": "eth",
+        "Word_frq_Zipf": "1.5188",
+        "GPT_Coded_Word_Parts": "[(accept)]>eth>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptible",
+        "FLemma": "acceptible",
+        "Prefix_1": "",
+        "Suffix_1": "ible",
+        "Word_frq_Zipf": "1.1066",
+        "GPT_Coded_Word_Parts": "[(accept)]>ible>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "accepting",
+        "FLemma": "accept",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.1056",
+        "GPT_Coded_Word_Parts": "[(accept)]"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptingly",
+        "FLemma": "acceptingly",
+        "Prefix_1": "",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "1.0604",
+        "GPT_Coded_Word_Parts": "[(accept)]>ly>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptingness",
+        "FLemma": "acceptingness",
+        "Prefix_1": "",
+        "Suffix_1": "ness",
+        "Word_frq_Zipf": "0.8725",
+        "GPT_Coded_Word_Parts": "[(accept)]>ness>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acception",
+        "FLemma": "acception",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.9305",
+        "GPT_Coded_Word_Parts": "[(accept)]>ion>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptions",
+        "FLemma": "acceptions",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(accept)]>ion>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptive",
+        "FLemma": "acceptive",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(accept)]>ive>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptor",
+        "FLemma": "acceptor",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "2.4638",
+        "GPT_Coded_Word_Parts": "[(accept)]>or>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "acceptors",
+        "FLemma": "acceptor",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "2.0023",
+        "GPT_Coded_Word_Parts": "[(accept)]>or>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "accepts",
+        "FLemma": "accept",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.7298",
+        "GPT_Coded_Word_Parts": "[(accept)]"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "inacceptability",
+        "FLemma": "inacceptability",
+        "Prefix_1": "im",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<im<[(accept)]>able>>ity>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "inacceptable",
+        "FLemma": "inacceptable",
+        "Prefix_1": "im",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<im<[(accept)]>able>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "nonacceptable",
+        "FLemma": "nonacceptable",
+        "Prefix_1": "non",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<non<[(accept)]>able>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "nonacceptance",
+        "FLemma": "nonacceptance",
+        "Prefix_1": "non",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "1.2579",
+        "GPT_Coded_Word_Parts": "<non<[(accept)]>ance>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "nonaccepting",
+        "FLemma": "nonaccepting",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<non<[(accept)]"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "reaccept",
+        "FLemma": "reaccept",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<re<[(accept)]"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "reacceptance",
+        "FLemma": "reacceptance",
+        "Prefix_1": "re",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "0.7594",
+        "GPT_Coded_Word_Parts": "<re<[(accept)]>ance>"
+      },
+      {
+        "Baseword": "accept",
+        "Word": "reaccepted",
+        "FLemma": "reaccepted",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<re<[(accept)]"
+      }
+    ],
+    "act": [
+      {
+        "Baseword": "act",
+        "Word": "act",
+        "FLemma": "act",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "5.2122",
+        "GPT_Coded_Word_Parts": "[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actability",
+        "FLemma": "actability",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(act)]>able>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actable",
+        "FLemma": "actable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.7264",
+        "GPT_Coded_Word_Parts": "[(act)]>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "acted",
+        "FLemma": "act",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.2069",
+        "GPT_Coded_Word_Parts": "[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actes",
+        "FLemma": "act",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.4135",
+        "GPT_Coded_Word_Parts": "[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actify",
+        "FLemma": "actify",
+        "Prefix_1": "",
+        "Suffix_1": "ify",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(act)]>ify>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "acting",
+        "FLemma": "act",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.657",
+        "GPT_Coded_Word_Parts": "[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actings",
+        "FLemma": "acting",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.4898",
+        "GPT_Coded_Word_Parts": "[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "action",
+        "FLemma": "action",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "5.181",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionability",
+        "FLemma": "actionability",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>able>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionable",
+        "FLemma": "actionable",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "2.8738",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionables",
+        "FLemma": "actionables",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionably",
+        "FLemma": "actionably",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>able>>y>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actional",
+        "FLemma": "actional",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.0939",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>al>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actioned",
+        "FLemma": "action",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.7594",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actioner",
+        "FLemma": "actioner",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.682",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>er>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actioners",
+        "FLemma": "actioners",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.3219",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>er>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actioning",
+        "FLemma": "action",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.1089",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionism",
+        "FLemma": "actionism",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionist",
+        "FLemma": "actionist",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionists",
+        "FLemma": "actionists",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionized",
+        "FLemma": "actionized",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>ize>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionizing",
+        "FLemma": "actionizing",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>ize>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actionless",
+        "FLemma": "actionless",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>less>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actions",
+        "FLemma": "action",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.7554",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actiony",
+        "FLemma": "actiony",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.1485",
+        "GPT_Coded_Word_Parts": "[(act)]>ion>>y>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activatable",
+        "FLemma": "activatable",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.8219",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activate",
+        "FLemma": "activate",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "3.7058",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activated",
+        "FLemma": "activate",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "3.9547",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activates",
+        "FLemma": "activate",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "3.1578",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activating",
+        "FLemma": "activate",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "3.2335",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activation",
+        "FLemma": "activation",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "4.0246",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activational",
+        "FLemma": "activational",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>>ion>>al>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activations",
+        "FLemma": "activation",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.6621",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activator",
+        "FLemma": "activator",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.722",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activators",
+        "FLemma": "activator",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.1809",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ate>>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "active",
+        "FLemma": "active",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "4.8204",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actively",
+        "FLemma": "actively",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "4.242",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activeness",
+        "FLemma": "activeness",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.387",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ness>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actives",
+        "FLemma": "active",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.37",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activism",
+        "FLemma": "activism",
+        "Prefix_1": "",
+        "Suffix_1": "iv",
+        "Word_frq_Zipf": "3.7548",
+        "GPT_Coded_Word_Parts": "[(act)]>iv>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activisms",
+        "FLemma": "activism",
+        "Prefix_1": "",
+        "Suffix_1": "iv",
+        "Word_frq_Zipf": "1.0604",
+        "GPT_Coded_Word_Parts": "[(act)]>iv>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activist",
+        "FLemma": "activist",
+        "Prefix_1": "",
+        "Suffix_1": "iv",
+        "Word_frq_Zipf": "3.9812",
+        "GPT_Coded_Word_Parts": "[(act)]>iv>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activistic",
+        "FLemma": "activistic",
+        "Prefix_1": "",
+        "Suffix_1": "iv",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(act)]>iv>>ist>>ic>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activists",
+        "FLemma": "activist",
+        "Prefix_1": "",
+        "Suffix_1": "iv",
+        "Word_frq_Zipf": "4.1399",
+        "GPT_Coded_Word_Parts": "[(act)]>iv>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activities",
+        "FLemma": "activity",
+        "Prefix_1": "",
+        "Suffix_1": "iv",
+        "Word_frq_Zipf": "4.9672",
+        "GPT_Coded_Word_Parts": "[(act)]>iv>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activity",
+        "FLemma": "activity",
+        "Prefix_1": "",
+        "Suffix_1": "iv",
+        "Word_frq_Zipf": "4.991",
+        "GPT_Coded_Word_Parts": "[(act)]>iv>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activization",
+        "FLemma": "activization",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ize>>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "activized",
+        "FLemma": "activized",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(act)]>ive>>ize>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actor",
+        "FLemma": "actor",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "4.5916",
+        "GPT_Coded_Word_Parts": "[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actorish",
+        "FLemma": "actorish",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.9099",
+        "GPT_Coded_Word_Parts": "[(act)]>or>>ish>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actorlike",
+        "FLemma": "actorlike",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(act)]>or>>like>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actorly",
+        "FLemma": "actorly",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "1.4751",
+        "GPT_Coded_Word_Parts": "[(act)]>or>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actors",
+        "FLemma": "actor",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "4.501",
+        "GPT_Coded_Word_Parts": "[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actress",
+        "FLemma": "actress",
+        "Prefix_1": "",
+        "Suffix_1": "ress",
+        "Word_frq_Zipf": "4.3447",
+        "GPT_Coded_Word_Parts": "[(act)]>ress>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actresses",
+        "FLemma": "actress",
+        "Prefix_1": "",
+        "Suffix_1": "ress",
+        "Word_frq_Zipf": "3.3974",
+        "GPT_Coded_Word_Parts": "[(act)]>ress>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "actressy",
+        "FLemma": "actressy",
+        "Prefix_1": "",
+        "Suffix_1": "ress",
+        "Word_frq_Zipf": "1.1229",
+        "GPT_Coded_Word_Parts": "[(act)]>ress>>y>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "acts",
+        "FLemma": "act",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.5659",
+        "GPT_Coded_Word_Parts": "[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coacting",
+        "FLemma": "coacting",
+        "Prefix_1": "co",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<co<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coaction",
+        "FLemma": "coaction",
+        "Prefix_1": "co",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactivate",
+        "FLemma": "coactivate",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactivated",
+        "FLemma": "coactivated",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactivating",
+        "FLemma": "coactivating",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactivation",
+        "FLemma": "coactivation",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.1066",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ate>>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactivator",
+        "FLemma": "coactivator",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.4099",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ate>>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactivators",
+        "FLemma": "coactivators",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.0274",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ate>>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactive",
+        "FLemma": "coactive",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.1414",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactively",
+        "FLemma": "coactively",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactivity",
+        "FLemma": "coactivity",
+        "Prefix_1": "co",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.4898",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "coactors",
+        "FLemma": "coactors",
+        "Prefix_1": "co",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<co<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteract",
+        "FLemma": "counteract",
+        "Prefix_1": "counter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.2961",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteractants",
+        "FLemma": "counteractants",
+        "Prefix_1": "counter",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]>ant>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteracted",
+        "FLemma": "counteracted",
+        "Prefix_1": "counter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.3187",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteracting",
+        "FLemma": "counteracting",
+        "Prefix_1": "counter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.4414",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteraction",
+        "FLemma": "counteraction",
+        "Prefix_1": "counter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.2866",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteractions",
+        "FLemma": "counteraction",
+        "Prefix_1": "counter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.0274",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteractive",
+        "FLemma": "counteractive",
+        "Prefix_1": "counter",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.4931",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteractor",
+        "FLemma": "counteractor",
+        "Prefix_1": "counter",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteractors",
+        "FLemma": "counteractors",
+        "Prefix_1": "counter",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "counteracts",
+        "FLemma": "counteracts",
+        "Prefix_1": "counter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.2436",
+        "GPT_Coded_Word_Parts": "<counter<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enact",
+        "FLemma": "enact",
+        "Prefix_1": "en",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.4839",
+        "GPT_Coded_Word_Parts": "<en<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactable",
+        "FLemma": "enactable",
+        "Prefix_1": "en",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enacted",
+        "FLemma": "enacted",
+        "Prefix_1": "en",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.9006",
+        "GPT_Coded_Word_Parts": "<en<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enacters",
+        "FLemma": "enacters",
+        "Prefix_1": "en",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>er>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enacting",
+        "FLemma": "enacting",
+        "Prefix_1": "en",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.1353",
+        "GPT_Coded_Word_Parts": "<en<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enaction",
+        "FLemma": "enaction",
+        "Prefix_1": "en",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.0939",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactions",
+        "FLemma": "enactions",
+        "Prefix_1": "en",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactive",
+        "FLemma": "enactive",
+        "Prefix_1": "en",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.3049",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactively",
+        "FLemma": "enactively",
+        "Prefix_1": "en",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>ive>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactment",
+        "FLemma": "enactment",
+        "Prefix_1": "en",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.2175",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>ment>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactments",
+        "FLemma": "enactment",
+        "Prefix_1": "en",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.5148",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>ment>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactor",
+        "FLemma": "enactor",
+        "Prefix_1": "en",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "1.4588",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enactors",
+        "FLemma": "enactors",
+        "Prefix_1": "en",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "1.5568",
+        "GPT_Coded_Word_Parts": "<en<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "enacts",
+        "FLemma": "enacts",
+        "Prefix_1": "en",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.6504",
+        "GPT_Coded_Word_Parts": "<en<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hyperactivated",
+        "FLemma": "hyperactivated",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<hyper<[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hyperactivating",
+        "FLemma": "hyperactivating",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<hyper<[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hyperactivation",
+        "FLemma": "hyperactivation",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.5622",
+        "GPT_Coded_Word_Parts": "<hyper<[(act)]>ive>>ate>>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hyperactive",
+        "FLemma": "hyperactive",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.9135",
+        "GPT_Coded_Word_Parts": "<hyper<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hyperactively",
+        "FLemma": "hyperactively",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.0604",
+        "GPT_Coded_Word_Parts": "<hyper<[(act)]>ive>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hyperactivism",
+        "FLemma": "hyperactivism",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<hyper<[(act)]>ive>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hyperactivity",
+        "FLemma": "hyperactivity",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "3.0469",
+        "GPT_Coded_Word_Parts": "<hyper<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hypoactivation",
+        "FLemma": "hypoactivation",
+        "Prefix_1": "hypo",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.4239",
+        "GPT_Coded_Word_Parts": "<hypo<[(act)]>ive>>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hypoactive",
+        "FLemma": "hypoactive",
+        "Prefix_1": "hypo",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.3426",
+        "GPT_Coded_Word_Parts": "<hypo<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "hypoactivity",
+        "FLemma": "hypoactivity",
+        "Prefix_1": "hypo",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "<hypo<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "inaction",
+        "FLemma": "inaction",
+        "Prefix_1": "im",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "3.2442",
+        "GPT_Coded_Word_Parts": "<im<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "inactionable",
+        "FLemma": "inactionable",
+        "Prefix_1": "im",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<im<[(act)]>ion>>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "inactions",
+        "FLemma": "inaction",
+        "Prefix_1": "im",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.9531",
+        "GPT_Coded_Word_Parts": "<im<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interact",
+        "FLemma": "interact",
+        "Prefix_1": "inter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.0635",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactability",
+        "FLemma": "interactability",
+        "Prefix_1": "inter",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.7264",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>able>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactable",
+        "FLemma": "interactable",
+        "Prefix_1": "inter",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactables",
+        "FLemma": "interactables",
+        "Prefix_1": "inter",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactant",
+        "FLemma": "interactant",
+        "Prefix_1": "inter",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "0.5208",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ant>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactants",
+        "FLemma": "interactants",
+        "Prefix_1": "inter",
+        "Suffix_1": "ant",
+        "Word_frq_Zipf": "1.0604",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ant>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interacted",
+        "FLemma": "interacted",
+        "Prefix_1": "inter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.1902",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interacting",
+        "FLemma": "interacting",
+        "Prefix_1": "inter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.652",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interaction",
+        "FLemma": "interaction",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.5273",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactional",
+        "FLemma": "interactional",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "2.8359",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>>al>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactionalist",
+        "FLemma": "interactionalist",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>>al>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactionally",
+        "FLemma": "interactionally",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.9099",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>>al>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactionism",
+        "FLemma": "interactionism",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.9121",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactionist",
+        "FLemma": "interactionist",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "2.1392",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactionistic",
+        "FLemma": "interactionistic",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>>ist>>ic>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactionists",
+        "FLemma": "interactionists",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.1735",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactions",
+        "FLemma": "interaction",
+        "Prefix_1": "inter",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.3638",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "interactive",
+        "FLemma": "interactive",
+        "Prefix_1": "inter",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "4.0779",
+        "GPT_Coded_Word_Parts": "<inter<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "microaction",
+        "FLemma": "microaction",
+        "Prefix_1": "micro",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<micro<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "microactions",
+        "FLemma": "microactions",
+        "Prefix_1": "micro",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<micro<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "microactivity",
+        "FLemma": "microactivity",
+        "Prefix_1": "micro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "<micro<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "misact",
+        "FLemma": "misact",
+        "Prefix_1": "mis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<mis<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "misaction",
+        "FLemma": "misaction",
+        "Prefix_1": "mis",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<mis<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "misactions",
+        "FLemma": "misactions",
+        "Prefix_1": "mis",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<mis<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "multiact",
+        "FLemma": "multiact",
+        "Prefix_1": "multi",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<multi<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonacting",
+        "FLemma": "nonacting",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<non<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonaction",
+        "FLemma": "nonaction",
+        "Prefix_1": "non",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.2444",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactionable",
+        "FLemma": "nonactionable",
+        "Prefix_1": "non",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ion>>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactions",
+        "FLemma": "nonactions",
+        "Prefix_1": "non",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactivation",
+        "FLemma": "nonactivation",
+        "Prefix_1": "non",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ive>>ate>>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactive",
+        "FLemma": "nonactive",
+        "Prefix_1": "non",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.2579",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactivism",
+        "FLemma": "nonactivism",
+        "Prefix_1": "non",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ive>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactivist",
+        "FLemma": "nonactivist",
+        "Prefix_1": "non",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ive>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactivists",
+        "FLemma": "nonactivists",
+        "Prefix_1": "non",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ive>>ist>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactivity",
+        "FLemma": "nonactivity",
+        "Prefix_1": "non",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactor",
+        "FLemma": "nonactor",
+        "Prefix_1": "non",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "nonactors",
+        "FLemma": "nonactors",
+        "Prefix_1": "non",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "1.1414",
+        "GPT_Coded_Word_Parts": "<non<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "outact",
+        "FLemma": "outact",
+        "Prefix_1": "out",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<out<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "outacted",
+        "FLemma": "outacted",
+        "Prefix_1": "out",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<out<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overact",
+        "FLemma": "overact",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.4584",
+        "GPT_Coded_Word_Parts": "<over<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overacted",
+        "FLemma": "overacted",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.4205",
+        "GPT_Coded_Word_Parts": "<over<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overacting",
+        "FLemma": "overacting",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.8246",
+        "GPT_Coded_Word_Parts": "<over<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overaction",
+        "FLemma": "overaction",
+        "Prefix_1": "over",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<over<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overactive",
+        "FLemma": "overactive",
+        "Prefix_1": "over",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.7282",
+        "GPT_Coded_Word_Parts": "<over<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overactivity",
+        "FLemma": "overactivity",
+        "Prefix_1": "over",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.7801",
+        "GPT_Coded_Word_Parts": "<over<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overactor",
+        "FLemma": "overactor",
+        "Prefix_1": "over",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<over<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "overacts",
+        "FLemma": "overacts",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.0208",
+        "GPT_Coded_Word_Parts": "<over<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "preact",
+        "FLemma": "preact",
+        "Prefix_1": "pre",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<pre<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "preactive",
+        "FLemma": "preactive",
+        "Prefix_1": "pre",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<pre<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "preactivity",
+        "FLemma": "preactivity",
+        "Prefix_1": "pre",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<pre<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "proact",
+        "FLemma": "proact",
+        "Prefix_1": "pro",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.1229",
+        "GPT_Coded_Word_Parts": "<pro<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "proaction",
+        "FLemma": "proaction",
+        "Prefix_1": "pro",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.1066",
+        "GPT_Coded_Word_Parts": "<pro<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "proactive",
+        "FLemma": "proactive",
+        "Prefix_1": "pro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "3.584",
+        "GPT_Coded_Word_Parts": "<pro<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "proactively",
+        "FLemma": "proactively",
+        "Prefix_1": "pro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.9974",
+        "GPT_Coded_Word_Parts": "<pro<[(act)]>ive>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "proactiveness",
+        "FLemma": "proactiveness",
+        "Prefix_1": "pro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.1485",
+        "GPT_Coded_Word_Parts": "<pro<[(act)]>ive>>ness>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "proactivism",
+        "FLemma": "proactivism",
+        "Prefix_1": "pro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<pro<[(act)]>ive>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "proactivity",
+        "FLemma": "proactivity",
+        "Prefix_1": "pro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.784",
+        "GPT_Coded_Word_Parts": "<pro<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "retroacted",
+        "FLemma": "retroacted",
+        "Prefix_1": "retro",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<retro<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "retroaction",
+        "FLemma": "retroaction",
+        "Prefix_1": "retro",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<retro<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "retroactions",
+        "FLemma": "retroactions",
+        "Prefix_1": "retro",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "<retro<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "retroactive",
+        "FLemma": "retroactive",
+        "Prefix_1": "retro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.7331",
+        "GPT_Coded_Word_Parts": "<retro<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "retroactively",
+        "FLemma": "retroactively",
+        "Prefix_1": "retro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.6258",
+        "GPT_Coded_Word_Parts": "<retro<[(act)]>ive>>ly>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "retroactiveness",
+        "FLemma": "retroactiveness",
+        "Prefix_1": "retro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<retro<[(act)]>ive>>ness>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "retroactivity",
+        "FLemma": "retroactivity",
+        "Prefix_1": "retro",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.6579",
+        "GPT_Coded_Word_Parts": "<retro<[(act)]>ive>>ity>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transact",
+        "FLemma": "transact",
+        "Prefix_1": "trans",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.4611",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactable",
+        "FLemma": "transactable",
+        "Prefix_1": "trans",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>able>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transacted",
+        "FLemma": "transacted",
+        "Prefix_1": "trans",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.3848",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transacting",
+        "FLemma": "transacting",
+        "Prefix_1": "trans",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.1335",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transaction",
+        "FLemma": "transaction",
+        "Prefix_1": "trans",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.171",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactional",
+        "FLemma": "transactional",
+        "Prefix_1": "trans",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "3.144",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>ion>>al>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactionalism",
+        "FLemma": "transactionalism",
+        "Prefix_1": "trans",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>ion>>al>>ism>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactionally",
+        "FLemma": "transactionally",
+        "Prefix_1": "trans",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>ion>>al>>y>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactions",
+        "FLemma": "transaction",
+        "Prefix_1": "trans",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.2372",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>ion>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactivators",
+        "FLemma": "transactivators",
+        "Prefix_1": "trans",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>ive>>ate>>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactive",
+        "FLemma": "transactive",
+        "Prefix_1": "trans",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.3746",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactor",
+        "FLemma": "transactor",
+        "Prefix_1": "trans",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.7264",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transactors",
+        "FLemma": "transactor",
+        "Prefix_1": "trans",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "1.1485",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]>or>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "transacts",
+        "FLemma": "transacts",
+        "Prefix_1": "trans",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.7136",
+        "GPT_Coded_Word_Parts": "<trans<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "triact",
+        "FLemma": "triact",
+        "Prefix_1": "tri",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<tri<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "unacted",
+        "FLemma": "unacted",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.9724",
+        "GPT_Coded_Word_Parts": "<un<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "unactivated",
+        "FLemma": "unactivated",
+        "Prefix_1": "un",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.9434",
+        "GPT_Coded_Word_Parts": "<un<[(act)]>ive>>ate>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "unactorish",
+        "FLemma": "unactorish",
+        "Prefix_1": "un",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<un<[(act)]>or>>ish>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "underact",
+        "FLemma": "underact",
+        "Prefix_1": "under",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<under<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "underacting",
+        "FLemma": "underacting",
+        "Prefix_1": "under",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<under<[(act)]"
+      },
+      {
+        "Baseword": "act",
+        "Word": "underactive",
+        "FLemma": "underactive",
+        "Prefix_1": "under",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "2.0266",
+        "GPT_Coded_Word_Parts": "<under<[(act)]>ive>"
+      },
+      {
+        "Baseword": "act",
+        "Word": "underactivity",
+        "FLemma": "underactivity",
+        "Prefix_1": "under",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.3615",
+        "GPT_Coded_Word_Parts": "<under<[(act)]>ive>>ity>"
+      }
+    ],
+    "adopt": [
+      {
+        "Baseword": "adopt",
+        "Word": "adopt",
+        "FLemma": "adopt",
+        "Prefix_1": "a",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.2569",
+        "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptability",
+        "FLemma": "adoptability",
+        "Prefix_1": "a",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.8725",
+        "GPT_Coded_Word_Parts": "[<a<(dopt)]>able>>ity>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptable",
+        "FLemma": "adoptable",
+        "Prefix_1": "a",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "1.818",
+        "GPT_Coded_Word_Parts": "[<a<(dopt)]>able>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adopted",
+        "FLemma": "adopt",
+        "Prefix_1": "a",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.5589",
+        "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptee",
+        "FLemma": "adoptee",
+        "Prefix_1": "",
+        "Suffix_1": "ee",
+        "Word_frq_Zipf": "1.6473",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ee>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptees",
+        "FLemma": "adoptee",
+        "Prefix_1": "",
+        "Suffix_1": "ee",
+        "Word_frq_Zipf": "2.2104",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ee>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adopter",
+        "FLemma": "adopter",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "2.7436",
+        "GPT_Coded_Word_Parts": "[(adopt)]>er>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adopters",
+        "FLemma": "adopter",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "3.2994",
+        "GPT_Coded_Word_Parts": "[(adopt)]>er>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adopting",
+        "FLemma": "adopt",
+        "Prefix_1": "a",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.8841",
+        "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoption",
+        "FLemma": "adoption",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "4.3141",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ion>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptionism",
+        "FLemma": "adoptionism",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ion>>ism>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptionist",
+        "FLemma": "adoptionist",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.7264",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ion>>ist>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptionistic",
+        "FLemma": "adoptionistic",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ion>>ist>>ic>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptionists",
+        "FLemma": "adoptionists",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ion>>ist>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptions",
+        "FLemma": "adoption",
+        "Prefix_1": "",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "2.8259",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ion>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptive",
+        "FLemma": "adoptive",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "3.3128",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ive>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptively",
+        "FLemma": "adoptively",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.299",
+        "GPT_Coded_Word_Parts": "[(adopt)]>ive>>ly>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adoptors",
+        "FLemma": "adoptors",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "0.5208",
+        "GPT_Coded_Word_Parts": "[(adopt)]>or>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "adopts",
+        "FLemma": "adopt",
+        "Prefix_1": "a",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.2929",
+        "GPT_Coded_Word_Parts": "[<a<(dopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "antiadoption",
+        "FLemma": "antiadoption",
+        "Prefix_1": "anti",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<anti<[(adopt)]>ion>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "nonadopted",
+        "FLemma": "nonadopted",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.2315",
+        "GPT_Coded_Word_Parts": "<non<[(adopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "nonadopter",
+        "FLemma": "nonadopter",
+        "Prefix_1": "non",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<non<[(adopt)]>er>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "nonadopters",
+        "FLemma": "nonadopters",
+        "Prefix_1": "non",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.1735",
+        "GPT_Coded_Word_Parts": "<non<[(adopt)]>er>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "nonadopting",
+        "FLemma": "nonadopting",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.1066",
+        "GPT_Coded_Word_Parts": "<non<[(adopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "nonadoption",
+        "FLemma": "nonadoption",
+        "Prefix_1": "non",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "1.0604",
+        "GPT_Coded_Word_Parts": "<non<[(adopt)]>ion>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "nonadoptive",
+        "FLemma": "nonadoptive",
+        "Prefix_1": "non",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.2315",
+        "GPT_Coded_Word_Parts": "<non<[(adopt)]>ive>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "postadoption",
+        "FLemma": "postadoption",
+        "Prefix_1": "post",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<post<[(adopt)]>ion>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "postadoptive",
+        "FLemma": "postadoptive",
+        "Prefix_1": "post",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "<post<[(adopt)]>ive>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "preadoption",
+        "FLemma": "preadoption",
+        "Prefix_1": "pre",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<pre<[(adopt)]>ion>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "readopt",
+        "FLemma": "readopt",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<re<[(adopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "readopted",
+        "FLemma": "readopted",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.0778",
+        "GPT_Coded_Word_Parts": "<re<[(adopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "readopting",
+        "FLemma": "readopting",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<re<[(adopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "readoption",
+        "FLemma": "readoption",
+        "Prefix_1": "re",
+        "Suffix_1": "ion",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<re<[(adopt)]>ion>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "readopts",
+        "FLemma": "readopts",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<re<[(adopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "unadoptable",
+        "FLemma": "unadoptable",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "1.4026",
+        "GPT_Coded_Word_Parts": "<un<[(adopt)]>able>"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "unadopted",
+        "FLemma": "unadopted",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.2579",
+        "GPT_Coded_Word_Parts": "<un<[(adopt)]"
+      },
+      {
+        "Baseword": "adopt",
+        "Word": "unadopting",
+        "FLemma": "unadopting",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<un<[(adopt)]"
+      }
+    ],
+    "align": [
+      {
+        "Baseword": "align",
+        "Word": "align",
+        "FLemma": "align",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.6869",
+        "GPT_Coded_Word_Parts": "[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "alignable",
+        "FLemma": "alignable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(align)]>able>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "aligned",
+        "FLemma": "align",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.9135",
+        "GPT_Coded_Word_Parts": "[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "aligner",
+        "FLemma": "aligner",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.2665",
+        "GPT_Coded_Word_Parts": "[(align)]>er>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "aligners",
+        "FLemma": "aligners",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.3703",
+        "GPT_Coded_Word_Parts": "[(align)]>er>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "aligning",
+        "FLemma": "align",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.1758",
+        "GPT_Coded_Word_Parts": "[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "alignment",
+        "FLemma": "alignment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.8877",
+        "GPT_Coded_Word_Parts": "[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "alignments",
+        "FLemma": "alignment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.9166",
+        "GPT_Coded_Word_Parts": "[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "aligns",
+        "FLemma": "align",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.0961",
+        "GPT_Coded_Word_Parts": "[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "autoalign",
+        "FLemma": "autoalign",
+        "Prefix_1": "auto",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<auto<[(align)]>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "dealigned",
+        "FLemma": "dealigned",
+        "Prefix_1": "de",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<de<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "dealignment",
+        "FLemma": "dealignment",
+        "Prefix_1": "de",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.998",
+        "GPT_Coded_Word_Parts": "<de<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "disaligned",
+        "FLemma": "disaligned",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<dis<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "disalignment",
+        "FLemma": "disalignment",
+        "Prefix_1": "dis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<dis<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "disalignments",
+        "FLemma": "disalignments",
+        "Prefix_1": "dis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<dis<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "hyperalignment",
+        "FLemma": "hyperalignment",
+        "Prefix_1": "hyper",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<hyper<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "malaligned",
+        "FLemma": "malaligned",
+        "Prefix_1": "mal",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.7264",
+        "GPT_Coded_Word_Parts": "<mal<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "malalignment",
+        "FLemma": "malalignment",
+        "Prefix_1": "mal",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "1.4495",
+        "GPT_Coded_Word_Parts": "<mal<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "misalign",
+        "FLemma": "misalign",
+        "Prefix_1": "mis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.2827",
+        "GPT_Coded_Word_Parts": "<mis<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "misaligned",
+        "FLemma": "misaligned",
+        "Prefix_1": "mis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.5424",
+        "GPT_Coded_Word_Parts": "<mis<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "misaligning",
+        "FLemma": "misaligning",
+        "Prefix_1": "mis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.391",
+        "GPT_Coded_Word_Parts": "<mis<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "misalignment",
+        "FLemma": "misalignment",
+        "Prefix_1": "mis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.8341",
+        "GPT_Coded_Word_Parts": "<mis<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "misalignments",
+        "FLemma": "misalignment",
+        "Prefix_1": "mis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "1.9931",
+        "GPT_Coded_Word_Parts": "<mis<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "misaligns",
+        "FLemma": "misaligns",
+        "Prefix_1": "mis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<mis<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "nonaligned",
+        "FLemma": "nonaligned",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.6556",
+        "GPT_Coded_Word_Parts": "<non<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "nonalignment",
+        "FLemma": "nonalignment",
+        "Prefix_1": "non",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "1.6072",
+        "GPT_Coded_Word_Parts": "<non<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "nonalignments",
+        "FLemma": "nonalignment",
+        "Prefix_1": "non",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<non<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "overaligned",
+        "FLemma": "overaligned",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<over<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "prealigned",
+        "FLemma": "prealigned",
+        "Prefix_1": "pre",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<pre<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "pseudoalignment",
+        "FLemma": "pseudoalignment",
+        "Prefix_1": "pseudo",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<pseudo<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "realign",
+        "FLemma": "realign",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.5604",
+        "GPT_Coded_Word_Parts": "<re<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "realigned",
+        "FLemma": "realigned",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.467",
+        "GPT_Coded_Word_Parts": "<re<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "realigning",
+        "FLemma": "realigning",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.2996",
+        "GPT_Coded_Word_Parts": "<re<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "realignment",
+        "FLemma": "realignment",
+        "Prefix_1": "re",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.9569",
+        "GPT_Coded_Word_Parts": "<re<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "realignments",
+        "FLemma": "realignments",
+        "Prefix_1": "re",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "1.9421",
+        "GPT_Coded_Word_Parts": "<re<[(align)]>ment>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "realigns",
+        "FLemma": "realigns",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.6089",
+        "GPT_Coded_Word_Parts": "<re<[(align)]"
+      },
+      {
+        "Baseword": "align",
+        "Word": "unalignable",
+        "FLemma": "unalignable",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<un<[(align)]>able>"
+      },
+      {
+        "Baseword": "align",
+        "Word": "unaligned",
+        "FLemma": "unaligned",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.9495",
+        "GPT_Coded_Word_Parts": "<un<[(align)]"
+      }
+    ],
+    "answer": [
+      {
+        "Baseword": "answer",
+        "Word": "answer",
+        "FLemma": "answer",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "5.1343",
+        "GPT_Coded_Word_Parts": "[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerability",
+        "FLemma": "answerability",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "1.4205",
+        "GPT_Coded_Word_Parts": "[(answer)]>able>>ity>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerable",
+        "FLemma": "answerable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "2.7286",
+        "GPT_Coded_Word_Parts": "[(answer)]>able>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerably",
+        "FLemma": "answerably",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(answer)]>able>>y>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answered",
+        "FLemma": "answer",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.4664",
+        "GPT_Coded_Word_Parts": "[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerer",
+        "FLemma": "answerer",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.4881",
+        "GPT_Coded_Word_Parts": "[(answer)]>er>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerers",
+        "FLemma": "answerer",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.4588",
+        "GPT_Coded_Word_Parts": "[(answer)]>er>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answeres",
+        "FLemma": "answer",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerest",
+        "FLemma": "answerest",
+        "Prefix_1": "",
+        "Suffix_1": "est",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(answer)]>est>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answereth",
+        "FLemma": "answereth",
+        "Prefix_1": "",
+        "Suffix_1": "eth",
+        "Word_frq_Zipf": "0.9724",
+        "GPT_Coded_Word_Parts": "[(answer)]>eth>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answering",
+        "FLemma": "answer",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.1065",
+        "GPT_Coded_Word_Parts": "[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answeringly",
+        "FLemma": "answeringly",
+        "Prefix_1": "",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "[(answer)]>ly>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerings",
+        "FLemma": "answerings",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answerless",
+        "FLemma": "answerless",
+        "Prefix_1": "",
+        "Suffix_1": "less",
+        "Word_frq_Zipf": "1.0939",
+        "GPT_Coded_Word_Parts": "[(answer)]>less>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "answers",
+        "FLemma": "answer",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.5885",
+        "GPT_Coded_Word_Parts": "[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "counteranswers",
+        "FLemma": "counteranswers",
+        "Prefix_1": "counter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<counter<[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "misanswering",
+        "FLemma": "misanswering",
+        "Prefix_1": "mis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<mis<[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "nonanswer",
+        "FLemma": "nonanswer",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.1066",
+        "GPT_Coded_Word_Parts": "<non<[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "nonanswering",
+        "FLemma": "nonanswering",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "<non<[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "nonanswers",
+        "FLemma": "nonanswers",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.9305",
+        "GPT_Coded_Word_Parts": "<non<[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "reanswering",
+        "FLemma": "reanswering",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<re<[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "unanswerability",
+        "FLemma": "unanswerability",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<un<[(answer)]>able>>ity>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "unanswerable",
+        "FLemma": "unanswerable",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "2.5923",
+        "GPT_Coded_Word_Parts": "<un<[(answer)]>able>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "unanswerables",
+        "FLemma": "unanswerables",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<un<[(answer)]>able>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "unanswerably",
+        "FLemma": "unanswerably",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.9099",
+        "GPT_Coded_Word_Parts": "<un<[(answer)]>able>>y>"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "unanswered",
+        "FLemma": "unanswered",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.4792",
+        "GPT_Coded_Word_Parts": "<un<[(answer)]"
+      },
+      {
+        "Baseword": "answer",
+        "Word": "unanswering",
+        "FLemma": "unanswering",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<un<[(answer)]"
+      }
+    ],
+    "appear": [
+      {
+        "Baseword": "appear",
+        "Word": "appear",
+        "FLemma": "appear",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.8889",
+        "GPT_Coded_Word_Parts": "[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appearance",
+        "FLemma": "appearance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "4.5948",
+        "GPT_Coded_Word_Parts": "[(appear)]>ance>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appearances",
+        "FLemma": "appearance",
+        "Prefix_1": "",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "4.0904",
+        "GPT_Coded_Word_Parts": "[(appear)]>ance>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appeared",
+        "FLemma": "appear",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.8596",
+        "GPT_Coded_Word_Parts": "[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appeares",
+        "FLemma": "appear",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.0415",
+        "GPT_Coded_Word_Parts": "[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appearing",
+        "FLemma": "appear",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.1192",
+        "GPT_Coded_Word_Parts": "[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appearingly",
+        "FLemma": "appearingly",
+        "Prefix_1": "",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(appear)]>ly>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appearings",
+        "FLemma": "appearing",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "appears",
+        "FLemma": "appear",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.8552",
+        "GPT_Coded_Word_Parts": "[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappear",
+        "FLemma": "disappear",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.1578",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappearance",
+        "FLemma": "disappearance",
+        "Prefix_1": "dis",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "3.8088",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]>ance>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappearances",
+        "FLemma": "disappearance",
+        "Prefix_1": "dis",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "2.7181",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]>ance>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappeared",
+        "FLemma": "disappeared",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.3992",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappeareds",
+        "FLemma": "disappeareds",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.4746",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappearer",
+        "FLemma": "disappearer",
+        "Prefix_1": "dis",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]>er>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappearers",
+        "FLemma": "disappearers",
+        "Prefix_1": "dis",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]>er>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappearing",
+        "FLemma": "disappearing",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.7766",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappearingly",
+        "FLemma": "disappearingly",
+        "Prefix_1": "dis",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]>ly>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappearings",
+        "FLemma": "disappearing",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "disappears",
+        "FLemma": "disappears",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.7057",
+        "GPT_Coded_Word_Parts": "<dis<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "nonappearance",
+        "FLemma": "nonappearance",
+        "Prefix_1": "non",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "0.8725",
+        "GPT_Coded_Word_Parts": "<non<[(appear)]>ance>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "reappear",
+        "FLemma": "reappear",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.045",
+        "GPT_Coded_Word_Parts": "<re<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "reappearance",
+        "FLemma": "reappearance",
+        "Prefix_1": "re",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "2.7833",
+        "GPT_Coded_Word_Parts": "<re<[(appear)]>ance>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "reappearances",
+        "FLemma": "reappearance",
+        "Prefix_1": "re",
+        "Suffix_1": "ance",
+        "Word_frq_Zipf": "1.4205",
+        "GPT_Coded_Word_Parts": "<re<[(appear)]>ance>"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "reappeared",
+        "FLemma": "reappeared",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.2039",
+        "GPT_Coded_Word_Parts": "<re<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "reappearing",
+        "FLemma": "reappearing",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.5171",
+        "GPT_Coded_Word_Parts": "<re<[(appear)]"
+      },
+      {
+        "Baseword": "appear",
+        "Word": "reappears",
+        "FLemma": "reappears",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.8301",
+        "GPT_Coded_Word_Parts": "<re<[(appear)]"
+      }
+    ],
+    "appoint": [
+      {
+        "Baseword": "appoint",
+        "Word": "appoint",
+        "FLemma": "appoint",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.7331",
+        "GPT_Coded_Word_Parts": "[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointable",
+        "FLemma": "appointable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "1.6163",
+        "GPT_Coded_Word_Parts": "[(appoint)]>able>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointed",
+        "FLemma": "appoint",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.4328",
+        "GPT_Coded_Word_Parts": "[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointee",
+        "FLemma": "appointee",
+        "Prefix_1": "",
+        "Suffix_1": "ee",
+        "Word_frq_Zipf": "2.7546",
+        "GPT_Coded_Word_Parts": "[(appoint)]>ee>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointees",
+        "FLemma": "appointee",
+        "Prefix_1": "",
+        "Suffix_1": "ee",
+        "Word_frq_Zipf": "2.9395",
+        "GPT_Coded_Word_Parts": "[(appoint)]>ee>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointer",
+        "FLemma": "appointer",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.0604",
+        "GPT_Coded_Word_Parts": "[(appoint)]>er>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointers",
+        "FLemma": "appointers",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(appoint)]>er>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointeth",
+        "FLemma": "appointeth",
+        "Prefix_1": "",
+        "Suffix_1": "eth",
+        "Word_frq_Zipf": "0.8725",
+        "GPT_Coded_Word_Parts": "[(appoint)]>eth>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointing",
+        "FLemma": "appoint",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.2651",
+        "GPT_Coded_Word_Parts": "[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointive",
+        "FLemma": "appointive",
+        "Prefix_1": "",
+        "Suffix_1": "ive",
+        "Word_frq_Zipf": "1.4434",
+        "GPT_Coded_Word_Parts": "[(appoint)]>ive>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointment",
+        "FLemma": "appointment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "4.4342",
+        "GPT_Coded_Word_Parts": "[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointments",
+        "FLemma": "appointment",
+        "Prefix_1": "",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.9848",
+        "GPT_Coded_Word_Parts": "[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appointor",
+        "FLemma": "appointor",
+        "Prefix_1": "",
+        "Suffix_1": "or",
+        "Word_frq_Zipf": "1.0143",
+        "GPT_Coded_Word_Parts": "[(appoint)]>or>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "appoints",
+        "FLemma": "appoint",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.8086",
+        "GPT_Coded_Word_Parts": "[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappoint",
+        "FLemma": "disappoint",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.5864",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointed",
+        "FLemma": "disappointed",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.4339",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointedly",
+        "FLemma": "disappointedly",
+        "Prefix_1": "dis",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "1.5027",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]>ly>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointers",
+        "FLemma": "disappointers",
+        "Prefix_1": "dis",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]>er>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointeth",
+        "FLemma": "disappointeth",
+        "Prefix_1": "dis",
+        "Suffix_1": "eth",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]>eth>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointing",
+        "FLemma": "disappointing",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.1147",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointingly",
+        "FLemma": "disappointingly",
+        "Prefix_1": "dis",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "2.822",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]>ly>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointment",
+        "FLemma": "disappointment",
+        "Prefix_1": "dis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "4.1415",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappointments",
+        "FLemma": "disappointment",
+        "Prefix_1": "dis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.1953",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "disappoints",
+        "FLemma": "disappoints",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.7276",
+        "GPT_Coded_Word_Parts": "<dis<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "nonappointed",
+        "FLemma": "nonappointed",
+        "Prefix_1": "non",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<non<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "nonappointment",
+        "FLemma": "nonappointment",
+        "Prefix_1": "non",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<non<[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "preappointed",
+        "FLemma": "preappointed",
+        "Prefix_1": "pre",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<pre<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "preappointment",
+        "FLemma": "preappointment",
+        "Prefix_1": "pre",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<pre<[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "reappoint",
+        "FLemma": "reappoint",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.2234",
+        "GPT_Coded_Word_Parts": "<re<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "reappointed",
+        "FLemma": "reappointed",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.4069",
+        "GPT_Coded_Word_Parts": "<re<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "reappointing",
+        "FLemma": "reappointing",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.3949",
+        "GPT_Coded_Word_Parts": "<re<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "reappointment",
+        "FLemma": "reappointment",
+        "Prefix_1": "re",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "2.589",
+        "GPT_Coded_Word_Parts": "<re<[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "reappointments",
+        "FLemma": "reappointments",
+        "Prefix_1": "re",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.9817",
+        "GPT_Coded_Word_Parts": "<re<[(appoint)]>ment>"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "reappoints",
+        "FLemma": "reappoints",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<re<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "unappoint",
+        "FLemma": "unappoint",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<un<[(appoint)]"
+      },
+      {
+        "Baseword": "appoint",
+        "Word": "unappointed",
+        "FLemma": "unappointed",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.8056",
+        "GPT_Coded_Word_Parts": "<un<[(appoint)]"
+      }
+    ],
+    "arm": [
+      {
+        "Baseword": "arm",
+        "Word": "antiarms",
+        "FLemma": "antiarms",
+        "Prefix_1": "anti",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<anti<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "arm",
+        "FLemma": "arm",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.9403",
+        "GPT_Coded_Word_Parts": "[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armable",
+        "FLemma": "armable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(arm)]>able>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armed",
+        "FLemma": "arm",
+        "Prefix_1": "",
+        "Suffix_1": "ed",
+        "Word_frq_Zipf": "4.5378",
+        "GPT_Coded_Word_Parts": "[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armes",
+        "FLemma": "arm",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.8475",
+        "GPT_Coded_Word_Parts": "[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armful",
+        "FLemma": "armful",
+        "Prefix_1": "",
+        "Suffix_1": "ful",
+        "Word_frq_Zipf": "2.5434",
+        "GPT_Coded_Word_Parts": "[(arm)]>ful>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armfuls",
+        "FLemma": "armful",
+        "Prefix_1": "",
+        "Suffix_1": "ful",
+        "Word_frq_Zipf": "2.182",
+        "GPT_Coded_Word_Parts": "[(arm)]>ful>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "arming",
+        "FLemma": "arm",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.0335",
+        "GPT_Coded_Word_Parts": "[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armless",
+        "FLemma": "armless",
+        "Prefix_1": "",
+        "Suffix_1": "less",
+        "Word_frq_Zipf": "2.0464",
+        "GPT_Coded_Word_Parts": "[(arm)]>less>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armlet",
+        "FLemma": "armlet",
+        "Prefix_1": "",
+        "Suffix_1": "let",
+        "Word_frq_Zipf": "1.0415",
+        "GPT_Coded_Word_Parts": "[(arm)]>let>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armlets",
+        "FLemma": "armlet",
+        "Prefix_1": "",
+        "Suffix_1": "let",
+        "Word_frq_Zipf": "1.5512",
+        "GPT_Coded_Word_Parts": "[(arm)]>let>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armlike",
+        "FLemma": "armlike",
+        "Prefix_1": "",
+        "Suffix_1": "like",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "[(arm)]>like>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "arms",
+        "FLemma": "arm",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.9811",
+        "GPT_Coded_Word_Parts": "[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "armsful",
+        "FLemma": "armsful",
+        "Prefix_1": "",
+        "Suffix_1": "ful",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "[(arm)]>ful>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "counterarms",
+        "FLemma": "counterarms",
+        "Prefix_1": "counter",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<counter<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarm",
+        "FLemma": "disarm",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.0108",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarmament",
+        "FLemma": "disarmament",
+        "Prefix_1": "dis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "3.0283",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]>ment>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarmaments",
+        "FLemma": "disarmament",
+        "Prefix_1": "dis",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]>ment>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarmed",
+        "FLemma": "disarmed",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.8559",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarmer",
+        "FLemma": "disarmer",
+        "Prefix_1": "dis",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.8219",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]>er>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarmers",
+        "FLemma": "disarmer",
+        "Prefix_1": "dis",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "0.3284",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]>er>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarming",
+        "FLemma": "disarming",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.979",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarmingly",
+        "FLemma": "disarmingly",
+        "Prefix_1": "dis",
+        "Suffix_1": "ly",
+        "Word_frq_Zipf": "2.4192",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]>ly>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "disarms",
+        "FLemma": "disarms",
+        "Prefix_1": "dis",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.0343",
+        "GPT_Coded_Word_Parts": "<dis<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "forearm",
+        "FLemma": "forearm",
+        "Prefix_1": "fore",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.5485",
+        "GPT_Coded_Word_Parts": "<fore<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "forearmed",
+        "FLemma": "forearmed",
+        "Prefix_1": "fore",
+        "Suffix_1": "ed",
+        "Word_frq_Zipf": "1.9793",
+        "GPT_Coded_Word_Parts": "<fore<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "forearms",
+        "FLemma": "forearm",
+        "Prefix_1": "fore",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.248",
+        "GPT_Coded_Word_Parts": "<fore<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "multiarm",
+        "FLemma": "multiarm",
+        "Prefix_1": "multi",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<multi<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "multiarmed",
+        "FLemma": "multiarmed",
+        "Prefix_1": "multi",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.1414",
+        "GPT_Coded_Word_Parts": "<multi<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "outarmed",
+        "FLemma": "outarmed",
+        "Prefix_1": "out",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.6295",
+        "GPT_Coded_Word_Parts": "<out<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "overarm",
+        "FLemma": "overarm",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.2734",
+        "GPT_Coded_Word_Parts": "<over<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "overarmed",
+        "FLemma": "overarmed",
+        "Prefix_1": "over",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.9305",
+        "GPT_Coded_Word_Parts": "<over<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "rearm",
+        "FLemma": "rearm",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.5335",
+        "GPT_Coded_Word_Parts": "<re<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "rearmament",
+        "FLemma": "rearmament",
+        "Prefix_1": "re",
+        "Suffix_1": "ment",
+        "Word_frq_Zipf": "1.9525",
+        "GPT_Coded_Word_Parts": "<re<[(arm)]>ment>"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "rearmed",
+        "FLemma": "rearmed",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.6",
+        "GPT_Coded_Word_Parts": "<re<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "rearming",
+        "FLemma": "rearming",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.5051",
+        "GPT_Coded_Word_Parts": "<re<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "rearms",
+        "FLemma": "rearms",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.2594",
+        "GPT_Coded_Word_Parts": "<re<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "unarm",
+        "FLemma": "unarm",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.9434",
+        "GPT_Coded_Word_Parts": "<un<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "unarmed",
+        "FLemma": "unarmed",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "3.4076",
+        "GPT_Coded_Word_Parts": "<un<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "underarm",
+        "FLemma": "underarm",
+        "Prefix_1": "under",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.3484",
+        "GPT_Coded_Word_Parts": "<under<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "underarmed",
+        "FLemma": "underarmed",
+        "Prefix_1": "under",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.8219",
+        "GPT_Coded_Word_Parts": "<under<[(arm)]"
+      },
+      {
+        "Baseword": "arm",
+        "Word": "underarms",
+        "FLemma": "underarms",
+        "Prefix_1": "under",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.1269",
+        "GPT_Coded_Word_Parts": "<under<[(arm)]"
+      }
+    ],
+    "ask": [
+      {
+        "Baseword": "ask",
+        "Word": "ask",
+        "FLemma": "ask",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "5.332",
+        "GPT_Coded_Word_Parts": "[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "askable",
+        "FLemma": "askable",
+        "Prefix_1": "",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.8725",
+        "GPT_Coded_Word_Parts": "[(ask)]>able>"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "asked",
+        "FLemma": "ask",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "5.5085",
+        "GPT_Coded_Word_Parts": "[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "askedst",
+        "FLemma": "askedst",
+        "Prefix_1": "",
+        "Suffix_1": " ",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "[(ask)]>ed>>st>"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "asker",
+        "FLemma": "asker",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "2.3624",
+        "GPT_Coded_Word_Parts": "[(ask)]>er>"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "askers",
+        "FLemma": "asker",
+        "Prefix_1": "",
+        "Suffix_1": "er",
+        "Word_frq_Zipf": "1.4588",
+        "GPT_Coded_Word_Parts": "[(ask)]>er>"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "askes",
+        "FLemma": "ask",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "1.3496",
+        "GPT_Coded_Word_Parts": "[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "askest",
+        "FLemma": "askest",
+        "Prefix_1": "",
+        "Suffix_1": "est",
+        "Word_frq_Zipf": "0.9305",
+        "GPT_Coded_Word_Parts": "[(ask)]>est>"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "asketh",
+        "FLemma": "asketh",
+        "Prefix_1": "",
+        "Suffix_1": "eth",
+        "Word_frq_Zipf": "1.3284",
+        "GPT_Coded_Word_Parts": "[(ask)]>eth>"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "asking",
+        "FLemma": "ask",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.9181",
+        "GPT_Coded_Word_Parts": "[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "asks",
+        "FLemma": "ask",
+        "Prefix_1": "",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "4.5727",
+        "GPT_Coded_Word_Parts": "[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "reasked",
+        "FLemma": "reasked",
+        "Prefix_1": "re",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<re<[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "unask",
+        "FLemma": "unask",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<un<[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "unaskable",
+        "FLemma": "unaskable",
+        "Prefix_1": "un",
+        "Suffix_1": "able",
+        "Word_frq_Zipf": "0.5045",
+        "GPT_Coded_Word_Parts": "<un<[(ask)]>able>"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "unasked",
+        "FLemma": "unasked",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "2.3451",
+        "GPT_Coded_Word_Parts": "<un<[(ask)]"
+      },
+      {
+        "Baseword": "ask",
+        "Word": "unasking",
+        "FLemma": "unasking",
+        "Prefix_1": "un",
+        "Suffix_1": "",
+        "Word_frq_Zipf": "0.0274",
+        "GPT_Coded_Word_Parts": "<un<[(ask)]"
+      }
+    ]
+  }
+}

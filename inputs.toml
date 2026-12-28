@@ -16,6 +16,10 @@ t5-base = "google-t5/t5-base"
 "facebook/bart-base" = "aadd2ab0ae0c8268c7c9693540e9904811f36177"
 "google-t5/t5-base" = "a9723ea7f1b39c1eae772870f3b547bf6ef7e6c1"
 
+[bawf]
+url = "https://raw.githubusercontent.com/cgg-projects/BAWF_V1/ea16eab03561b897007d2555e9b2c1816beaa7fe/BAWF_FINAL.csv.gz"
+sha256 = "e334f4548d707dca647c083af69d54f2dd01dc9d1960cc9a93163932f4d8c9e5"
+
 [wordnet]
 version = "3.0"
 sha256 = "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"

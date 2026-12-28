@@ -34,6 +34,12 @@ For each of the six models, the analysis covers four steps.
 
 Each input is a single lowercase word with no leading space or added special tokens. This phase uses no prompts or text generation.
 
+### Morphological Reference
+
+The [British and American Word Families Project (BAWF)](https://cgg-projects.github.io/BAWF_V1/) provides the word forms, family groupings, and morphological annotations used in [Experiment 2](experiments/a/README.md). Its frequency data helped identify candidate word families.
+
+Clarence Green, Elfrieda H. Hiebert, and Averil Coxhead describe the database in their [2026 study in *Frontiers in Psychology*](https://doi.org/10.3389/fpsyg.2026.1985734). The dataset revision and checksum are recorded in [inputs.toml](inputs.toml).
+
 ## Phase 2 — Lexical Reference
 
 [Princeton WordNet 3.0](https://wordnet.princeton.edu/), accessed through [NLTK](https://www.nltk.org/howto/wordnet.html), provides a shared vocabulary of definitions, word senses, and semantic relationships.
@@ -44,19 +50,9 @@ Each input is a single lowercase word with no leading space or added special tok
 
 ### Experimental Design
 
-Each architecture offers a different perspective on lexical meaning.
-
-#### Encoder — A and A′
-
-Examine a word and its corresponding definition independently, comparing their internal representations across layers.
-
-#### Decoder — A → B
-
-Trace the computational progression from a word to its supplied definition through teacher forcing, examining successive token predictions.
-
-#### Encoder-Decoder — A and A′, A → B
-
-Investigate both representational relationships and sequential computation, examining how cross-attention connects the encoder and decoder.
+- **Encoder (A and A′)** — Encode the word and its definition separately, then compare their representations across layers.
+- **Decoder (A → B)** — Use teacher forcing to examine how the model predicts each successive token in the supplied definition.
+- **Encoder-decoder (A and A′, A → B)** — Compare representations and trace how the decoder attends to the encoded word as it predicts each definition token.
 
 ## Experiments
 
@@ -106,6 +102,18 @@ Within each model, do words from different morphological families share the same
 *Each model uses a token’s ID to look up its embedding in the corresponding row of its own embedding matrix. The fractions show exact matches across words for tokenization and across distinct shared tokens for IDs and embeddings.*
 
 [View the full experiment, reproduction commands, and results](experiments/ze/README.md).
+
+### [Experiment 2 — A: Word Families](experiments/a/README.md)
+
+**Phase:** 1 — Lexical Mapping
+
+**Selection criteria:** Ten word families whose base words begin with `a` and can function as verbs.
+
+**Research question**
+
+How often does each tokenizer preserve a base word’s token sequence in its inflected forms and derived words?
+
+The [BAWF search script](scripts/search_bawf.py) retrieved [499 records](experiments/a/families.json) for the [ten selected bases](experiments/a/bases.txt). Model extraction has not started.
 
 ## Reproducing the Environment
 
