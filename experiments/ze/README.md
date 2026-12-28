@@ -1,6 +1,8 @@
-# Experiment 1 — Ze
+# Ze
 
-**Phase:** 1 — Lexical Mapping
+**Phase** 1 — Lexical Mapping
+
+*Orthography*
 
 [Back to the study overview](../../README.md)
 

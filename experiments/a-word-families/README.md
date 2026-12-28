@@ -1,6 +1,10 @@
-# Experiment 2 — A Word Families
+# A Word Families
 
-**Phase:** 1 — Lexical Mapping · **Status:** Ten bases selected, family records under review
+**Phase** 1 — Lexical Mapping
+
+*Morphology*
+
+**Status:** Ten bases selected, family records under review
 
 [Study overview](../../README.md) · [Search script](../../scripts/search_bawf.py) · [Candidate records](candidates.json)
 
@@ -8,7 +12,7 @@
 
 How often does each tokenizer preserve a base word’s token sequence in its inflected forms and derived words?
 
-Experiment 1 started with shared letters across families. Experiment 2 starts with a family and asks what survives when the word changes. For example, does the token sequence for *act* appear at the start of *acts*, *acted*, *acting*, and *action*?
+The [Ze study](../ze/README.md) examined shared letters across families. This study starts with a family and asks what survives when the word changes. For example, does the token sequence for *act* appear at the start of *acts*, *acted*, *acting*, and *action*?
 
 ## Selected Families
 

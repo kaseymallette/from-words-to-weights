@@ -1,4 +1,4 @@
-"""Build a two-step synonym index from Experiment 3's saved Thesaurus.com links."""
+"""Build a two-step synonym index from saved Thesaurus.com links."""
 
 import argparse
 import csv
@@ -6,7 +6,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-EXPERIMENT = Path(__file__).resolve().parents[1] / "experiments/emotions"
+EXPERIMENT = Path(__file__).resolve().parents[1] / "experiments/synonyms"
 
 
 def summarize(entries):

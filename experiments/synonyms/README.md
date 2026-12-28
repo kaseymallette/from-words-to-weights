@@ -1,6 +1,10 @@
-# Experiment 3 — Emotions
+# Synonyms
 
-**Phase:** 1 — Lexical Mapping · **Status:** Synonym links under review
+**Phase** 1 — Lexical Mapping
+
+*Lexical Semantics*
+
+**Status:** Synonym links under review
 
 [Study overview](../../README.md)
 
