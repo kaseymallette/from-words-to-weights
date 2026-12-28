@@ -93,6 +93,18 @@ Within each model, do words from different morphological families share the same
 | Encoder-decoder | BART | 0/6 | 0/10 | — | None |
 | Encoder-decoder | T5 | 3/6 | 4/10 | 776 | zeal, zealous, zebra, zephyr |
 
+#### Cross-Model Comparisons
+
+**The same token can have the same ID in two models and still have different embeddings.** ModernBERT and Pythia both assigned `ze` the ID `2721`, yet all 768 embedding values differed. GPT-2 matched BART’s tokenization for all ten words but assigned different IDs to all 14 shared tokens. GPT-2 matched Pythia’s tokenization for seven words. For *zeal*, *zealous*, and *zephyr*, GPT-2 split off the initial `z`, while Pythia kept `ze` together.
+
+| Comparison | Tokenization | Token IDs | Embeddings |
+|---|---|---|---|
+| ModernBERT vs. Pythia | 10/10 | 15/15 | 0/15 |
+| GPT-2 vs. BART | 10/10 | 0/14 | 0/14 |
+| GPT-2 vs. Pythia | 7/10 | 0/11 | 0/11 |
+
+*Each model uses a token’s ID to look up its embedding in the corresponding row of its own embedding matrix. The fractions show exact matches across words for tokenization and across distinct shared tokens for IDs and embeddings.*
+
 [View the full experiment, reproduction commands, and results](experiments/ze/README.md).
 
 ## Reproducing the Environment
