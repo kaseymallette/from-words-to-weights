@@ -8,14 +8,16 @@ How is the relationship between a word and its meaning represented computational
 
 ## Models
 
-Four pretrained, open-weight models under 300 million parameters, representing three architectural families.
+The study compares six pretrained, open-weight models, two from each architectural family. All six use 768-dimensional hidden states.
 
-| Model | Architecture | Parameters |
-|---|---|---:|
-| [ModernBERT](https://huggingface.co/answerdotai/ModernBERT-base) | Encoder | 150M |
-| [Gemma 3](https://huggingface.co/google/gemma-3-270m) | Decoder | 270M |
-| [BART](https://huggingface.co/facebook/bart-base) | Encoder-decoder | 139M |
-| [T5](https://huggingface.co/google-t5/t5-base) | Encoder-decoder | 223M |
+| Architecture | Model | Parameters | Vocabulary | Dimensions |
+|---|---|---:|---:|---:|
+| Encoder | [BGE-base](https://huggingface.co/BAAI/bge-base-en-v1.5) | 109M | 30,522 | 768 |
+| Encoder | [ModernBERT](https://huggingface.co/answerdotai/ModernBERT-base) | 150M | 50,368 | 768 |
+| Decoder | [GPT-2](https://huggingface.co/openai-community/gpt2) | 124M | 50,257 | 768 |
+| Decoder | [Pythia](https://huggingface.co/EleutherAI/pythia-160m) | 160M | 50,304 | 768 |
+| Encoder-decoder | [BART](https://huggingface.co/facebook/bart-base) | 139M | 50,265 | 768 |
+| Encoder-decoder | [T5](https://huggingface.co/google-t5/t5-base) | 223M | 32,128 | 768 |
 
 ## Lexical Reference
 
@@ -65,17 +67,19 @@ python -m uv sync --locked
 python -m uv run --locked scripts/prepare_wordnet.py
 ```
 
-The script downloads WordNet into the virtual environment if needed and checks the archive and corpus version against [inputs.toml](inputs.toml). The same file pins the Hugging Face revisions for each model and its tokenizer.
+The script downloads WordNet into the virtual environment if needed and checks the archive and corpus version against [inputs.toml](inputs.toml).
 
 ### Loading a model
 
 Specify a checkpoint name to load a model in evaluation mode. The first run for each model downloads its tokenizer and weights.
 
-Before downloading [Gemma 3 270M](https://huggingface.co/google/gemma-3-270m), sign in to Hugging Face and accept the terms on the model page. Once you have access, run `python -m uv run --locked hf auth login` with the same account. You can check the active account with `python -m uv run --locked hf auth whoami`.
+[inputs.toml](inputs.toml) pins model and tokenizer revisions for all six study models.
 
 ```sh
+python -m uv run --locked scripts/load_model.py bge-base-en-v1.5
 python -m uv run --locked scripts/load_model.py modernbert-base
-python -m uv run --locked scripts/load_model.py gemma-3-270m
+python -m uv run --locked scripts/load_model.py gpt2
+python -m uv run --locked scripts/load_model.py pythia-160m
 python -m uv run --locked scripts/load_model.py bart-base
 python -m uv run --locked scripts/load_model.py t5-base
 ```

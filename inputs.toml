@@ -1,10 +1,16 @@
 [aliases]
+"bge-base-en-v1.5" = "BAAI/bge-base-en-v1.5"
+gpt2 = "openai-community/gpt2"
+pythia-160m = "EleutherAI/pythia-160m"
 modernbert-base = "answerdotai/ModernBERT-base"
 gemma-3-270m = "google/gemma-3-270m"
 bart-base = "facebook/bart-base"
 t5-base = "google-t5/t5-base"
 
 [models]
+"BAAI/bge-base-en-v1.5" = "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+"openai-community/gpt2" = "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+"EleutherAI/pythia-160m" = "50f5173d932e8e61f858120bcb800b97af589f46"
 "answerdotai/ModernBERT-base" = "8949b909ec900327062f0ebf497f51aef5e6f0c8"
 "google/gemma-3-270m" = "9b0cfec892e2bc2afd938c98eabe4e4a7b1e0ca1"
 "facebook/bart-base" = "aadd2ab0ae0c8268c7c9693540e9904811f36177"
